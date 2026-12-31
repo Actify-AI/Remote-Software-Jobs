@@ -3,7 +3,7 @@
 
 # Remote Software Jobs
 
-**The latest remote software, data and security jobs at every level, open in the United States in the United States, updated every day.**
+**The latest remote software, data and security jobs at every level in the United States, updated every day.**
 
 <a href="https://actify-ai.com/download?utm_source=github&utm_medium=repo&utm_campaign=remote-software-jobs"><img src="./static/img/get-actify.png" alt="Apply with Actify" height="44"></a>
 &nbsp;
@@ -47,1006 +47,1006 @@ Newest first. Each title links to the original posting, and a role may have clos
 
 | Company | Job Title | Location | Work Model | Date Added |
 | ------- | --------- | -------- | ---------- | ---------- |
-| **Cognizant** | [Senior Software Engineer - Content Platform - REMOTE](https://de.jobsyn.org/8247e6f8fe3b4e87980c618b67d69e035087) | Nashville, TN +35 more | Remote | Dec 30 |
-| ↳ | [Senior Linux Infrastructure Engineer](https://de.jobsyn.org/fb98ba967c1c4ce5bfa1cdc4a8c77e9a5087) | Albany, NY +35 more | Remote | Dec 30 |
-| ↳ | [Java Full Stack Technical Lead (Remote)](https://careers.cognizant.com/global-en/jobs/00071629781/java-full-stack-technical-lead-remote/) | Dallas, NC | Remote | Dec 30 |
-| ↳ | [Software Quality Assurance Automation Engineer](https://careers.cognizant.com/global-en/jobs/00071486321/software-quality-assurance-automation-engineer/) | Phoenix, AZ | Remote | Dec 30 |
-| ↳ | [Application Security Engineer](https://careers.cognizant.com/global-en/jobs/00071701271/application-security-engineer/) | New York City, NY | Remote | Dec 30 |
-| ↳ | [AWS Data Engineer](https://de.jobsyn.org/54bc5aa636964b29b7926f372b0f9fc95087) | Hartford, CT +40 more | Remote | Dec 30 |
-| ↳ | [Java Developer](https://de.jobsyn.org/d8dd84fb3b4342eda17733f749f15c195087) | Boston, MA +40 more | Remote | Dec 30 |
-| ↳ | [Lead Developer](https://cognizant.taleo.net/careersection/Lateral/jobdetail.ftl?job=00071627021&lang=en) | Washington, DC | Remote | Dec 30 |
-| **UnitedHealth** | [Senior Director Software Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2381850&lang=en) | Virtual / Travel, MN | Remote | Dec 30 |
-| ↳ | [Senior Manager, AI/ML Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408907&lang=en) | Virtual / Travel, MN | Remote | Dec 30 |
-| ↳ | [Senior Director, AI/ML Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408844&lang=en) | Virtual / Travel, MN | Remote | Dec 30 |
-| **Motorola Solutions** | [DevOps Engineer (US Remote)](https://www.linkedin.com/jobs/view/4507305344/) | Riverside, MO +1 more | Remote | Dec 30 |
-| **Comcast** | [Sr. Manager, Software Engineering-7254](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Sr-Manager--Software-Engineering-7254_R451130) | New York City, NY | Remote | Dec 30 |
-| ↳ | [Sr. Manager, Software Engineering-3353](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Sr-Manager--Software-Engineering-3353_R450994) | Reston, VA +1 more | Remote | Dec 30 |
-| ↳ | [Sr. Principal Software Architect (Data)-6606](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Sr-Principal-Software-Architect--Data--6606_R450995-1) | Reston, VA | Remote | Dec 30 |
-| **Tyler Technologies** | [Senior Software Engineer - Data & Insights](https://app.jobvite.com/j?cj=ouFrgfwA) | Mobile, AL | Remote | Dec 30 |
-| ↳ | [Software Support Specialist - Data & Insights Solutions](https://www.tylertech.com/careers/job-listings/software-support-specialist-data-insights-solutions-22-14465-01) | Denver, CO | Remote | Dec 30 |
-| **Amazon** | [Software Development Engineer, Global Connectivity and Infrastructure Delivery (GCID), DevLabs](https://www.amazon.jobs/en/jobs/10633493/software-development-engineer-global-connectivity-and-infrastructure-delivery-gcid-devlabs) | Denver, CO | Remote | Dec 30 |
-| **Bank of America** | [Vice President; Software Engineer](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Vice-President--Software-Engineer_26047284) | Addison, IL | Remote | Dec 30 |
-| **General Dynamics** | [Software Developer/Software Engineer in Test](https://www.linkedin.com/jobs/view/4507314390/) | Virginia, MN +1 more | Remote | Dec 30 |
-| ↳ | [Enterprise Network Engineer - TS/SCI w/Poly](https://www.linkedin.com/jobs/view/4490762056/) | Annapolis Junction, MD | Remote | Dec 30 |
-| ↳ | [Integration Developer - Mid](https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref/job/any-location--remote/integration-developer---mid_rq234522-1) | USA Maryland Home Office | Remote | Dec 30 |
-| **NVIDIA** | [Senior Software Engineer, JAX](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Senior-Software-Engineer--JAX_JR2032518) | Santa Clara, CA | Remote | Dec 30 |
-| ↳ | [Senior System Software Engineer - GPU Power Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Senior-System-Software-Engineer---GPU-Power-Management_JR2032288) | Redmond, WA +1 more | Remote | Dec 30 |
-| ↳ | [Senior System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Senior-System-Software-Engineer_JR2032382) | Virtual / Travel, CA +1 more | Remote | Dec 30 |
-| ↳ | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/System-Software-Engineer_JR2032388) | Virtual / Travel, CA +1 more | Remote | Dec 30 |
-| ↳ | [Senior Firmware Engineer, Networking](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Senior-Firmware-Engineer--Networking_JR2031156-1) | Santa Clara, CA | Remote | Dec 30 |
-| ↳ | [Senior Infrastructure Engineer, Kubernetes Platform – EDA](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Infrastructure-Engineer--Kubernetes-Platform---EDA_JR2032596) | California City, CA +1 more | Remote | Dec 30 |
-| ↳ | [Cybersecurity AI Product Engineer, Software Enterprise Products](https://nvidia.eightfold.ai/careers/job/893399655554) | Santa Clara, CA | Remote | Dec 30 |
-| **ElevenLabs** | [Full-Stack Engineer (Backend Leaning)](https://jobs.ashbyhq.com/elevenlabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f) | United States | Remote | Dec 30 |
-| **Databricks** | [AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)](https://www.linkedin.com/jobs/view/4497473960/) | Baltimore, MD | Remote | Dec 30 |
-| **Prefect** | [Security Engineer, Incident Response & Detection](https://jobs.ashbyhq.com/prefect/35878950-429e-4d07-ad60-765e8816848f) | United States | Remote | Dec 30 |
-| **Centene** | [Senior Cloud Platform Engineer](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Senior-Cloud-Platform-Engineer_1680654) | Virtual / Travel, IL +1 more | Remote | Dec 30 |
-| **Robinhood** | [Senior Security Engineer, Insider Trust](https://job-boards.greenhouse.io/robinhood/jobs/8521264) | Denver, CO +1 more | Remote | Dec 30 |
-| **Accenture** | [Full Stack Developer](https://de.jobsyn.org/6c6928d2d23e44a9a22b3b86f81ea9db5087) | Herndon, VA | Remote | Dec 30 |
-| ↳ | [Sr. Pega Developer](https://job-boards.greenhouse.io/accenturefederalservices/jobs/4739241006?gh_jid=4739241006&gh_src=pumn07j96us) | Arlington, VA | Remote | Dec 30 |
-| **Boeing** | [Appian Developer](https://www.linkedin.com/jobs/view/4506522869/) | Reston, VA | Remote | Dec 30 |
-| **Roblox** | [Technical Developer Support Specialist, Jumpstart (Part-Time Contract)](https://careers.roblox.com/jobs/8493017) | United States | Remote | Dec 30 |
-| **American Express** | [Staff Cybersecurity](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018455) | Phoenix, AZ | Remote | Dec 30 |
-| **CVS Health** | [Principal Cloud Infrastructure Engineer (GCP)](https://www.linkedin.com/jobs/view/4443316402/) | Woonsocket, RI | Remote | Dec 30 |
-| **Progressive** | [Lead Mainframe Developer](https://careers.progressive.com/en/jobs/18602407-lead-mainframe-developer?tm_company=90779&tm_event=view&tm_job=263813) | United States | Remote | Dec 30 |
-| **Humana** | [Senior Cybersecurity Defense Operations Analyst](https://careers.humana.com/us/en/job/HUMHUMUSR441319EXTERNALENUS) | Louisville, KY | Remote | Dec 30 |
-| **Willis Towers Watson** | [Manager, Information and Cyber Security](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/202607709) | United States | Remote | Dec 30 |
-| **Brown & Brown** | [BI Developer](https://www.linkedin.com/jobs/view/4506608980/) | Michigan, MI | Remote | Dec 30 |
-| **Brigit** | [Software Engineer - Fullstack, US Remote](https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c) | New York City, NY | Remote | Dec 30 |
-| **EverCommerce** | [EverHealth - Staff Software Engineer (Remote, US)](https://careers.evercommerce.com/us/en/job/EVERUSR106816EXTERNALENUS) | United States | Remote | Dec 30 |
-| ↳ | [EverHealth - Senior Software Engineer (Remote, US)](https://www.linkedin.com/jobs/view/4507326481/) | United States | Remote | Dec 30 |
-| **ClearCaptions** | [Sr. Web Platform Engineer (100% Remote)](https://www.linkedin.com/jobs/view/4498655254/) | United States | Remote | Dec 30 |
-| **Crossing Hurdles** | [AI Engineer \| Remote](https://www.linkedin.com/jobs/view/4496881574/) | United States | Remote | Dec 30 |
-| ↳ | [Cybersecurity Researcher \| Remote](https://www.linkedin.com/jobs/view/4506292981/) | United States | Remote | Dec 30 |
-| **VMD** | [Test Automation Engineer - Secret (Remote)](https://www.linkedin.com/jobs/view/4507358093/) | McLean, VA | Remote | Dec 30 |
-| ↳ | [Senior Cybersecurity/ RMF Lead - Secret (Remote)](https://www.linkedin.com/jobs/view/4507353252/) | McLean, VA | Remote | Dec 30 |
-| **Telnyx** | [Senior Network Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244958003) | United States +1 more | Remote | Dec 30 |
-| ↳ | [Network Platform Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244967003) | United States +1 more | Remote | Dec 30 |
-| **Koniag Government Services** | [VoIP Network Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17702) | Colorado City, TX | Remote | Dec 30 |
-| **Xcelerate** | [Test Automation Engineer - Secret (Remote)](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oOLgBfwa&s=Indeed) | United States | Remote | Dec 30 |
-| ↳ | [Software Developer Jr. - Secret](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4LgBfwq&s=Indeed) | United States | Remote | Dec 30 |
-| ↳ | [Software Developer Mid - Secret](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o3LgBfwp&s=Indeed) | United States | Remote | Dec 30 |
-| ↳ | [Senior Cybersecurity/ RMF Lead - Secret (Remote)](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oJLgBfw5&s=Indeed) | United States | Remote | Dec 30 |
-| **Fanatics** | [Senior Security Engineer (Remote)](https://www.linkedin.com/jobs/view/4497477511/) | New York City, NY | Remote | Dec 30 |
-| ↳ | [Principal Identity Software Engineer -Ecosystem (FES) REMOTE](https://www.linkedin.com/jobs/view/4497461941/) | New York City, NY | Remote | Dec 30 |
-| ↳ | [Staff Engineer - Backend/Java](https://www.linkedin.com/jobs/view/4499042315/) | New York City, NY | Remote | Dec 30 |
-| ↳ | [Staff Full Stack Engineer - Partnerships Engineering](https://www.linkedin.com/jobs/view/4497461937/) | New York City, NY | Remote | Dec 30 |
-| ↳ | [Vice President, Security Engineering](https://www.linkedin.com/jobs/view/4505067681/) | New York City, NY +1 more | Remote | Dec 30 |
-| **Optum** | [Lead AI/ML Engineer - Remote - Basking Ridge NJ](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2410259&lang=en) | Basking Ridge, NJ | Remote | Dec 30 |
-| **Placeq** | [Full Stack Software Developer Remote](https://jobs.gohire.io/rdpezdce/311154/) | San Francisco, CA | Remote | Dec 30 |
-| **Corporate Tools** | [Software Engineer](https://www.corporatetools.com/job-postings/engineering-operations/software-engineer/) | United States | Remote | Dec 30 |
-| ↳ | [Software Engineer - Dallas, TX](https://www.corporatetools.com/job-postings/engineering-operations/software-engineer-dallas-tx/) | Dallas, TX | Remote | Dec 30 |
-| ↳ | [Junior Software Engineer](https://www.corporatetools.com/job-postings/engineering-operations/junior-software-engineer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Senior Software Engineer - Dallas, TX](https://www.corporatetools.com/job-postings/engineering-operations/senior-software-engineer-dallas-tx/) | Dallas, TX | Remote | Dec 30 |
-| ↳ | [Software Engineering Manager](https://www.corporatetools.com/job-postings/engineering-operations/software-engineering-manager/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Senior Software Engineer (Ruby on Rails)](https://www.corporatetools.com/job-postings/engineering-operations/senior-software-engineer-ruby-on-rails/) | United States | Remote | Dec 30 |
-| ↳ | [Director of Software Engineering](https://www.corporatetools.com/job-postings/engineering-operations/director-of-software-engineering/) | Dallas, TX | Remote | Dec 30 |
-| ↳ | [Application Security Engineer](https://www.corporatetools.com/job-postings/engineering-operations/application-security-engineer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Site Reliability Engineer](https://www.corporatetools.com/job-postings/it-operations/site-reliability-engineer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Internal Applications Developer](https://www.corporatetools.com/job-postings/it-operations/internal-applications-developer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Senior Infrastructure Engineer - Hosting](https://www.corporatetools.com/job-postings/it-operations/senior-infrastructure-engineer-hosting/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Senior DevOps Engineer](https://www.corporatetools.com/job-postings/engineering-operations/senior-devops-engineer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Security Engineering Manager](https://www.corporatetools.com/job-postings/engineering-operations/security-engineering-manager/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Senior Data Engineer](https://www.corporatetools.com/job-postings/engineering-operations/senior-data-engineer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Front-End Web Developer](https://www.corporatetools.com/job-postings/marketing-operations/front-end-web-developer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Android App Developer](https://www.corporatetools.com/job-postings/phones/android-app-developer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Sr. iOS App Developer](https://www.corporatetools.com/job-postings/phones/sr-ios-app-developer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Senior Android App Developer](https://www.corporatetools.com/job-postings/phones/senior-android-app-developer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [iOS App Developer](https://www.corporatetools.com/job-postings/phones/ios-app-developer/) | Post Falls, ID | Remote | Dec 30 |
-| ↳ | [Senior Front-End Vue Developer](https://www.corporatetools.com/job-postings/builders/senior-front-end-vue-developer/) | Post Falls, ID | Remote | Dec 30 |
-| **NikSoft Systems** | [Remote ALM Platform Engineer (OpenText/Serena Business Manager)](https://www.linkedin.com/jobs/view/4505812881/) | United States | Remote | Dec 30 |
-| **Creative Information Technology** | [Back-End Developer – Remote](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&jobId=577475&selectedMenuKey=CurrentOpenings) | Virginia | Remote | Dec 30 |
-| **salesforce.com** | [Staff Security Software Engineer, SecOps - Slack](https://diversityjobs.com/career/18955324) | Seattle, WA | Remote | Dec 30 |
-| **SFP Health Group** | [Software Engineer, Connected Fleet & Operations](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&jobId=618840&selectedMenuKey=CurrentOpenings) | New York City, NY | Remote | Dec 30 |
-| **Ledgebrook** | [IT Systems Engineer](https://www.comeet.com/jobs/ledgebrook/D9.006/x/21.674) | United States | Remote | Dec 30 |
-| **Mytra** | [Software Engineer](https://www.linkedin.com/jobs/view/4491151501/) | Brisbane, CA | Remote | Dec 30 |
-| **Optomi** | [Senior Encompass Web Administrator - (ICE DDA - Data & Document Automation, Mortgage Technology) - 100% Remote](https://www.linkedin.com/jobs/view/4506235992/) | United States | Remote | Dec 30 |
-| ↳ | [Senior Infrastructure Engineer (Direct Hire/100% Remote)](https://www.linkedin.com/jobs/view/4506222262/) | Charlotte, NC | Remote | Dec 30 |
-| ↳ | [Sr. Platform/DevOps Engineer](https://www.linkedin.com/jobs/view/4505810453/) | United States | Remote | Dec 30 |
-| ↳ | [Senior System Engineer](https://www.linkedin.com/jobs/view/4506235762/) | United States | Remote | Dec 30 |
-| **Farfield Systems** | [Software Engineer](https://talent.contractforgeai.com/apply/065c1e69-9f39-4483-92fc-888f788942b2) | Annapolis Junction, MD | Remote | Dec 30 |
-| **FullStack Labs** | [Data Engineer - Snowflake, AWS & SQL Server CDC - Remote - USA](https://www.linkedin.com/jobs/view/4505978476/) | Salem, OR +15 more | Remote | Dec 30 |
-| **Veracity Ventures** | [java remote 1016](https://veracity-ventures-inc.careerplug.com/j/038xlr1) | Jersey City, NJ +1 more | Remote | Dec 30 |
-| **Chandra Technologies** | [Senior Proofpoint Email Security Engineer (Cybersecurity) - REMOTE](https://www.linkedin.com/jobs/view/4505347866/) | Washington, DC | Remote | Dec 30 |
-| **Bonterra** | [Software Engineer](https://bonterra.wd1.myworkdayjobs.com/en-US/bonterratech/job/Remote-United-States/Software-Engineer_R2026-0514) | United States | Remote | Dec 30 |
-| **Rise Broadband** | [Engineer, Software I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=958291&selectedMenuKey=CurrentOpenings) | Irving, TX | Remote | Dec 30 |
-| **Guidehouse** | [AI/ML Software Engineer (FWA - Anomaly)](https://guidehouse.wd1.myworkdayjobs.com/External/job/AI-ML-Software-Engineer--FWA---Anomaly-_47577) | Virtual / Travel | Remote | Dec 30 |
-| **XpertDirect** | [AI Software Engineer](https://www.linkedin.com/jobs/view/4505003255/) | United States | Remote | Dec 30 |
-| ↳ | [Security Automation Engineer](https://www.linkedin.com/jobs/view/4505012040/) | United States | Remote | Dec 30 |
-| ↳ | [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505003295/) | United States | Remote | Dec 30 |
-| **MissionTek Advisors** | [Software Engineer (Mid-Level / Senior-Level)](https://www.linkedin.com/jobs/view/4505594863/) | United States | Remote | Dec 30 |
-| **micro1** | [Software Engineer, Platform Engineering](https://www.linkedin.com/jobs/view/4507078286/) | NAMER | Remote | Dec 30 |
-| **Accuity** | [Sr. Software Engineer](https://www.linkedin.com/jobs/view/4507510801/) | Laurel Township, IN | Remote | Dec 30 |
-| **VLinc** | [Software Engineer, Sustainment Analytics](https://vlinc.applicantpro.com/jobs/4323319) | United States | Remote | Dec 30 |
-| **NextGen Federal Systems** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4491021163/) | United States | Remote | Dec 30 |
-| **Premier** | [Senior Site Reliability Engineer](https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Site-Reliability-Engineer_R0008653-1) | Virtual / Travel | Remote | Dec 30 |
-| **Grey Matters Defense Solutions** | [Senior Software Engineer](https://apply.appone.com:443/job/6b340c1ad826ae61a827b756) | Aurora, CO | Remote | Dec 30 |
-| **Tripleseat** | [Senior Software Engineer, Platform](https://www.linkedin.com/jobs/view/4506804916/) | United States | Remote | Dec 30 |
-| ↳ | [Data Engineer-2](https://www.linkedin.com/jobs/view/4506810708/) | United States | Remote | Dec 30 |
-| **TM Floyd &** | [Windows Server Security Engineer (GPO / Security Hardening) (Remote)](https://www.linkedin.com/jobs/view/4506856994/) | Columbia, SC | Remote | Dec 30 |
-| **The Allen Institute for Artificial Intelligence** | [Software Engineer II, Front-End](https://boards.greenhouse.io/thealleninstitute/jobs/4210212) | Seattle, WA | Remote | Dec 30 |
-| **Sovrano AI** | [Software Engineer (2+ Years) – AI Code Review](https://www.linkedin.com/jobs/view/4506217583/) | New York City, NY | Remote | Dec 30 |
-| **MeridianLink** | [Staff Software Engineer - TazWorks](https://jobs.ashbyhq.com/meridianlink/bf4e6637-94ce-4302-924c-501d1d9f4a58) | United States | Remote | Dec 30 |
-| **Alignerr** | [Software Engineer - Project Creation](https://www.linkedin.com/jobs/view/4507346004/) | New York City, NY | Remote | Dec 30 |
-| ↳ | [Software Developer — Get Paid to Build Your Own Project with an AI Coding Assistant](https://www.linkedin.com/jobs/view/4506669847/) | New York City, NY +2 more | Remote | Dec 30 |
-| ↳ | [Frontend TypeScript Engineer (AI Training)](https://www.linkedin.com/jobs/view/4507328831/) | New York City, NY | Remote | Dec 30 |
-| **Prime Therapeutics** | [Sr. Cloud Platform Engineer GCP - Remote](https://de.jobsyn.org/4179cf8000084378b300f73058d2a36a5087) | Tallahassee, FL +42 more | Remote | Dec 30 |
-| **Teamworks** | [Senior Software Engineer (Applied AI)](https://jobs.ashbyhq.com/teamworks/165b6ecf-c32e-4fdd-9adc-e70f133af3bf) | United States | Remote | Dec 30 |
-| **Juniper Square** | [Staff Software Engineer, Application Security](https://www.linkedin.com/jobs/view/4506277993/) | United States | Remote | Dec 30 |
-| **MORI Associates** | [Flight Software Systems Engineer](https://moriassociates.applytojob.com/apply/Xl475khaZk/Flight-Software-Systems-Engineer?source=INDE&~=) | United States | Remote | Dec 30 |
-| **Voxel51** | [Principal Software Engineer](https://voxel51.com/jd/?4767428005=&gh_jid=4767428005) | United States | Remote | Dec 30 |
-| **EITACIES** | [Platform Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505367603/) | Santa Clara, CA | Remote | Dec 30 |
-| ↳ | [Kubernetes Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505371514/) | Santa Clara, CA | Remote | Dec 30 |
-| ↳ | [AWS Cloud Foundations Engineer](https://www.linkedin.com/jobs/view/4505367583/) | Santa Clara, CA | Remote | Dec 30 |
-| **BigPanda** | [Senior Software Engineer, AI SRE (US)](https://boards.greenhouse.io/bigpanda/jobs/4739021006) | Virtual / Travel | Remote | Dec 30 |
-| **Fuze Health** | [Staff Software Engineer](https://www.linkedin.com/jobs/view/4506584036/) | Texas, TX | Remote | Dec 30 |
-| **Kin Insurance** | [Senior Software Engineer, AI Engineering](https://www.linkedin.com/jobs/view/4505316131/) | United States +1 more | Remote | Dec 30 |
-| ↳ | [Software Engineer, AI Engineering](https://www.linkedin.com/jobs/view/4505305568/) | United States +1 more | Remote | Dec 30 |
-| **Sharetec** | [Senior Full Stack Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672590) | United States | Remote | Dec 30 |
-| **Payscale** | [Software Engineer II](https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0) | United States +1 more | Remote | Dec 30 |
-| **ICF** | [ServiceNow Developer- Remote](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/ServiceNow-Developer--Remote_R2604217) | Virtual / Travel, VA | Remote | Dec 30 |
-| ↳ | [Senior ServiceNow Developer- Remote](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Senior-ServiceNow-Developer--Remote_R2604216) | Reston, VA | Remote | Dec 30 |
-| **cyDaptiv Solutions** | [Senior Network Engineer – Regional Network Lead](https://cydaptivsolutions.bamboohr.com/careers/77?source=BuiltInNationwide) | Washington, DC | Remote | Dec 30 |
-| **onescreenai** | [Software Engineer – Geospatial and Visualization](https://ats.rippling.com/onescreenai/jobs/3fa8e485-8576-4796-abaa-fd043432105d) | Boston, MA | Remote | Dec 30 |
-| **DCS** | [Senior Software Engineer](https://phh.tbe.taleo.net/phh04/ats/careers/v2/viewRequisition?cws=37&org=DCSCORP2&rid=8727) | California, MD | Remote | Dec 30 |
-| **BBG Ventures** | [Senior Software Safety Engineer](https://www.linkedin.com/jobs/view/4505523242/) | Jersey City, NJ | Remote | Dec 30 |
-| **The Carrera Agency** | [Senior/ Lead Software Engineer](https://www.linkedin.com/jobs/view/4505800848/) | United States | Remote | Dec 30 |
-| **Mission Veterinary Partners** | [Senior Platform Engineer](https://missionpethealth.avature.net/careersmarketplace/JobDetail/64907) | United States | Remote | Dec 30 |
-| **Hydra Host** | [Sr Network Automation Engineer](https://www.linkedin.com/jobs/view/4507043921/) | United States | Remote | Dec 30 |
-| ↳ | [Senior Application Security Engineer](https://www.linkedin.com/jobs/view/4507310194/) | United States | Remote | Dec 30 |
-| ↳ | [Database Platform Engineer](https://www.linkedin.com/jobs/view/4507304372/) | United States | Remote | Dec 30 |
-| **Bright Vision Technologies** | [Vue.js Front-End Engineer](https://brightvisiontechnologies.applytojob.com/apply/lKppAbs85U/Vuejs-FrontEnd-Engineer) | Spring Park, MN | Remote | Dec 30 |
-| ↳ | [UI Engineering Lead](https://brightvisiontechnologies.applytojob.com/apply/f8FnX5cpBT/UI-Engineering-Lead) | Council Bluffs, IA +1 more | Remote | Dec 30 |
-| ↳ | [Design Systems Engineer](https://brightvisiontechnologies.applytojob.com/apply/WZM7Hfxxap/Design-Systems-Engineer) | Glendale, CA | Remote | Dec 30 |
-| ↳ | [Java API Integration Engineer](https://brightvisiontechnologies.applytojob.com/apply/NbbJyZZm3j/Java-API-Integration-Engineer) | Garland, TX | Remote | Dec 30 |
-| ↳ | [Senior Full Stack TypeScript Engineer](https://brightvisiontechnologies.applytojob.com/apply/xxjquQuj9d/Senior-Full-Stack-TypeScript-Engineer) | Whitehall, OH | Remote | Dec 30 |
-| ↳ | [Accessibility UI Developer](https://brightvisiontechnologies.applytojob.com/apply/qQ7kQBv1Nr/Accessibility-UI-Developer) | West Chester, OH | Remote | Dec 30 |
-| ↳ | [Python Automation Developer](https://brightvisiontechnologies.applytojob.com/apply/8Izs6XJxSJ/Python-Automation-Developer) | Maitland, FL | Remote | Dec 30 |
-| ↳ | [Kotlin Backend Developer](https://brightvisiontechnologies.applytojob.com/apply/NcROfhPCZa/Kotlin-Backend-Developer) | Ucon, ID | Remote | Dec 30 |
-| ↳ | [Sitecore Developer](https://brightvisiontechnologies.applytojob.com/apply/DEtFEcvFZn/Sitecore-Developer) | Omaha, NE | Remote | Dec 30 |
-| ↳ | [Ruby on Rails Developer](https://brightvisiontechnologies.applytojob.com/apply/EANIozklZm/Ruby-On-Rails-Developer) | Garland, TX | Remote | Dec 30 |
-| ↳ | [Web Application Architect](https://brightvisiontechnologies.applytojob.com/apply/aj9kJMlhD9/Web-Application-Architect) | Ucon, ID | Remote | Dec 30 |
-| ↳ | [WebAssembly Application Developer](https://brightvisiontechnologies.applytojob.com/apply/lVw3lG0p8g/WebAssembly-Application-Developer) | Whitehall, OH | Remote | Dec 30 |
-| ↳ | [Power Automate Developer](https://brightvisiontechnologies.applytojob.com/apply/LJ4VrJllzo/Power-Automate-Developer) | Huston, ID | Remote | Dec 30 |
-| ↳ | [Spring Cloud Developer](https://brightvisiontechnologies.applytojob.com/apply/Qkz9XNJ7Lu/Spring-Cloud-Developer) | Prosper, TX | Remote | Dec 30 |
-| ↳ | [OutSystems Developer](https://brightvisiontechnologies.applytojob.com/apply/bOdxKYn2zy/OutSystems-Developer) | Ucon, ID | Remote | Dec 30 |
-| ↳ | [Next.js Application Developer](https://brightvisiontechnologies.applytojob.com/apply/D2BDtcdLvF/Nextjs-Application-Developer) | Springfield, OH | Remote | Dec 30 |
-| ↳ | [SharePoint Framework Developer](https://brightvisiontechnologies.applytojob.com/apply/xyPXPU7LiH/SharePoint-Framework-Developer) | Maitland, FL | Remote | Dec 30 |
-| ↳ | [AI Agent Application Developer](https://brightvisiontechnologies.applytojob.com/apply/tSj06Zbjmm/AI-Agent-Application-Developer) | La Vista, NE | Remote | Dec 30 |
-| ↳ | [Contentful CMS Developer](https://brightvisiontechnologies.applytojob.com/apply/56ciQKU0e0/Contentful-CMS-Developer) | Gahanna, OH | Remote | Dec 30 |
-| ↳ | [Dynamics 365 CE Developer](https://brightvisiontechnologies.applytojob.com/apply/sOXcmWlJ3x/Dynamics-365-CE-Developer) | Temple Crest, FL | Remote | Dec 30 |
-| **Adept Consulting Services** | [Senior Software Quality Engineer](https://www.linkedin.com/jobs/view/4507509881/) | Harrisburg, PA | Remote | Dec 30 |
-| **Porter** | [Senior Software Engineer](https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26/apply?lever-origin=applied&lever-source%5B%5D=BuiltInNationwide) | United States | Remote | Dec 30 |
-| **Univedge Consulting** | [Sr. Security Engineer](https://www.linkedin.com/jobs/view/4505597374/) | United States | Remote | Dec 30 |
-| **SoTalent** | [Senior Security Engineer](https://www.linkedin.com/jobs/view/4505309989/) | United States | Remote | Dec 30 |
-| ↳ | [Android Developer](https://www.linkedin.com/jobs/view/4505310314/) | United States | Remote | Dec 30 |
-| **Eventeny** | [Mobile App Engineer](https://ats.rippling.com/eventeny/jobs/bcba5835-6b3e-4e07-969e-c187e01f6e66) | United States | Remote | Dec 30 |
-| **Head Field Solutions** | [Full Stack Engineer (Mobile, Web & Backend)](https://www.linkedin.com/jobs/view/4505315494/) | United States | Remote | Dec 30 |
-| **VSolvit** | [SENIOR ATLASSIAN PLATFORM ENGINEER/SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=592479&lang=en_US&source=IN) | United States +1 more | Remote | Dec 30 |
-| **IronOrbit** | [Senior Infrastructure Engineer](https://www.linkedin.com/jobs/view/4506270879/) | Anaheim, CA +1 more | Remote | Dec 30 |
-| ↳ | [Senior Network Engineer](https://shieldtp.pinpointhq.com/postings/0f1d0743-5595-4cb4-94db-39c15c57a2aa) | United States +1 more | Remote | Dec 30 |
-| **Bering Straits Native** | [Junior Software Engineer](https://beringstraits.rec.pro.ukg.net/BER1502BSNC/JobBoard/ac286e4d-e260-46ff-8aa0-b5e4a2fdfebf/OpportunityDetail?opportunityId=9786c5fb-2ba3-4615-9235-4d4ad3d542ec&postingId=7cc81fc6-0ced-4cfa-825b-00273a322dcc) | Dayton, OH | Remote | Dec 30 |
-| **Concent Software Solutions** | [W2 Only - Lead Oracle Apex Developer - Remote (Occasional Travel Required)](https://www.linkedin.com/jobs/view/4506528579/) | Atlanta, GA | Remote | Dec 30 |
-| **SIRI** | [Senior Embedded Engineer](https://www.linkedin.com/jobs/view/4507081784/) | United States | Remote | Dec 30 |
-| **Elegant Enterprise-Wide Solutions** | [Senior DevOps/OpenShift Engineer](https://www.linkedin.com/jobs/view/4506211735/) | United States | Remote | Dec 30 |
-| **Shield Technology Partners** | [Senior Infrastructure Engineer](https://shieldtp.pinpointhq.com/postings/5be605d0-9ec6-48ff-9470-2ed7465dde0b) | IronOrbit - Remote, CA | Remote | Dec 30 |
-| ↳ | [Senior Network Engineer](https://shieldtp.pinpointhq.com/postings/0f1d0743-5595-4cb4-94db-39c15c57a2aa) | IronOrbit - Remote, CA | Remote | Dec 30 |
-| **NCC/ProMax** | [AI Software Engineer II (Credit)](https://nationalcreditcenter.applytojob.com/apply/uIF8KkB2dU/AI-Software-Engineer-II-Credit?source=INDE&~=) | United States | Remote | Dec 30 |
-| **COMMERCIAL REALTY** | [Senior Full-Stack Software Developer & AI Integration Architect](https://app.careerplug.com/j/038xx1y) | United States | Remote | Dec 30 |
-| **Serco** | [Senior Systems Engineer - MBSE & Requirements- Washington, D.C.](https://www.linkedin.com/jobs/view/4507321524/) | Arlington, VA +1 more | Remote | Dec 30 |
-| **Compass** | [Senior Security Engineer - Enterprise](https://www.linkedin.com/jobs/view/4506838398/) | Boca Raton, FL +3 more | Remote | Dec 30 |
-| **Intuitive Machines** | [Simulation Software Engineer](https://www.linkedin.com/jobs/view/4474341024/) | United States | Remote | Dec 30 |
-| **Coalition Technologies** | [Front End Developer](https://app.testedrecruits.com/posting/16886) | Los Angeles, CA | Remote | Dec 30 |
-| ↳ | [Laravel Developer](https://app.testedrecruits.com/posting/16869) | Los Angeles, CA | Remote | Dec 30 |
-| ↳ | [Magento Developer](https://app.testedrecruits.com/posting/16868) | Los Angeles, CA | Remote | Dec 30 |
-| ↳ | [WordPress Developer](https://app.testedrecruits.com/posting/16862) | Los Angeles, CA | Remote | Dec 30 |
-| ↳ | [BigCommerce Developer](https://app.testedrecruits.com/posting/16875) | Los Angeles, CA | Remote | Dec 30 |
-| ↳ | [Shopify Developer](https://app.testedrecruits.com/posting/16871) | Los Angeles, CA | Remote | Dec 30 |
-| **Sunshine Enterprise USA** | [Senior Windows Server Security Engineer - Contract - Columbia, SC](https://seu-usa.zohorecruit.com/jobs/Careers/455829000024881689/) | Columbia, SC | Remote | Dec 30 |
-| **SimSpace** | [Senior Software Engineer (UI)](https://www.linkedin.com/jobs/view/4507311411/) | United States | Remote | Dec 30 |
-| **Centific** | [Software Development Engineer – Azure CLI / Azure PowerShell-4](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-Malaysia-Penang/Software-Development-Engineer---Azure-CLI---Azure-PowerShell-4_JR108806) | Redmond, WA | Remote | Dec 30 |
-| **York Solutions** | [Senior Offensive Security Engineer](https://www.linkedin.com/jobs/view/4506236097/) | United States | Remote | Dec 30 |
-| **Rimini Street** | [Sr. Full-Stack Engineer](https://riministreet.wd1.myworkdayjobs.com/RiminiStreet/job/Sr-Full-Stack-Engineer_R-102562) | Virtual / Travel +1 more | Remote | Dec 30 |
-| **DYOPATH** | [Systems Engineer II (Mexico)](https://job-boards.greenhouse.io/dyopath/jobs/4739243006) | Oakbrook Terrace, IL | Remote | Dec 30 |
-| **Agility Technologies** | [Senior MuleSoft Developer](https://agility-technologies-inc.careerplug.com/j/038yi1g) | United States | Remote | Dec 30 |
-| ↳ | [Senior MuleSoft Developer / Technical Lead](https://agility-technologies-inc.careerplug.com/j/038yicy) | United States | Remote | Dec 30 |
-| **Eon.io** | [Software Engineer, GTM AI Systems](https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101) | New York City, NY | Remote | Dec 30 |
-| **Travelport** | [Manager Software Development Engineering](https://www.linkedin.com/jobs/view/4505033654/) | Atlanta, GA +1 more | Remote | Dec 30 |
-| **Tekgence** | [Ciena 6500 Packet Engineer (Software & Upgrade Lead)](https://www.linkedin.com/jobs/view/4505584708/) | United States | Remote | Dec 30 |
-| **Confiz** | [Senior Security Engineer](https://confiz.simplicant.com/jobs/63366-senior-security-engineer/detail) | Virtual / Travel +1 more | Remote | Dec 30 |
-| **Ping Identity** | [Senior Director, Site Reliability Engineering](https://job-boards.greenhouse.io/pingidentity/jobs/8911647002&gh_src=5a2b90772us) | United States | Remote | Dec 30 |
-| **HighlightTA** | [Senior Security Engineer](https://jobs.ashbyhq.com/HighlightTA/0fa4b9e3-dd72-4c6f-b686-07a486636aca) | United States | Remote | Dec 30 |
-| **i3 Verticals** | [Principal Software Engineer](https://recruiting2.ultipro.com/ive1000ivec/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=c40cdda3-d783-4938-8900-d7ab04229848) | Nashville, TN | Remote | Dec 30 |
-| **Arrowmark** | [Data & Platform Engineer](https://www.linkedin.com/jobs/view/4506547922/) | Denver, CO | Remote | Dec 30 |
-| **Fingerprint** | [Staff Security Engineer](https://www.linkedin.com/jobs/view/4507352061/) | Chicago, IL | Remote | Dec 30 |
-| **ASTRA** | [Backend Engineer](https://jobs.ashbyhq.com/astra/34527903-a744-4039-a43d-0d2272866e56) | United States | Remote | Dec 30 |
-| **Travoom** | [Principal Backend Architect – Rust & Distributed Systems](https://jobs.smartrecruiters.com/Travoom/744000169284329-principal-backend-architect-rust-distributed-systems) | Austin, TX | Remote | Dec 30 |
-| **Cogent** | [Lead Offensive Security Engineer (Specular)](https://www.linkedin.com/jobs/view/4507309368/) | United States | Remote | Dec 30 |
-| **3500 Square** | [Senior Identity Engineer \| Systems Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8a9ef1a-f0f5-48e8-9728-9f3c57495aaa&jobId=558162&selectedMenuKey=CurrentOpenings) | United States | Remote | Dec 30 |
-| **Blue Polaris** | [Cloud Engineer](https://www.linkedin.com/jobs/view/4505008042/) | Latin America | Remote | Dec 30 |
-| **DNI** | [Network Engineer II - 300206](https://apply.workable.com/dnigov/j/05C0C17D08/) | Oregon | Remote | Dec 30 |
-| **Charles River Development** | [Front-Office Software Technical Trading Engineers AVP (API, ETL, Java, C#), AVP - Charles River Development](https://www.linkedin.com/jobs/view/4507068847/) | Austin, TX +1 more | Remote | Dec 30 |
-| **Angel Studios** | [Senior iOS Engineer](https://www.linkedin.com/jobs/view/4505318511/) | Provo, UT | Remote | Dec 30 |
-| ↳ | [Data Engineer - Data Bricks](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758004) | Provo, UT | Remote | Dec 30 |
-| **CareDx** | [Staff Software Engineer](https://job-boards.greenhouse.io/caredxinc/jobs/4272026009) | Brisbane, CA | Remote | Dec 30 |
-| **EPITEC** | [Security Engineer – Zero Trust and Secure Access to AI](https://www.linkedin.com/jobs/view/4507051490/) | Downey, CA | Remote | Dec 30 |
-| ↳ | [Oracle ERP Database and PostgreSQL Systems Administrator on Premise and Cloud](https://www.linkedin.com/jobs/view/4507057342/) | Los Angeles, CA | Remote | Dec 30 |
-| **Bezos Academy** | [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4496824314/) | Seattle, WA | Remote | Dec 30 |
-| **BankUnited** | [Cloud Infrastructure Engineer I](https://recruiting.adp.com/srccar/public/RTI.home?c=1210801&d=External&r=5001217359406&rb=AMERICAS_JOB_EXCHANGE) | Miami Lakes, FL | Remote | Dec 30 |
-| **Jack Henry** | [Data Engineer II](https://www.linkedin.com/jobs/view/4490942360/) | Springfield, MO | Remote | Dec 30 |
-| **ZobeLab** | [Lead Full Stack Engineer](https://www.linkedin.com/jobs/view/4506843284/) | United States | Remote | Dec 30 |
-| **Apptad** | [Virtual Desktop Infrastructure Engineer](https://www.linkedin.com/jobs/view/4506542119/) | Atlanta, GA | Remote | Dec 30 |
-| **Anonymous** | [Senior Mulesoft Developer](https://www.linkedin.com/jobs/view/4504627717/) | Dallas, TX | Remote | Dec 30 |
-| **Salinasvalleyhealth** | [Workday Reporting & Analytics Developer - Remote](https://salinasvalleyhealth.wd5.myworkdayjobs.com/SalinasValleyHealth/job/Salinas-CA/Workday-Reporting---Analytics-Developer---Remote_SVH-103842) | Salinas, CA | Remote | Dec 30 |
-| **Acronis** | [Senior Director, Cyber Platform R&D](https://www.linkedin.com/jobs/view/4490147957/) | South Carolina, SC | Remote | Dec 30 |
-| **ARRO Systems** | [Cyber Security Engineer](https://www.linkedin.com/jobs/view/4505803248/) | United States | Remote | Dec 30 |
-| **PGTEK** | [VMware VCF Automation Engineer (Aria Automation / vRA / vRO)](https://www.linkedin.com/jobs/view/4507520219/) | Washington, DC +1 more | Remote | Dec 30 |
-| **TechClub** | [Senior Data Engineer \|\| New York, NY \| Boston, MA \| Austin, TX \| San Jose, CA](https://www.linkedin.com/jobs/view/4507514326/) | Fort Ashby, WV | Remote | Dec 30 |
-| ↳ | [Azure Cloud Solutions Architect - Reston, VA \| Dallas, TX \| San Francisco, CA \| Charlotte, NC](https://www.linkedin.com/jobs/view/4507509818/) | Fort Ashby, WV | Remote | Dec 30 |
-| **Delaware Nation Industries** | [Network Engineer II - 300206](https://apply.workable.com/j/05C0C17D08) | Virtual / Travel, OR +2 more | Remote | Dec 30 |
-| **Hire Digital** | [Generative AI Engineer](https://www.linkedin.com/jobs/view/4506510020/) | San Francisco, CA | Remote | Dec 30 |
-| **MSP Hire** | [Senior IT & Cloud Solutions Engineer](https://jobs.msphire.com/apply/QwPs1ZcMdB/Senior-IT-Cloud-Solutions-Engineer) | Baltimore, MD | Remote | Dec 30 |
-| **Iowa State University** | [Software Developer III](https://isu.wd1.myworkdayjobs.com/confidentialopensearchwaiver/job/remote---international/software-developer-iii_r20454) | Remote - International | Remote | Dec 30 |
-| **CenterWell Primary Care** | [Cybersecurity Engineer](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Cybersecurity-Engineer_R-437147) | Virtual / Travel, FL | Remote | Dec 30 |
-| ↳ | [Senior Cloud Services Engineer](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Louisville-KY/Senior-Cloud-Services-Engineer_R-433738) | Fort Lauderdale, FL | Remote | Dec 30 |
-| ↳ | [Director, Data & AI Engineering](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Director--Data---AI-Engineering_R-437873) | Frisco, TX | Remote | Dec 30 |
-| ↳ | [Senior Cybersecurity Defense Operations Analyst](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Senior-Cybersecurity-Defense-Operations-Analyst_R-441305) | Virtual / Travel, FL | Remote | Dec 30 |
-| **Calance** | [Automation Engineer](https://www.linkedin.com/jobs/view/4505597241/) | United States | Remote | Dec 30 |
-| **Marco Technologies** | [SaaS Developer](https://recruiting.adp.com/srccsh/public/RTI.home?c=2195731&d=eSign_only&idUnique=5001244651506&r=5001244651506&rb=INDEED) | United States | Remote | Dec 30 |
-| **Wal-Mart** | [Data Engineer III](https://b.recruitology.com/beacon/click/0nkdlmu8bshklm9iw77s37zczr4vpb/) | Bentonville, AR | Remote | Dec 30 |
-| **Avive** | [Senior Devops Engineer](https://jobs.lever.co/AviveSolutions/2523f879-87b9-4135-aa0b-99c2b0d0c2df/apply?lever-origin=applied&lever-source%5B%5D=BuiltInNationwide) | United States | Remote | Dec 30 |
-| **Cherokee Nation Businesses** | [Mulesoft Developer](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/44821) | Virtual / Travel | Remote | Dec 30 |
-| **Modern Campus** | [Senior DevOps Engineer](https://ats.rippling.com/moderncampus/jobs/dfd9cc78-817e-4762-8f5e-1a2671fd622a) | Remote (Canada) | Remote | Dec 30 |
-| **Snap** | [Principal Security Engineer, Security Strategy and Risk](https://snapchat.wd1.myworkdayjobs.com/snap/job/Senior-Manager--Security-Strategy-and-Risk_R0047905-2) | Bellevue, WA | Remote | Dec 30 |
-| **Cogniify** | [Applied AI /ML Engineer](https://www.linkedin.com/jobs/view/4505350643/) | San Francisco, CA | Remote | Dec 30 |
-| ↳ | [Lead Applied AI /ML Engineer](https://www.linkedin.com/jobs/view/4505383542/) | San Francisco, CA | Remote | Dec 30 |
-| **Career Movement** | [DevOps Engineer](https://www.linkedin.com/jobs/view/4507314889/) | West Palm Beach, FL | Remote | Dec 30 |
-| **Syncreon Consulting** | [Linux DevOps Engineer - Debugging experience is required](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169413768-linux-devops-engineer-debugging-experience-is-required) | Dallas, TX | Remote | Dec 30 |
-| **BV Tech** | [Sitecore Developer](https://brightvisiontechnologies.applytojob.com/apply/DEtFEcvFZn/Sitecore-Developer?source=INDE&~=) | Omaha, NE | Remote | Dec 30 |
-| **Deloitte** | [Cyber ServiceNow - Senior Technical Consultant](https://www.linkedin.com/jobs/view/4500037697/) | Arlington, VA +5 more | Remote | Dec 30 |
-| **Sherpa 6** | [Solution Architect- Cybersecurity & Zero Trust](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756854) | United States | Remote | Dec 30 |
-| **Kuikco** | [English Android Rater - United States (Remote)](https://www.linkedin.com/jobs/view/4507069188/) | United States | Remote | Dec 30 |
-| **Wisepath Financial Group** | [Senior Data Acquisition Engineer — Web Scraping & Automation](https://wisepathgroup.applytojob.com/apply/PXFF0eXS6z/Senior-Data-Acquisition-Engineer-Web-Scraping-Automation?source=BuiltInNationwide) | High Point, NC | Remote | Dec 30 |
-| **NTT DATA** | [Senior Full Stack Python Engineer (Databricks & AI/GenAI)](https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?SearchString=&StatesString=&a=vtjdnw5v1z1v2psgylbu76nbkkhb0y080epfxtsjq71b065808wxj6cim4ud5upr&compid=1%2C&id=33800904&source=indeed.com) | Atlanta, GA | Remote | Dec 30 |
-| **SoLo Funds** | [Senior Infrastructure and Security Engineer](https://jobs.ashbyhq.com/SoLo%20Funds/ed97421c-824a-4c17-892b-bee7f18ad0a2) | United States | Remote | Dec 30 |
-| **TRT** | [Consulting Engineer - Cybersecurity Advanced Technical Expert](https://www.linkedin.com/jobs/view/4506242041/) | Dallas, TX | Remote | Dec 30 |
-| **Ad Hoc** | [Staff DevOps Eng](https://adhoc.team/careers/jobs/?ashby_jid=be90b333-c7ba-4570-b45a-c96e0c84d35d) | Mc Lean | Remote | Dec 30 |
-| ↳ | [DevOps Engingeering Lead](https://adhoc.team/careers/jobs/?ashby_jid=34b6b674-5c4c-4c41-823e-1e8422969102) | Mc Lean | Remote | Dec 30 |
-| **Mindex** | [Snowflake Data Engineer (Matillion)](https://www.linkedin.com/jobs/view/4506564718/) | Rochester, NY | Remote | Dec 30 |
-| **Pearson** | [Senior Manager, Data Engineering](https://pearson.jobs/honolulu-hi/senior-manager-data-engineering/6122B6E131084BEDBC9F2BC712A6F5D2/job/) | United States | Remote | Dec 30 |
-| **ABCO Facility Maintenance** | [AI Automation Developer (Claude, SQL, .NET), Part-time](https://www.linkedin.com/jobs/view/4507519715/) | St. Louis, MO +3 more | Remote | Dec 30 |
-| ↳ | [AI Automation Developer (Claude, SQL, .NET), Full-time](https://www.linkedin.com/jobs/view/4507514817/) | Manchester, NH +10 more | Remote | Dec 30 |
-| ↳ | [AI Automation Developer (Claude, SQL, .NET), Contract](https://www.linkedin.com/jobs/view/4507516750/) | Manchester, NH | Remote | Dec 30 |
-| **Access Healthcare** | [Platform Engineer, AI Products](https://www.linkedin.com/jobs/view/4507082934/) | United States | Remote | Dec 30 |
-| **ExaTech** | [QA Engineer with Playwright ,Ometria (CDP) and Loyalty Experience](https://www.linkedin.com/jobs/view/4507389055/) | United States | Remote | Dec 30 |
-| **NR Consulting** | [Data Engineer – Talend / Snowflake](https://www.linkedin.com/jobs/view/4505034700/) | United States | Remote | Dec 30 |
-| **Children's Nebraska** | [Interface Analyst / Information Technology](https://egnx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25284/) | Omaha, NE | Remote | Dec 30 |
-| **Hyring** | [Sr. Mean/ Mern Developer](https://www.linkedin.com/jobs/view/4506851006/) | Santa Clara, CA | Remote | Dec 30 |
-| **ClearLync** | [Guidewire InsuranceNow Java Development Trainee](https://justjoin.it/job-offer/clearlync-guidewire-insurancenow-java-development-trainee-land-o-lakes-java-ac66d71b) | Land O' Lakes, FL | Remote | Dec 30 |
-| **Sriven Systems** | [Information Security Specialist( AI Penetration Tester)](https://www.linkedin.com/jobs/view/4507060247/) | United States | Remote | Dec 30 |
-| **Itential** | [AI GTM Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761335) | United States | Remote | Dec 30 |
-| **Trantor** | [Customer Success Engineer – Prisma Cloud](https://www.linkedin.com/jobs/view/4494773934/) | United States | Remote | Dec 30 |
-| **Highmark** | [Lead Decision Support Analyst – Python Developer](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Lead-Decision-Support-Analyst---Python-Developer_J291244) | Home, WA | Remote | Dec 30 |
-| **Aneka Talent Solutions** | [SAP Fiori SAP Developer / Technical Consultant](https://www.linkedin.com/jobs/view/4506814877/) | United States | Remote | Dec 30 |
-| **Lean TECHniques** | [Data Engineer](https://jobs.ashbyhq.com/leantechniques/44977c7b-5296-459f-bdb4-eaf01ce0fd31) | Louisiana +1 more | Remote | Dec 30 |
-| **Inspira Financial** | [Security Engineer I-0128](https://recruiting.adp.com/srccsh/public/RTI.home?c=2202139&d=ExternalCareerSite&idUnique=5001244303606&r=5001244303606&rb=INDEED) | Oak Brook, IL | Remote | Dec 30 |
-| **Burtch Works** | [Information Security Analyst - Red Team](https://www.linkedin.com/jobs/view/4507322372/) | United States | Remote | Dec 30 |
-| **Deviark** | [FULLSTACK DEVELOPER (JAVASCRIPT)](https://www.linkedin.com/jobs/view/4505329477/) | Center, IN | Remote | Dec 30 |
-| **Convergenz** | [Junior OneStream Developer](https://www.linkedin.com/jobs/view/4507310044/) | Washington, DC | Remote | Dec 30 |
-| **IST** | [IT Systems Engineer I, II, or III](https://www.linkedin.com/jobs/view/4506575316/) | Atlanta, GA | Remote | Dec 30 |
-| **Prudentia Sciences** | [Principal Applied AI Engineer](https://www.linkedin.com/jobs/view/4505311577/) | California City, CA | Remote | Dec 30 |
-| **ETFbook** | [Senior Platform Engineer (Data Platform)](https://www.linkedin.com/jobs/view/4505097162/) | United States | Remote | Dec 30 |
-| **SANS** | [Ai/ML Data Engineer with Databricks, Spark/Pyspark](https://www.linkedin.com/jobs/view/4505053050/) | Wisconsin, WI | Remote | Dec 30 |
-| **Turing Enterprise** | [Senior Cybersecurity Expert](https://jobs.workable.com/view/ke4pRmE9FcDSb1xftYvgx7) | Seattle, WA +1 more | Remote | Dec 30 |
-| ↳ | [Principal Cybersecurity Expert](https://jobs.workable.com/view/pzvBX1bAcM3uNQRqYHrayG) | New York City, NY | Remote | Dec 30 |
-| ↳ | [Cybersecurity Expert](https://jobs.workable.com/view/oWr3eLW2eeW4CphLRAGxVe) | New York City, NY +1 more | Remote | Dec 30 |
-| **Kaiser Permanente** | [Data Reporting and Analytics Consultant III, Programming - Python, SQL, Research (Durational w/ Benefits)](https://www.linkedin.com/jobs/view/4506209685/) | Seattle, WA | Remote | Dec 30 |
-| **UST** | [Senior PySpark Developer / AWS Data Engineer](https://www.linkedin.com/jobs/view/4505348194/) | Chicago, IL | Remote | Dec 30 |
-| ↳ | [AWS Cloud Database Administrator](https://www.linkedin.com/jobs/view/4505338706/) | Chicago, IL | Remote | Dec 30 |
-| **Quantum World Technologies** | [Python Developer](https://www.linkedin.com/jobs/view/4506855138/) | United States | Remote | Dec 30 |
-| ↳ | [Lead Boomi Integration Developer](https://www.linkedin.com/jobs/view/4506863711/) | Jersey City, NJ | Remote | Dec 30 |
-| **United States Senate Federal Credit Union** | [Data Engineer](https://ussfcu.atsondemand.com/index.cfm?CID=512806&JID=917913&fuseaction=512806.viewjobdetail&source=Indeed) | United States | Remote | Dec 30 |
-| **The Baer Group** | [SAP Fiori Developer (17841)](https://www.linkedin.com/jobs/view/4505307782/) | Herndon, VA | Remote | Dec 30 |
-| **Virtue America** | [Industrial Automation Engineer](https://www.linkedin.com/jobs/view/4506224392/) | United States | Remote | Dec 30 |
-| **Lifespan** | [Cloud Engineer II](https://brownhealth.wd12.myworkdayjobs.com/en-US/External_Careers/job/Remote/Cloud-Engineer-II_JR-113072) | United States | Remote | Dec 30 |
-| **Lincoln Financial** | [Lead Cyber IR Analyst](https://jobs.lincolnfinancial.com/job/Greensboro-Lead-Cyber-IR-Analyst-NC-27395/1461493600/?campaignId=3&feedId=92800) | Greensboro, NC | Remote | Dec 30 |
-| ↳ | [Lead Cyber Defense Analyst](https://jobs.lincolnfinancial.com/job/Charlotte-Lead-Cyber-Defense-Analyst-NC-28201/1461495100/?campaignId=3&feedId=92800) | Charlotte, NC | Remote | Dec 30 |
-| **Lincoln Financial Media** | [Lead Cyber IR Analyst](https://jobs.lincolnfinancial.com/job/Greensboro-Lead-Cyber-IR-Analyst-NC-27395/1461493600/) | Greensboro, NC | Remote | Dec 30 |
-| ↳ | [Lead Cyber Defense Analyst](https://jobs.lincolnfinancial.com/job/Charlotte-Lead-Cyber-Defense-Analyst-NC-28201/1461495100/) | Charlotte, NC | Remote | Dec 30 |
-| **Raas Infotek** | [ABAP Developer/Architect](https://www.linkedin.com/jobs/view/4507089799/) | United States | Remote | Dec 30 |
-| ↳ | [ABAP Developer](https://www.linkedin.com/jobs/view/4507087870/) | United States | Remote | Dec 30 |
-| ↳ | [ServiceNow Developer - ITAM](https://www.linkedin.com/jobs/view/4507071307/) | United States | Remote | Dec 30 |
-| **GoFasti** | [1222 - .Net Solutions Architect](https://careers.gofasti.com/job-application/6307431004?gh_jid=6307431004) | United States | Remote | Dec 30 |
-| ↳ | [1221 - Fullstack Developer (.Net & Angular)](https://careers.gofasti.com/job-application/6307430004?gh_jid=6307430004) | United States | Remote | Dec 30 |
-| **Seneca Resources** | [Mid Appian Developer](https://www.linkedin.com/jobs/view/4506562274/) | Washington, DC | Remote | Dec 30 |
-| ↳ | [Senior Power BI/Qlik Developer](https://www.linkedin.com/jobs/view/4506285288/) | Washington, DC | Remote | Dec 30 |
-| ↳ | [Jr. Data Analytics Developer](https://www.linkedin.com/jobs/view/4506280628/) | Washington, DC | Remote | Dec 30 |
-| **L3Harris** | [Senior Specialist, Application Developer - Full Stack Developer](https://careers.harris.com/job/-/-/4832/105227937104) | United States +1 more | Remote | Dec 30 |
-| **Arrow Electronics** | [CCoE, Cloud Architect](https://www.linkedin.com/jobs/view/4507305664/) | Dover, DE +2 more | Remote | Dec 30 |
-| **Reinsurance Group of America** | [Senior AI Engineer](https://www.linkedin.com/jobs/view/4507344387/) | Chesterfield, MO | Remote | Dec 30 |
-| **SAIC** | [FPGA/Embedded Hardware Design Engineer](https://www.linkedin.com/jobs/view/4492062249/) | College Park, MD | Remote | Dec 30 |
-| **NexGen Tech Solutions** | [Python Developer – Python Migration & AI](https://www.linkedin.com/jobs/view/4507075936/) | United States | Remote | Dec 30 |
-| **eClinical Solutions** | [Principal Data Engineer](https://www.linkedin.com/jobs/view/4507334308/) | Mansfield, MA | Remote | Dec 30 |
-| **Redbock - an NES Fircroft** | [Sr Clinical Programmer](https://www.linkedin.com/jobs/view/4505825321/) | United States | Remote | Dec 30 |
-| **Saige Partners** | [Senior Information Technology Business Analyst](https://www.linkedin.com/jobs/view/4505598341/) | Sun Prairie, WI | Remote | Dec 30 |
-| **Fusion Global Solutions** | [(Oracle Cloud) ERP Developer](https://www.linkedin.com/jobs/view/4505342905/) | Washington, DC | Remote | Dec 30 |
-| **QualityAI** | [Power Platform Developer](https://careers.quality-ai.com/job/Santa-Clara-Power-Platform-Developer-CA-95054/62724644/) | Santa Clara, CA | Remote | Dec 30 |
-| **Healthcare IT Leaders** | [(Oracle Cloud) ERP Developer](https://www.linkedin.com/jobs/view/4505830334/) | United States | Remote | Dec 30 |
-| **Texas Sports Academy** | [Sports Mobile App Developer](https://apply.workable.com/texas-sports-academy-main/j/FCD2FFABC4/) | United States | Remote | Dec 30 |
-| **Gainwell Technologies** | [Senior Claims Payer System Batch Developer (LINUX/C/SQL)](https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Claims-Payer-System-Batch-Developer-%28LINUXCSQL%29-WI-99999/1461703900/) | Wisconsin, WI | Remote | Dec 30 |
-| ↳ | [Senior Batch Developer (LINUX/C/SQL)](https://www.linkedin.com/jobs/view/4505322469/) | Wisconsin, WI +1 more | Remote | Dec 30 |
-| **PKA Advocates** | [AI Engineer](https://www.linkedin.com/jobs/view/4504210451/) | United States | Remote | Dec 30 |
-| **Piper Companies** | [Technical Program Manager - Cyber Resilience Act](https://www.linkedin.com/jobs/view/4506286630/) | Raleigh, NC | Remote | Dec 30 |
-| **Celebal Technologies** | [Databricks Champion (Principal / Staff Data Engineer)](https://www.linkedin.com/jobs/view/4505347342/) | United States | Remote | Dec 30 |
-| **Rang Technologies** | [SAP Fiori Developer](https://www.linkedin.com/jobs/view/4507302804/) | United States | Remote | Dec 30 |
-| ↳ | [z/OS Systems Hardware Programmer](https://www.linkedin.com/jobs/view/4507087412/) | United States | Remote | Dec 30 |
-| **SEIDOR NORTH AMERICA** | [SAP Cloud ERP – Functional Architect / Lead Configuration Expert](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762029/SEIDOR-North-America/SAP-Cloud-ERP-Functional-Architect-Lead-Configuration-Expert?source=Indeed_Feed) | United States | Remote | Dec 30 |
-| **Worcester Polytechnic Institute** | [Assistant Teaching Professor in Systems Engineering](https://www.linkedin.com/jobs/view/4506899819/) | Worcester, MA | Remote | Dec 30 |
-| **KPG99** | [M365 Application Developer--Only W2](https://www.linkedin.com/jobs/view/4506827437/) | United States | Remote | Dec 30 |
-| **Texas Sports Academy Main** | [Sports Mobile App Developer](https://jobs.workable.com/view/2zocUgvwoZT9HZiNEY3hF7) | United States | Remote | Dec 30 |
-| **Vanderbilt Health** | [Term Data Engineer](https://vumc.wd1.myworkdayjobs.com/en-US/vumccareers/job/Nashville-TN/Data-Engineer_R-73196) | Nashville, TN | Remote | Dec 30 |
-| **FastTek Global** | [Workflow Java Developer](https://www.linkedin.com/jobs/view/4507087890/) | United States | Remote | Dec 30 |
-| **Ensono** | [Senior Mainframe Systems Programmer - CICS](https://www.linkedin.com/jobs/view/4499045351/) | Downers Grove, IL | Remote | Dec 30 |
-| **Roamler** | [Medior PHP Developer](https://roamlercareers.recruitee.com/o/medior-php-developer/c/new) | West Virginia | Remote | Dec 30 |
-| **Biagi Bros Transportation** | [.NET Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761924) | Napa, CA | Remote | Dec 30 |
-| **Catapult Solutions Group** | [Nutanix Cloud Infrastructure Deployment Engineer](https://www.linkedin.com/jobs/view/4505807791/) | United States | Remote | Dec 30 |
-| **Arkhya Tech** | [GCP Looker/ BI Developer](https://www.linkedin.com/jobs/view/4507064535/) | United States | Remote | Dec 30 |
-| **Biagi Bros** | [.NET Developer](https://www.linkedin.com/jobs/view/4507327975/) | Napa, CA | Remote | Dec 30 |
-| **Hallmark Global Solutions** | [Mainframe Hogan Umbrella Developer](https://www.linkedin.com/jobs/view/4505801860/) | United States | Remote | Dec 30 |
-| ↳ | [Mainframe Developer](https://www.linkedin.com/jobs/view/4506228579/) | United States | Remote | Dec 30 |
-| ↳ | [Hogan Umbrella Mainframe Developer](https://www.linkedin.com/jobs/view/4505826122/) | United States | Remote | Dec 30 |
-| **Tier One Technologies** | [COBOL/CICS Developer - Payroll applications (US Citizen)](https://www.linkedin.com/jobs/view/4507303551/) | Indianapolis, IN | Remote | Dec 30 |
-| **Infoshare Systems** | [ArcherIRM Developer](https://www.linkedin.com/jobs/view/4505591222/) | United States | Remote | Dec 30 |
-| **Talenzaa** | [Windchill Developer](https://www.linkedin.com/jobs/view/4505801892/) | United States | Remote | Dec 30 |
-| **KTek Resourcing** | [AWS Cloud Migration Architect](https://www.linkedin.com/jobs/view/4507372836/) | United States | Remote | Dec 30 |
-| **Rosewood Hotel Group** | [Analyst, Cybersecurity Operations, Global](https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Dallas-Analyst-Cybersecurity-Operations-Global/433041) | Dallas, TX | Remote | Dec 30 |
-| **Memorial Hospital** | [Information Security Analyst Full Time Day Shift](https://pipeline.rec.pro.ukg.net/PIP1500PPLN/JobBoard/e4b8ba2e-3c6c-4bfd-ae60-9449295e6adf/OpportunityDetail?opportunityId=1d82cd3c-3195-4bec-af5e-5b5ab6760924) | Oregon | Remote | Dec 30 |
-| **Pipeline Health** | [Information Security Analyst Full Time Day Shift](https://pipeline.rec.pro.ukg.net/PIP1500PPLN/JobBoard/663afd70-7892-48da-a106-a2deaafde171/OpportunityDetail?opportunityId=1d82cd3c-3195-4bec-af5e-5b5ab6760924) | Oregon | Remote | Dec 30 |
-| **Kodeva** | [.Net Technical Architect with GCP](https://www.linkedin.com/jobs/view/4506815547/) | United States | Remote | Dec 30 |
-| **VRIZE** | [AWS Connect Developer](https://www.linkedin.com/jobs/view/4506813731/) | United States | Remote | Dec 30 |
-| **Rower** | [Senior Power BI Developer, UI/UX and Analytics Lead](https://www.linkedin.com/jobs/view/4507324738/) | Atlanta, GA | Remote | Dec 30 |
-| **Defense Information Systems Agency** | [IT Cybersecurity Specialist (SYSANALYSIS/INFOSEC)](https://www.linkedin.com/jobs/view/4506505173/) | Gunter Grove, AL +4 more | Remote | Dec 30 |
-| **STAFFXPERT** | [Cyber Security Analyst](https://www.linkedin.com/jobs/view/4505031143/) | United States | Remote | Dec 30 |
-| **Haystack** | [Information Technology Business Analyst](https://www.linkedin.com/jobs/view/4505805541/) | United States | Remote | Dec 30 |
-| **Wesco** | [Senior IBM Sterling Integrator Developer](https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/36888) | Glenview, IL | Remote | Dec 30 |
-| **NLB** | [Lead SQL Developer](https://www.linkedin.com/jobs/view/4506209991/) | Texas, TX | Remote | Dec 30 |
-| **Precision Technologies** | [Full Stack Dotnet Developer](https://www.linkedin.com/jobs/view/4505588481/) | United States | Remote | Dec 30 |
-| **Infinite Computer Solutions** | [Senior C/Linux Developer](https://www.linkedin.com/jobs/view/4505593319/) | United States | Remote | Dec 30 |
-| **Lorven Technologies** | [Oracle Risk Management Cloud Consultant](https://www.linkedin.com/jobs/view/4506228387/) | United States | Remote | Dec 30 |
-| **Unisys** | [Senior COBOL Programmer, zOS Mainframe](https://unisys.wd5.myworkdayjobs.com/External/job/Senior-COBOL-Programmer--zOS-Mainframe_REQ577795) | Virtual / Travel, PA | Remote | Dec 30 |
-| ↳ | [COBOL Programmer, zOS Mainframe](https://unisys.wd5.myworkdayjobs.com/External/job/COBOL-Programmer--zOS-Mainframe_REQ577796) | Virtual / Travel, PA +1 more | Remote | Dec 30 |
-| **Datavail** | [Power BI Developer](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2059) | United States | Remote | Dec 30 |
-| **Stitch Fix** | [Principal Full-Stack Data Scientist - Foundational Models](https://www.stitchfix.com/careers/jobs?gh_jid=8521715&gh_jid=8521715) | United States | Remote | Dec 30 |
-| **Softthink Solutions** | [Mainframe Developer](https://softthink-solutions-inc.careerplug.com/jobs/3753319) | United States | Remote | Dec 30 |
-| **Europa Search** | [Cyber Forensic Analyst](https://www.linkedin.com/jobs/view/4506222184/) | United States | Remote | Dec 30 |
-| **Purple Drive Technologies** | [ServiceNow CMDB Developer](https://www.linkedin.com/jobs/view/4506269624/) | Boulder, CO | Remote | Dec 30 |
-| **Installation Made Easy** | [Director - Information Security](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=98301773-e68b-4e39-a97b-745c0460efd9&jobId=580151&lang=en_US&source=IN) | United States | Remote | Dec 30 |
-| **VySystems** | [Senior Kafka Administrator / Kafka Lead – Data Streaming & Cloud](https://www.linkedin.com/jobs/view/4507099853/) | Austin, TX | Remote | Dec 30 |
-| **Booz Allen Hamilton** | [Cyber Threat Specialist](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lorton-VA/Cyber-Threat-Specialist_R0255890) | Lorton, VA | Remote | Dec 30 |
-| **Concurrent Investment Advisors** | [Cybersecurity Manager](https://poweredbyconcurrent.pinpointhq.com/postings/ee51428b-3738-40b0-b8da-9c95e5de8ec8) | Tampa, FL | Remote | Dec 30 |
-| **Allucent** | [Principal Clinical Programmer](https://jobs.workable.com/view/wHwxmU9T2LYWcToNbPFwBM) | United States | Remote | Dec 30 |
-| **CrowdStrike** | [Sr. AI Engineer, Marketing Systems (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Full-Stack-Engineer--Remote-_R29072-1?source=BuiltInNationwide) | United States | Remote | Dec 29 |
-| ↳ | [Infrastructure Engineer III, TechOps CICD Image Management (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174?source=BuiltInNationwide) | United States | Remote | Dec 29 |
-| ↳ | [Principal AI Engineer, AI Systems (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Principal-AI-Engineer--AI-Systems--Remote-_R31491) | United States | Remote | Dec 29 |
-| **Elastic** | [Senior Platform Engineer (RevTech Engineering)](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320) | United States | Remote | Dec 29 |
-| **CVS Health** | [Senior Software Development Engineer (SRE & Production Support)](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Senior-Software-Development-Engineer--SRE---Production-Support--Engineer_R1138601) | Illinois +1 more | Remote | Dec 29 |
-| ↳ | [Executive Director, Cyber Performance and Insights](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Executive-Director--Cyber-Performance-and-Insights_R1122708-1) | Work At Home-Rhode Island, RI | Remote | Dec 29 |
-| **RTX** | [Lead Full Stack Engineer](https://www.linkedin.com/jobs/view/4490685930/) | Hartford, CT | Remote | Dec 29 |
-| **NVIDIA** | [Senior Offensive Security Engineer – Data Center Systems](https://www.linkedin.com/jobs/view/4490202445/) | North Carolina, NC +1 more | Remote | Dec 29 |
-| **GE Vernova** | [HMI/Cybersecurity Field Engineer](https://www.linkedin.com/jobs/view/4505833090/) | Boston, MA | Remote | Dec 29 |
-| **General Dynamics** | [Cloud Security Information Analyst](https://www.gdit.com/careers/job/98892b854/cloud-security-information-analyst/) | United States +1 more | Remote | Dec 29 |
-| **JPMorgan Chase** | [AI/ML Engineer - Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/210819573) | Jersey City, NJ | Remote | Dec 29 |
-| **Cognizant** | [ETL & SQL Test Automation Engineer](https://careers.cognizant.com/global-en/jobs/00071361302/etl-sql-test-automation-engineer/) | Phoenix, AZ | Remote | Dec 29 |
-| ↳ | [QA Automation Engineer (ETL, Database Testing)](https://careers.cognizant.com/global-en/jobs/00071730892/qa-automation-engineer-etl-database-testing/) | Phoenix, AZ | Remote | Dec 29 |
-| **IBM** | [Management Consultant - Data Engineer](https://www.linkedin.com/jobs/view/4505032748/) | Jefferson City, MO | Remote | Dec 29 |
-| **Accenture** | [Analytics FDI Design / Developer 2](https://job-boards.greenhouse.io/accenturefederalservices/jobs/4714104006?gh_jid=4714104006&gh_src=t9nqq5b86us) | Arlington, VA | Remote | Dec 29 |
-| **Progressive** | [Lead ServiceNow Developer](https://careers.progressive.com/en/jobs/18606350-lead-servicenow-developer?tm_company=90779&tm_event=view&tm_job=263787) | United States | Remote | Dec 29 |
-| **CareFirst** | [Lead Software Engineer (Remote)](https://carefirstcareers.ttcportals.com/jobs/18598734-lead-software-engineer-remote?tm_company=2380&tm_event=view&tm_job=22850-1A) | Baltimore, MD | Remote | Dec 29 |
-| **Atria Health** | [Senior Software Engineer, Product - Remote US](https://www.atria.org/careers/4568839009?gh_jid=4568839009) | United States | Remote | Dec 29 |
-| ↳ | [Network Engineer](https://www.atria.org/careers/4570219009?gh_jid=4570219009) | United States | Remote | Dec 29 |
-| **Atria Health and Research Institute** | [Senior Software Engineer, Product - Remote US](https://www.atria.org/careers/4568839009?gh_jid=4568839009&gh_src=3h03pa929us) | Austin, TX +6 more | Remote | Dec 29 |
-| ↳ | [Network Engineer](https://www.atria.org/careers/4570219009?gh_jid=4570219009&gh_src=jph4wo8j9us) | United States | Remote | Dec 29 |
-| **Cisco** | [Data Engineer- Supply Chain (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032698EXTERNALENGLOBAL/Data-Engineer-Supply-Chain-Remote) | Portland, OR | Remote | Dec 29 |
-| **Koniag Professional Services** | [DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17656) | Washington, DC | Remote | Dec 29 |
-| ↳ | [Sr DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17676) | Chantilly, VA | Remote | Dec 29 |
-| ↳ | [Senior DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17672) | Chantilly, VA | Remote | Dec 29 |
-| **WithMe** | [Sr Software Engineer](https://www.linkedin.com/jobs/view/4507099684/) | Chicago, IL | Remote | Dec 29 |
-| **Optum** | [Lead AI/ML Engineer - Digital Experience - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407801&lang=en) | Eden Prairie, MN | Remote | Dec 29 |
-| ↳ | [AI/ML Engineer- Digital Experience - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407803&lang=en) | Eden Prairie, MN | Remote | Dec 29 |
-| **LTM** | [.Net Support Engineer - Remote](https://www.linkedin.com/jobs/view/4507048479/) | Jersey City, NJ | Remote | Dec 29 |
-| **Koniag Government Services** | [Sr DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/kgs/candidateportal/jobs/17676) | Chantilly, VA | Remote | Dec 29 |
-| ↳ | [Senior DevOps Engineer (Remote)](https://www.linkedin.com/jobs/view/4505839265/) | Chantilly, VA | Remote | Dec 29 |
-| **Onyx Point** | [Cloud Software Engineer 2-KR-5886](https://onyxpointinc.catsone.com/careers/46015-General/jobs/16885274-Cloud-Software-Engineer-2KR5886/?ref=Indeed) | Hanover, MD | Remote | Dec 29 |
-| ↳ | [Cloud Software Engineer 1-KR--6290](https://onyxpointinc.catsone.com/careers/46015-General/jobs/16885267-Cloud-Software-Engineer-1KR6290/?ref=Indeed) | Hanover, MD | Remote | Dec 29 |
-| **AxisCare** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506216678/) | Waco, TX | Remote | Dec 29 |
-| **Yochana** | [Contract role: Agentic AI Engineer at Bellevue, WA (Remote) - Open for W2](https://www.linkedin.com/jobs/view/4505825308/) | Bellevue, WA | Remote | Dec 29 |
-| ↳ | [SAP Fiori Developer - (S/4HANA Conversion & Cloud Migration)](https://www.linkedin.com/jobs/view/4505805202/) | United States | Remote | Dec 29 |
-| **Weave** | [Staff Software Engineer-Messaging](https://www.linkedin.com/jobs/view/4507310123/) | Lehi, UT | Remote | Dec 29 |
-| **ClickHouse** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | San Francisco, CA | Remote | Dec 29 |
-| **Veritas Partners** | [Senior Developer (Remote, Greater NYC)](https://www.linkedin.com/jobs/view/4505025504/) | New York City, NY | Remote | Dec 29 |
-| **CodeRoad** | [Senior Software Engineer (Java & Agentic AI)](https://www.linkedin.com/jobs/view/4506835348/) | Latin America | Remote | Dec 29 |
-| **Zeektek** | [QA Engineer – Healthcare (Facets) API & Integration Testing (Manual & Automation) 100% Remote](https://www.linkedin.com/jobs/view/4505802850/) | United States | Remote | Dec 29 |
-| **Pro Integrate** | [Software Engineer, Platform Engineering](https://www.linkedin.com/jobs/view/4505862023/) | United States | Remote | Dec 29 |
-| **Cedar** | [Sr. Software Engineer (Corporate Acceleration)](https://www.linkedin.com/jobs/view/4506883828/) | New York City, NY | Remote | Dec 29 |
-| **PTR Global** | [Software Engineer IV](https://www.linkedin.com/jobs/view/4506827290/) | Sunnyvale, CA | Remote | Dec 29 |
-| **PUNCH Cyber Analytic Group** | [Senior Software Engineer](https://punch-cyber-analytics-group.breezy.hr/p/54b87864a027-senior-software-engineer/apply?source=BuiltInNationwide) | United States | Remote | Dec 29 |
-| ↳ | [AI/Cybersecurity Research Engineer](https://punch-cyber-analytics-group.breezy.hr/p/459374c9581c-ai-cybersecurity-research-engineer/apply?source=BuiltInNationwide) | United States | Remote | Dec 29 |
-| ↳ | [Cybersecurity Engineer](https://punch-cyber-analytics-group.breezy.hr/p/da368a8d39cf-cybersecurity-engineer/apply?source=BuiltInNationwide) | United States | Remote | Dec 29 |
-| **CenturyLink** | [Lead Software Engineer - Public Sector](https://internaljobs.centurylink.com/job/Remote-Lead-Software-Engineer-Public-Sector/1461467200/) | Oregon | Remote | Dec 29 |
-| **Lumen** | [Lead Software Engineer - Public Sector](https://lumen.eightfold.ai/careers/job/1133917718433) | Oregon +1 more | Remote | Dec 29 |
-| **TPI Global Solutions** | [Software Engineer](https://www.linkedin.com/jobs/view/4499994218/) | United States | Remote | Dec 29 |
-| ↳ | [Security Engineer – Zero Trust and Secure Access to AI](https://www.linkedin.com/jobs/view/4505302578/) | United States | Remote | Dec 29 |
-| ↳ | [Cyber Security Compliance Analyst](https://www.linkedin.com/jobs/view/4505308056/) | Akron, OH | Remote | Dec 29 |
-| **Republic Space** | [Sr. Software Engineer (Contract)](https://www.linkedin.com/jobs/view/4505092571/) | Merritt Island, FL | Remote | Dec 29 |
-| ↳ | [Sr. Software Systems Engineer](https://www.linkedin.com/jobs/view/4505094433/) | Merritt Island, FL | Remote | Dec 29 |
-| ↳ | [Project Engineer - Flight Software (Contract)](https://www.linkedin.com/jobs/view/4505081996/) | Merritt Island, FL | Remote | Dec 29 |
-| ↳ | [Principal Software Systems Engineer (Contract)](https://www.linkedin.com/jobs/view/4505095398/) | Merritt Island, FL | Remote | Dec 29 |
-| ↳ | [Sr. Systems Engineer (Modeling & Analysis)](https://www.linkedin.com/jobs/view/4505087817/) | Merritt Island, FL | Remote | Dec 29 |
-| **Deterrence Defense** | [Software Engineer, Full Stack (Engineer / Senior / Staff / Senior Staff) – Bay Area, CA or Austin, TX](https://job-boards.greenhouse.io/deterrencedefenseinc/jobs/4571842009) | Fremont, CA | Remote | Dec 29 |
-| **Harrison Clarke** | [Staff Software Engineer](https://www.linkedin.com/jobs/view/4506837871/) | Boston, MA | Remote | Dec 29 |
-| **Skill** | [Senior Software Development Engineer / AI](https://talent.aquent.com/quick-apply/215298/start) | Austin, TX | Remote | Dec 29 |
-| **Akamai** | [Senior Software Engineer - Linux Performance](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4588) | United States | Remote | Dec 29 |
-| **Info Origin** | [Jr AI Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&jobId=580049&selectedMenuKey=CurrentOpenings) | New Jersey +1 more | Remote | Dec 29 |
-| ↳ | [Senior Snowflake AI Engineer (Cortex AI & LLM](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&jobId=580068&selectedMenuKey=CurrentOpenings) | London, OH +1 more | Remote | Dec 29 |
-| ↳ | [Web Developer / Web Accessibility Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&jobId=579965&selectedMenuKey=CurrentOpenings) | Virginia | Remote | Dec 29 |
-| ↳ | [MS Power Platform Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&jobId=579971&selectedMenuKey=CurrentOpenings) | North Carolina | Remote | Dec 29 |
-| **SimonMed** | [Senior Security Engineer](https://jobs.lever.co/simonmed/ed132c1d-f38d-450f-8c78-79a1fff6f3f3) | United States | Remote | Dec 29 |
-| **Somewhere** | [Senior Mobile Engineer - 22507](https://www.linkedin.com/jobs/view/4506854591/) | Latin America | Remote | Dec 29 |
-| **VARITE** | [Systems Engineer - IV](https://www.linkedin.com/jobs/view/4506809640/) | Richmond, VA | Remote | Dec 29 |
-| **Cannon Search** | [Lead Software Engineer](https://www.linkedin.com/jobs/view/4505032521/) | United States | Remote | Dec 29 |
-| ↳ | [Senior Infrastructure Automation Engineer](https://www.linkedin.com/jobs/view/4505320253/) | New York City, NY | Remote | Dec 29 |
-| **pOpshelf** | [Software Engineer II](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/5190) | Goodlettsville, TN | Remote | Dec 29 |
-| ↳ | [PRINCIPAL SOFTWARE ENGINEER](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/5135) | Goodlettsville, TN | Remote | Dec 29 |
-| ↳ | [Senior Software Engineer - Store Systems](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/5181) | Goodlettsville, TN | Remote | Dec 29 |
-| ↳ | [LEAD SOFTWARE ENGINEER (MERCHANDISING)](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/5137) | Goodlettsville, TN | Remote | Dec 29 |
-| **Accellor** | [Senior Software Engineer - Frontend/Full Stack](https://www.linkedin.com/jobs/view/4505030243/) | San Jose, CA | Remote | Dec 29 |
-| ↳ | [Senior Java Developer - Java J2EE, Cursor AI, Claude Code](https://www.linkedin.com/jobs/view/4505025474/) | San Jose, CA | Remote | Dec 29 |
-| **Axiom Global Technologies** | [Senior Infrastructure Engineer – Storage, Windows, Linux & VMware](https://www.linkedin.com/jobs/view/4506223202/) | United States | Remote | Dec 29 |
-| **GAC Solutions** | [REMOTE \_ Informatica IICS & IDQ Developer](https://www.linkedin.com/jobs/view/4505804605/) | United States | Remote | Dec 29 |
-| **Sherpa 6** | [Cybersecurity Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751229/Sherpa-6/Cybersecurity-Engineer?source=Indeed_Feed) | United States | Remote | Dec 29 |
-| **PhillyTech.Co** | [Senior Platform / Applied AI Engineer \| $90 to $105 per hour \| Remote C2H \| Build the Most Powerful AI Coach for an Inc. 500 Coaching Company](https://jobs.smartrecruiters.com/PhillyTechCo/744000169273739-senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-build-the-most-powerful-ai-coach-for-an-inc-500-coaching-company) | Miami, FL | Remote | Dec 29 |
-| **Auguste Escoffier School of Culinary Arts** | [Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759106/Auguste-Escoffier-School-of-Culinary-Arts/Cloud-Engineer?source=Indeed_Feed) | Schaumburg, IL | Remote | Dec 29 |
-| **Artech** | [Software Engineering - Software Engineer II](https://www.linkedin.com/jobs/view/4506119656/) | California City, CA | Remote | Dec 29 |
-| ↳ | [AI / ML Engineer](https://www.linkedin.com/jobs/view/4506117013/) | Austin, TX | Remote | Dec 29 |
-| ↳ | [Senior Programmer](https://www.linkedin.com/jobs/view/4507306257/) | Downey, CA | Remote | Dec 29 |
-| ↳ | [Senior Technical Lead – Cybersecurity / Cryptography: 6-9 years (Advanced)](https://www.linkedin.com/jobs/view/4506319168/) | New York City, NY | Remote | Dec 29 |
-| ↳ | [Splunk Cloud Administrator / Engineer](https://www.linkedin.com/jobs/view/4506105725/) | Hyde Park, NY | Remote | Dec 29 |
-| ↳ | [Lead Developer](https://www.linkedin.com/jobs/view/4504888507/) | New York City, NY | Remote | Dec 29 |
-| **Software Solutions at i3 Verticals** | [Principal Software Engineer](https://recruiting2.ultipro.com/IVE1000IVEC/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=c40cdda3-d783-4938-8900-d7ab04229848) | Nashville, TN | Remote | Dec 29 |
-| **Umbra** | [Senior Radar Systems Engineer](https://www.linkedin.com/jobs/view/4507094391/) | Reston, VA | Remote | Dec 29 |
-| **Norm Ai** | [Staff Software Engineer – Norm Compliance](https://www.linkedin.com/jobs/view/4506838106/) | United States | Remote | Dec 29 |
-| ↳ | [Senior Software Engineer – Norm Compliance](https://www.linkedin.com/jobs/view/4506834226/) | United States | Remote | Dec 29 |
-| **Point C** | [Cloud Infrastructure & Telephony Engineer](https://www.linkedin.com/jobs/view/4505312393/) | United States | Remote | Dec 29 |
-| **Resolve Tech Solutions** | [Forward Deployment Engineer (FDE) – Full Stack, Agentic AI & Machine Learning](https://www.linkedin.com/jobs/view/4505820354/) | Texas, TX | Remote | Dec 29 |
-| **Spectraforce Technologies** | [Senior Java Backend Engineer](https://spectraforce.com/Careers/JobDetails.html?OrgId=1&UserId=6965&jobid=94128b72-8566-4f38-bb2e-fd2f4f7cb1d8&refr=99&source=localJobNetwork) | Raleigh, NC | Remote | Dec 29 |
-| ↳ | [QA Engineer, Digital Assets](https://spectraforce.com/Careers/JobDetails.html?OrgId=1&UserId=6965&jobid=6669b904-e17f-4180-adb3-b0c21cb04f57&refr=99&source=localJobNetwork) | Raleigh, NC | Remote | Dec 29 |
-| **Pavago** | [Full Stack Engineer](https://jobs.workable.com/view/565wVymUkTEUPC5rLWbdqt) | United States | Remote | Dec 29 |
-| **Porter Cares** | [Senior Software Engineer](https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26) | United States | Remote | Dec 29 |
-| **salesforce.com** | [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) | Mississippi, MS | Remote | Dec 29 |
-| **BV Tech** | [UI Engineering Lead](https://brightvisiontechnologies.applytojob.com/apply/f8FnX5cpBT/UI-Engineering-Lead?source=INDE&~=) | Council Bluffs, IA | Remote | Dec 29 |
-| ↳ | [Design Systems Engineer](https://brightvisiontechnologies.applytojob.com/apply/WZM7Hfxxap/Design-Systems-Engineer?source=INDE&~=) | Glendale, CA | Remote | Dec 29 |
-| ↳ | [Senior Full Stack TypeScript Engineer](https://brightvisiontechnologies.applytojob.com/apply/xxjquQuj9d/Senior-Full-Stack-TypeScript-Engineer?source=INDE&~=) | Whitehall, OH | Remote | Dec 29 |
-| ↳ | [Accessibility UI Developer](https://brightvisiontechnologies.applytojob.com/apply/qQ7kQBv1Nr/Accessibility-UI-Developer?source=INDE&~=) | West Chester, OH | Remote | Dec 29 |
-| ↳ | [Python Automation Developer](https://brightvisiontechnologies.applytojob.com/apply/8Izs6XJxSJ/Python-Automation-Developer?source=INDE&~=) | Maitland, FL | Remote | Dec 29 |
-| ↳ | [Web Application Architect](https://brightvisiontechnologies.applytojob.com/apply/aj9kJMlhD9/Web-Application-Architect?source=INDE&~=) | Ucon, ID | Remote | Dec 29 |
-| ↳ | [Kotlin Backend Developer](https://brightvisiontechnologies.applytojob.com/apply/NcROfhPCZa/Kotlin-Backend-Developer?source=INDE&~=) | Ucon, ID | Remote | Dec 29 |
-| ↳ | [Ruby on Rails Developer](https://brightvisiontechnologies.applytojob.com/apply/EANIozklZm/Ruby-On-Rails-Developer?source=INDE&~=) | Garland, TX | Remote | Dec 29 |
-| ↳ | [Power Automate Developer](https://brightvisiontechnologies.applytojob.com/apply/LJ4VrJllzo/Power-Automate-Developer?source=INDE&~=) | Huston, ID | Remote | Dec 29 |
-| ↳ | [Senior Data Engineer](https://brightvisiontechnologies.applytojob.com/apply/F6mASuke25/Senior-Data-Engineer?source=INDE&~=) | United States | Remote | Dec 29 |
-| ↳ | [Spring Cloud Developer](https://brightvisiontechnologies.applytojob.com/apply/Qkz9XNJ7Lu/Spring-Cloud-Developer?source=INDE&~=) | Prosper, TX | Remote | Dec 29 |
-| ↳ | [Data Engineer](https://brightvisiontechnologies.applytojob.com/apply/O9f7RNMPst/Data-Engineer?source=INDE&~=) | United States | Remote | Dec 29 |
-| ↳ | [WebAssembly Application Developer](https://brightvisiontechnologies.applytojob.com/apply/lVw3lG0p8g/WebAssembly-Application-Developer?source=INDE&~=) | Whitehall, OH | Remote | Dec 29 |
-| ↳ | [Lead Data Engineer](https://brightvisiontechnologies.applytojob.com/apply/g33iPKcNwZ/Lead-Data-Engineer?source=INDE&~=) | United States | Remote | Dec 29 |
-| ↳ | [Next.js Application Developer](https://brightvisiontechnologies.applytojob.com/apply/D2BDtcdLvF/Nextjs-Application-Developer?source=INDE&~=) | Springfield, OH | Remote | Dec 29 |
-| ↳ | [AI Agent Application Developer](https://brightvisiontechnologies.applytojob.com/apply/tSj06Zbjmm/AI-Agent-Application-Developer?source=INDE&~=) | La Vista, NE | Remote | Dec 29 |
-| ↳ | [OutSystems Developer](https://brightvisiontechnologies.applytojob.com/apply/bOdxKYn2zy/OutSystems-Developer?source=INDE&~=) | Ucon, ID | Remote | Dec 29 |
-| ↳ | [Contentful CMS Developer](https://brightvisiontechnologies.applytojob.com/apply/56ciQKU0e0/Contentful-CMS-Developer?source=INDE&~=) | Gahanna, OH | Remote | Dec 29 |
-| ↳ | [Snowflake Developer](https://brightvisiontechnologies.applytojob.com/apply/MAXYkIkS0i/Snowflake-Developer?source=INDE&~=) | United States | Remote | Dec 29 |
-| **State of Colorado** | [Manager, Cloud Operations (Google Cloud) Remote From Anywhere In CO](https://www.governmentjobs.com/careers/colorado/jobs/5591691/manager-cloud-operations-google-cloud-remote-from-anywhere-in-co) | Colorado City, TX +1 more | Remote | Dec 29 |
-| **TechClub** | [Cybersecurity Application Migration Architect \|\| Remote \|\| Contract](https://www.linkedin.com/jobs/view/4507084838/) | Fort Ashby, WV | Remote | Dec 29 |
-| **Hire Ventures** | [Principal Embedded Firmware Engineer](https://hireventures.applytojob.com/apply/KZwUm0rHzy/Principal-Embedded-Firmware-Engineer?source=BuiltInNationwide) | Los Alamitos, CA | Remote | Dec 29 |
-| **Software** | [CID - Software Engineer](https://jobs.dayforcehcm.com/en-US/sagann/sagportal/jobs/1715) | United States | Remote | Dec 29 |
-| **HRUCKUS** | [PeopleSoft Developer - Advanced Software Engineer](https://www.linkedin.com/jobs/view/4494559737/) | New York City, NY | Remote | Dec 29 |
-| **Trilyon** | [Site Reliability Engineer (SRE)](https://www.linkedin.com/jobs/view/4506238849/) | United States | Remote | Dec 29 |
-| **BAE Systems** | [Software Engineering Manager](https://www.linkedin.com/jobs/view/4505314361/) | Merrimack, NH | Remote | Dec 29 |
-| **Roo** | [Software Engineer II](https://job-boards.greenhouse.io/roo/jobs/5520900008) | United States | Remote | Dec 29 |
-| **Tenna** | [Senior Full Stack Software Engineer](https://jobs.lever.co/tenna/d5648c71-c3bd-4694-9864-8859b770dcb8?lever-source=Indeed) | United States | Remote | Dec 29 |
-| ↳ | [Full Stack Software Engineer](https://jobs.lever.co/tenna/dec8e98d-b0e1-4799-b5b1-3344b2ffef3d?lever-source=Indeed) | United States | Remote | Dec 29 |
-| **EPITEC** | [Senior Programmer](https://www.linkedin.com/jobs/view/4507048704/) | Downey, CA | Remote | Dec 29 |
-| **RAZOR** | [Jr. Systems Engineers- DevOps](https://www.linkedin.com/jobs/view/4504471868/) | Rockville, MD | Remote | Dec 29 |
-| ↳ | [DevOps Engineer Mid](https://www.linkedin.com/jobs/view/4504472758/) | Rockville, MD | Remote | Dec 29 |
-| **HYR Global Source** | [Fully Remote - Oracle HCM Cloud OIC Integration Developer - Contract to Hire](https://www.linkedin.com/jobs/view/4506823048/) | United States | Remote | Dec 29 |
-| **Prolific** | [Senior Platform Engineer](https://www.linkedin.com/jobs/view/4507007968/) | New York City, NY | Remote | Dec 29 |
-| **Aquent** | [Test Automation Engineer (AQ-32880)](https://www.linkedin.com/jobs/view/4505049274/) | Austin, TX | Remote | Dec 29 |
-| ↳ | [Java Developer (AQ-32881)](https://www.linkedin.com/jobs/view/4505053043/) | Austin, TX | Remote | Dec 29 |
-| ↳ | [Creative Developer — Media Technology & Tools Design (AQ-32823)](https://www.linkedin.com/jobs/view/4504793838/) | Cupertino, CA | Remote | Dec 29 |
-| **R4 IT SOLUTIONS** | [DevOps/Security Engineer](https://r4-it-solutions.careerplug.com/jobs/3750287) | United States | Remote | Dec 29 |
-| **Miratech** | [Senior Full-Stack Java Engineer (CX domain)](https://jobs.smartrecruiters.com/Miratech1/744000169261289-senior-full-stack-java-engineer-cx-domain-) | New York City, NY +6 more | Remote | Dec 29 |
-| **US Tech Solutions** | [Security Engineer #26-32182](https://www.linkedin.com/jobs/view/4506224248/) | Downey, CA | Remote | Dec 29 |
-| ↳ | [Senior Windows Server Security Engineer # 26-32172](https://www.linkedin.com/jobs/view/4505817399/) | Columbia, SC | Remote | Dec 29 |
-| **VivSoft** | [Senior Cybersecurity Engineer](https://vivsofttechnologiesfa.applytojob.com/apply/y4idkhPrmV/Senior-Cybersecurity-Engineer) | Herndon, VA +1 more | Remote | Dec 29 |
-| ↳ | [Senior Data Engineer](https://vivsofttechnologiesfa.applytojob.com/apply/M1xOoRwQsO/Senior-Data-Engineer) | Herndon, VA +1 more | Remote | Dec 29 |
-| ↳ | [Senior Java Developer](https://vivsofttechnologiesfa.applytojob.com/apply/71OML0Xr67/Senior-Java-Developer?source=INDE&~=) | United States +1 more | Remote | Dec 29 |
-| **Rise8** | [Senior Security Engineer](https://job-boards.greenhouse.io/rise8/jobs/4957053007) | United States | Remote | Dec 29 |
-| **Accord Technologies** | [Cybersecurity Programmer/ Proofpoint Engineer](https://www.linkedin.com/jobs/view/4507304181/) | Columbia, SC | Remote | Dec 29 |
-| **NinjaOne** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506876451/) | United States | Remote | Dec 29 |
-| **Blue River Technology** | [Sr Robotics Software Manager, Perception](https://www.linkedin.com/jobs/view/4493983042/) | United States | Remote | Dec 29 |
-| **PGTEK** | [VMware Network & Security Engineer (NSX / vDefend / Avi)](https://apply.workable.com/j/9FE8C41B92) | United States | Remote | Dec 29 |
-| **Nebius** | [Senior Customer AI Engineer - Token Factory](https://careers.nebius.com/?gh_jid=5082350101) | United States | Remote | Dec 29 |
-| **Hadiamondstar Software Solutions** | [Quality Assurance Automation Engineer](https://www.linkedin.com/jobs/view/4505093570/) | Fairfax, VA | Remote | Dec 29 |
-| **University of Maryland Global Campus** | [Artificial Intelligence (BS Program), Department of Information Technology - Adjunct Faculty](https://umgc.wd1.myworkdayjobs.com/en-US/UMGC_Careers/job/North-America-Remote/Artificial-Intelligence--BS-Program---Department-of-Information-Technology---Adjunct-Faculty_10026545) | United States | Remote | Dec 29 |
-| **Evlo AI** | [Frontend Engineer](https://www.linkedin.com/jobs/view/4506248225/) | Washington, DC +1 more | Remote | Dec 29 |
-| ↳ | [Data Engineer](https://www.linkedin.com/jobs/view/4506256029/) | Atlanta, GA +1 more | Remote | Dec 29 |
-| **SAIC** | [Senior Principal Cloud Computing Engineer](https://www.linkedin.com/jobs/view/4491590611/) | Fort Meade, MD | Remote | Dec 29 |
-| **Pacer Group** | [Java CMS & GraphQL Backend Engineer (AI-Enabled)](https://www.linkedin.com/jobs/view/4505329013/) | United States | Remote | Dec 29 |
-| ↳ | [Business System Analyst \|\| Senior Full-Stack Developer (Java \| .NET Core \| React \| Azure)](https://www.linkedin.com/jobs/view/4505027768/) | United States | Remote | Dec 29 |
-| ↳ | [Pega SSA Developer \|\| Pega Senior System Architect - FEPOC Outbound & ACMP Integrations](https://www.linkedin.com/jobs/view/4505328081/) | United States | Remote | Dec 29 |
-| ↳ | [Pega Administrator & DevOps Lead (Pega 8.x/24.x, Deployment Manager, CI/CD)](https://www.linkedin.com/jobs/view/4505314783/) | United States | Remote | Dec 29 |
-| **Infor** | [Senior Director, Software Development](https://www.linkedin.com/jobs/view/4490194995/) | Atlanta, GA | Remote | Dec 29 |
-| **United Concordia Dental** | [Senior Information Security Engineer - Secure SDLC](https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Senior-Information-Security-Engineer---Secure-SDLC_J291251-1) | Pennsylvania, PA | Remote | Dec 29 |
-| **Highmark** | [Senior Information Security Engineer - Secure SDLC](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Senior-Information-Security-Engineer---Secure-SDLC_J291251-1) | Home, WA | Remote | Dec 29 |
-| ↳ | [Team Manager Information Security and Risk Management](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Team-Manager-Information-Security-and-Risk-Management_J292823) | Home, WA | Remote | Dec 29 |
-| **Synergy Systems** | [Mid-Level C#/.Net API Engineer](https://www.linkedin.com/jobs/view/4506238200/) | Nashville, TN | Remote | Dec 29 |
-| **Altimetrik** | [Generative AI Engineer (AWS) \| Full-time](https://www.linkedin.com/jobs/view/4507059798/) | United States | Remote | Dec 29 |
-| **Gravity Payments** | [Senior DevOps Engineer](https://job-boards.greenhouse.io/gravitypayments17/jobs/4525854009) | United States | Remote | Dec 29 |
-| **Astra** | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | United States | Remote | Dec 29 |
-| **Irvine Technology** | [System Engineering Manager](https://www.linkedin.com/jobs/view/4506249501/) | San Diego, CA | Remote | Dec 29 |
-| **Kelly Science, Engineering, Technology & Telecom** | [Cloud Engineer](https://www.linkedin.com/jobs/view/4506853214/) | United States | Remote | Dec 29 |
-| **SunStream Business Services** | [Senior IT Security Engineer](https://jobs.dayforcehcm.com/fcf/sbscareersite/jobs/646) | Saint Paul, MN | Remote | Dec 29 |
-| **The Squires Group** | [Appian Developer - CLEARED](https://www.linkedin.com/jobs/view/4507099313/) | Arlington, VA | Remote | Dec 29 |
-| **XeneX** | [Certified Security Engineer (XCSE) – SOC](https://xenexsoc.com/careers/certified-security-engineer-xcse-soc/) | Chattanooga, TN | Remote | Dec 29 |
-| **Jama Software** | [Vice President, Information Security & CISO](https://www.jamasoftware.com/company/careers/posting/8521348?gh_jid=8521348&gh_src=qzmvil151us) | United States | Remote | Dec 29 |
-| **Applab** | [AI Engineer](https://www.linkedin.com/jobs/view/4507011513/) | Washington, DC | Remote | Dec 29 |
-| ↳ | [Angular Developer/Technical lead](https://www.linkedin.com/jobs/view/4507004720/) | Three Rivers, MI | Remote | Dec 29 |
-| **Relativity** | [Advanced AI Engineer](https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Washington/Advanced-AI-Engineer_26-0533) | Seattle, WA | Remote | Dec 29 |
-| **AspiringIT** | [Senior Site Reliability Engineer (AWS, New Relic)](https://www.linkedin.com/jobs/view/4506870428/) | Texas, TX | Remote | Dec 29 |
-| **VIRTUOSO TECHNOLOGY CONSULTING** | [AI Application Developer](https://virtuoso-technology-consulting.careerplug.com/jobs/3751443) | United States | Remote | Dec 29 |
-| **Forward Financing** | [Manager, DevOps & SRE](https://jobs.ashbyhq.com/Forward%20Financing/00687b9f-501a-4238-a6d4-b46c00e25264) | Boston, MA | Remote | Dec 29 |
-| **Wisepath Group** | [Senior Data Acquisition Engineer — Web Scraping & Automation](https://wisepathgroup.applytojob.com/apply/PXFF0eXS6z/Senior-Data-Acquisition-Engineer-Web-Scraping-Automation) | High Point, NC | Remote | Dec 29 |
-| **ECS** | [Cyber-Threat Analyst](https://recruiting.adp.com/srccsh/public/RTI.home?c=2201039&d=ExternalCareerSite&r=5001242987406) | Homeland, VA | Remote | Dec 29 |
-| ↳ | [Non-Human Identity (NHI) Security Engineer](https://recruiting.adp.com/srccsh/public/RTI.home?c=2201039&d=ExternalCareerSite&r=5001243704806) | Homeland, VA | Remote | Dec 29 |
-| ↳ | [ServiceNow Mid-Level Developer](https://recruiting.adp.com/srccsh/public/RTI.home?c=2201039&d=ExternalCareerSite&r=5001244361200) | Homeland, VA | Remote | Dec 29 |
-| **Agile Defense** | [Senior AI Engineer](https://jobs.lever.co/agile-defense/b1bbb904-ffdc-4ffd-85db-074035efe0d3/apply?lever-origin=applied&lever-source%5B%5D=BuiltInNationwide) | New Orleans, LA | Remote | Dec 29 |
-| **Netrist Solutions** | [Full Stack Developer - Mid Level](https://netrist.zohorecruit.com/jobs/careers/363984000010006212/Full-Stack-Developer-Mid-Level?%24apply=true&source=CareerSite) | Charleston, SC | Remote | Dec 29 |
-| **TMS International** | [AI FullStack Engineer- .NET](https://jobs.smartrecruiters.com/TMSLLC/9f43f3d4-2cb0-48be-a15a-00028d8c1306) | Somerville, NJ | Remote | Dec 29 |
-| **Computer Consultants International** | [Email Security Engineer](https://www.linkedin.com/jobs/view/4507017613/) | United States | Remote | Dec 29 |
-| **T-Rex Solutions** | [Junior Java Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8996229002) | United States +1 more | Remote | Dec 29 |
-| ↳ | [IBM webMethods Integration Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8996232002) | United States | Remote | Dec 29 |
-| **Triveni IT** | [Senior C++ Engineer – ProScript Pharmacy](https://www.linkedin.com/jobs/view/4505031400/) | United States | Remote | Dec 29 |
-| **Sourcewell** | [Principal Information Security Engineer](https://sourcewell.wd1.myworkdayjobs.com/SWCareers/job/Staples-MN/Principal-Information-Security-Engineer_R-1855) | Staples, MN | Remote | Dec 29 |
-| **EverCommerce** | [EverPro - Senior Software Developer](https://careers.evercommerce.com/us/en/job/R-106689/EverPro-Senior-Software-Developer) | Colorado City, TX +2 more | Remote | Dec 29 |
-| **Capital District Physicians Health Plan** | [Long Term Care Client Server Programmer I/II/III](https://careers.cdphp.com/us/en/job/JR104455/Long-Term-Care-Client-Server-Programmer-I-II-III) | Albany, NY | Remote | Dec 29 |
-| **Point of Rental Software** | [DevOps Engineer](https://www.linkedin.com/jobs/view/4506252463/) | Aubrey, TX | Remote | Dec 29 |
-| **brightwheel** | [Staff Corporate Security Engineer](https://jobs.ashbyhq.com/brightwheel/248c591c-7392-4729-892f-6e6f4dffd741) | United States | Remote | Dec 29 |
-| **SPD Technology** | [Senior Test Automation Engineer - HIL Verification](https://www.linkedin.com/jobs/view/4505001780/) | United States | Remote | Dec 29 |
-| **AGE Solutions** | [Senior Telecommunications Network Engineer](https://job-boards.greenhouse.io/agecareers/jobs/5124539008&gh_src=41b4809f8us) | United States | Remote | Dec 29 |
-| ↳ | [Telecommunications Network Engineer - Basic](https://job-boards.greenhouse.io/agecareers/jobs/5124545008&gh_src=41b4809f8us) | United States | Remote | Dec 29 |
-| **Southlandind** | [Technology Analyst - Stratus](https://southland.wd504.myworkdayjobs.com/External/job/Remote/Technology-Analyst---Stratus_R-2000515) | United States | Remote | Dec 29 |
-| **Ncontracts** | [Cloud Engineer](https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8) | United States | Remote | Dec 29 |
-| **Veracity Insurance Solutions** | [Principal Security Engineer](https://ats.rippling.com/veracityinsurance-careers/jobs/286c357e-7229-4e44-81cf-fb9f5e36887c) | United States | Remote | Dec 29 |
-| ↳ | [Lead DevOps Engineer](https://ats.rippling.com/veracityinsurance-careers/jobs/5c9e68bd-32f3-4769-84d6-c039b166b34c) | Pleasant Grove, UT | Remote | Dec 29 |
-| **Franciscan Health** | [Devops Systems Engineer](https://jobs.franciscanhealth.org/us/en/job/FHBFHYUSR135734EXTERNALENUS) | Indiana | Remote | Dec 29 |
-| **Inabia Software & Consulting** | [Software Developer – Blazor/C#/.NET](https://inabia.applytojob.com/apply/YHmAO3RuuC/Software-Developer-BlazorCNET) | Seattle, WA | Remote | Dec 29 |
-| ↳ | [Software Tester](https://inabia.applytojob.com/apply/ZOapFipbzC/Software-Tester) | Seattle, WA | Remote | Dec 29 |
-| ↳ | [Drupal Developer](https://inabia.applytojob.com/apply/uEFpsO5uyr/Drupal-Developer) | Seattle, WA | Remote | Dec 29 |
-| **Tekgence** | [Python AI Search & MCP Engineer](https://www.linkedin.com/jobs/view/4505599033/) | United States | Remote | Dec 29 |
-| **CAI** | [Windows Server Security Engineer](https://careers.cai.io/us/en/job/R9197/Windows-Server-Security-Engineer) | United States +1 more | Remote | Dec 29 |
-| **Shrive Technologies** | [Oracle EBS Developer](https://shrive-technologies-llc.careerplug.com/jobs/3750823) | United States | Remote | Dec 29 |
-| **Halvik** | [Azure DevOps Engineer](https://halvik.isolvedhire.com/jobs/1929148-338778.html) | Washington, DC | Remote | Dec 29 |
-| **RR Software Solutions** | [Senior .NET Developer](https://www.linkedin.com/jobs/view/4507091260/) | United States | Remote | Dec 29 |
-| **BN Associates** | [Senior Power BI, SQL Server & Business Process Automation Developer](https://www.linkedin.com/jobs/view/4505043233/) | United States | Remote | Dec 29 |
-| **GeoControl Systems** | [Part-time C/C++ GUI Developer](https://geocontrol.zohorecruit.com/jobs/careers/460115000023955083/Part-time-C-C-GUI-Developer?%24apply=true&source=CareerSite) | Houston, TX | Remote | Dec 29 |
-| **Sistema Technologies** | [Java Programmer](https://www.linkedin.com/jobs/view/4507046614/) | Austin, TX | Remote | Dec 29 |
-| **K&L Gates** | [Power Platform Developer](https://www.linkedin.com/jobs/view/4507304695/) | Harrisburg, PA | Remote | Dec 29 |
-| **MARICI Solutions** | [Senior MERN Developer](https://www.linkedin.com/jobs/view/4506229252/) | Washington, DC | Remote | Dec 29 |
-| **Logicalis** | [Senior Professional Services Consultant – Cybersecurity](https://logicalis.wd3.myworkdayjobs.com/en-US/LogicalisCareers/job/US-Virtual-Location/Senior-Professional-Services-Consultant---Cybersecurity_JR05815) | United States | Remote | Dec 29 |
-| **Vintti** | [Senior Full Stack Developer](https://www.linkedin.com/jobs/view/4505819451/) | United States | Remote | Dec 29 |
-| **One10** | [Junior DevOps Engineer](https://one10llc.wd108.myworkdayjobs.com/ONE10/job/Minneapolis-Minnesota/Junior-DevOps-Engineer_R100225) | Minneapolis, MN | Remote | Dec 29 |
-| **Stealth Talent Solutions** | [Medicaid Data Engineer](https://www.linkedin.com/jobs/view/4507050330/) | United States | Remote | Dec 29 |
-| **Connexus Credit Union** | [Business Intelligence Data Engineer](https://connexuscu.wd1.myworkdayjobs.com/ConnexusCareers/job/Remote/Business-Intelligence-Data-Engineer_JR1702) | United States +1 more | Remote | Dec 29 |
-| **Conduent** | [Java Developer (MMIS - 8 years + experience)](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27775) | United States | Remote | Dec 29 |
-| **University Of Iowa Hospitals And Clinics** | [Application Developer - Epic Optime](https://uiowa.taleo.net:443/careersection/2b/jobdetail.ftl?job=442398&tz=GMT%2B00%3A00) | Iowa City, IA | Remote | Dec 29 |
-| **Connexions** | [SAP FIORI DEVELOPER](https://www.linkedin.com/jobs/view/4505025305/) | United States | Remote | Dec 29 |
-| **CohnReznick** | [Director/Managing Director, AI Software Development](https://www.linkedin.com/jobs/view/4507080325/) | Atlanta, GA | Remote | Dec 29 |
-| **Amtex Systems** | [AWS DevOps Engineer](https://www.linkedin.com/jobs/view/4506810723/) | United States | Remote | Dec 29 |
-| ↳ | [Flutter Developer](https://www.linkedin.com/jobs/view/4506869492/) | United States | Remote | Dec 29 |
-| ↳ | [Cyber Fraud Investigations Analyst](https://www.linkedin.com/jobs/view/4507097957/) | United States | Remote | Dec 29 |
-| **Avanti Hospitals** | [Information Security Analyst Full Time Day Shift](https://pipeline.rec.pro.ukg.net/PIP1500PPLN/JobBoard/663afd70-7892-48da-a106-a2deaafde171/OpportunityDetail?opportunityId=1d82cd3c-3195-4bec-af5e-5b5ab6760924&postingId=25e56992-0be5-4bb1-9ce4-310ec3a2480c) | United States | Remote | Dec 29 |
-| **Forte Group** | [AI Practitioner (Java)](https://www.linkedin.com/jobs/view/4507051397/) | United States | Remote | Dec 29 |
-| **IDR** | [ServiceNow Developer](https://www.linkedin.com/jobs/view/4507032957/) | Atlanta, GA | Remote | Dec 29 |
-| **Talent Groups** | [Cloud Solution Architect](https://www.linkedin.com/jobs/view/4505048931/) | Providence, RI | Remote | Dec 29 |
-| **University of Iowa** | [Application Developer - Epic Optime](https://www.linkedin.com/jobs/view/4505838079/) | Iowa City, IA | Remote | Dec 29 |
-| **LS Technologies** | [Cloud DevSecOps Tech Support ​ - Linux/Unix](https://tetratech.referrals.selectminds.com/lstech/jobs/cloud%C2%A0devsecops%C2%A0tech%C2%A0support%C2%A0%E2%80%8B-linux-unix-58775) | United States | Remote | Dec 29 |
-| **Guidehouse** | [Health Data Engineering Lead](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Health-Data-Engineering-Lead_45270) | Washington, DC | Remote | Dec 29 |
-| **Kiewit** | [Eng System Developer](https://kiewitcareers.kiewit.com/job/Remote-Eng-System-Developer/1461642400/) | United States | Remote | Dec 29 |
-| **M&S Consulting** | [Senior Azure API Developer / Technical Lead](https://www.linkedin.com/jobs/view/4506861702/) | NAMER +1 more | Remote | Dec 29 |
-| ↳ | [Azure API Senior Developer](https://mandsc.applytojob.com/apply/cO5UeJjlpK/Azure-API-Senior-Developer) | United States +1 more | Remote | Dec 29 |
-| **SwankTek** | [Cybersecurity Application Migration Architect](https://www.linkedin.com/jobs/view/4505071826/) | Washington, DC | Remote | Dec 29 |
-| **State Compensation Insurance Fund** | [INFORMATION TECHNOLOGY ASSOCIATE](https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544330) | Solana, FL | Remote | Dec 29 |
-| **Spectrum San Diego** | [Spatial ETL and Database Developer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs/preview/2620306) | Tennessee | Remote | Dec 29 |
-| **IntVerse.io** | [AI Full-Stack Architect (React, Node.js)](https://www.linkedin.com/jobs/view/4506656976/) | Charlotte, NC | Remote | Dec 29 |
-| **Diné Development** | [IBM z/OS Systems Programmer](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/IBM-z-OS-Systems-Programmer_JR100540) | Virtual / Travel | Remote | Dec 29 |
-| **Syneos Health** | [Principal Statistical Programmer](https://www.linkedin.com/jobs/view/4507003804/) | Marion, IN | Remote | Dec 29 |
-| **Huron** | [Senior Developer](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Senior-Developer_JR-0017589) | Chicago, IL | Remote | Dec 29 |
-| **HealthHelp** | [Lead Developer - IT](https://www.linkedin.com/jobs/view/4506873669/) | Houston, TX | Remote | Dec 29 |
-| **MD Anderson Center** | [Associate Cybersecurity Analyst](https://mdanderson.referrals.selectminds.com/jobs/associate-cybersecurity-analyst-79424) | Houston, TX | Remote | Dec 29 |
-| **SystemDomain** | [Cloud Solutions Architect](https://www.linkedin.com/jobs/view/4505307376/) | Providence, RI | Remote | Dec 29 |
-| **WNS** | [Lead Developer - IT](https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169181809-lead-developer-it) | Houston, TX | Remote | Dec 29 |
-| **Sira Consulting** | [Oracle Cloud Data Developer](https://www.linkedin.com/jobs/view/4507056226/) | Indianapolis, IN | Remote | Dec 29 |
-| **Ahura** | [SSIS Developer](https://www.linkedin.com/jobs/view/4506203801/) | United States | Remote | Dec 29 |
-| **Gainwell Technologies** | [Senior .NET Full Stack Developer (C#, ASP.NET, SQL)](https://www.linkedin.com/jobs/view/4503853660/) | Oklahoma City, OK +1 more | Remote | Dec 29 |
-| ↳ | [C# .Net Application Developer](https://www.linkedin.com/jobs/view/4505046171/) | Texas, TX +1 more | Remote | Dec 29 |
-| **EPAM** | [Senior Web Analyst](https://careers.epam.com/en/vacancy/senior-web-analyst-blth6l89iuvuo8hrqar_en) | Virtual / Travel, GA | Remote | Dec 29 |
-| **Interon IT Solutions** | [Cybersecurity Crisis Management Analyst](https://www.linkedin.com/jobs/view/4505565408/) | Chantilly, VA | Remote | Dec 29 |
-| **Highstreet** | [Oracle Cloud Procure-to-Pay Consultant (1670)](https://jobs.lever.co/highstreetit/ea2c08ca-969c-436f-8636-d03ff2ee857b) | United States | Remote | Dec 29 |
-| **InstantServe** | [Cloud Architect](https://www.linkedin.com/jobs/view/4506208806/) | Rhode Island, RI | Remote | Dec 29 |
-| **Estrada Consulting** | [SQL Server Database Developer, ETL and Data Warehouse (Ref #: 1153521)](https://www.linkedin.com/jobs/view/4506848950/) | Olympia, WA | Remote | Dec 29 |
-| **Emmes** | [Principal Statistical Programmer](https://www.linkedin.com/jobs/view/4506229499/) | Latin America +1 more | Remote | Dec 29 |
-| **Fortune Brands Innovations** | [Information Security Governance Analyst](https://www.linkedin.com/jobs/view/4505590614/) | North Olmsted, OH | Remote | Dec 29 |
-| **DLH** | [Navy Training System Plan (NTSP) / Curriculum Developer (Job 1568)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5339726007?gh_src=xpx7vzmc7us) | San Diego, CA | Remote | Dec 29 |
-| **Salesforce** | [Staff Security Software Engineer, SecOps - Slack](https://www.linkedin.com/jobs/view/4491584453/) | San Francisco, CA | Remote | Dec 28 |
-| ↳ | [Staff iOS Developer Experience Engineer - Slack](https://www.linkedin.com/jobs/view/4506848979/) | Jackson, MS | Remote | Dec 28 |
-| **Capital One** | [Staff AI Engineer (Remote Eligible)](https://www.linkedin.com/jobs/view/4474750943/) | McLean, VA +1 more | Remote | Dec 28 |
-| **Lockheed Martin** | [Software Engineer Sr - Level 3](https://www.linkedin.com/jobs/view/4504750809/) | Fairfax, VA | Remote | Dec 28 |
-| ↳ | [Staff Full Stack Engineer (Infrastructure) - FT telework - EADGE-T](https://www.linkedin.com/jobs/view/4504758844/) | Colorado Springs, CO | Remote | Dec 28 |
-| ↳ | [Software Engineer Sr - E3](https://www.linkedin.com/jobs/view/4504764547/) | Boston, MA +1 more | Remote | Dec 28 |
-| ↳ | [Software Engineer - E2](https://www.linkedin.com/jobs/view/4504758638/) | Four Corners, TX | Remote | Dec 28 |
-| ↳ | [AI Site Reliability Engineer Sr](https://www.linkedin.com/jobs/view/4504750898/) | Fairfield, OH +1 more | Remote | Dec 28 |
-| ↳ | [Cyber Software Eng Sr](https://www.linkedin.com/jobs/view/4504763586/) | Trenton, NJ +1 more | Remote | Dec 28 |
-| ↳ | [Software Engineer Sr - E3 - SAP Development](https://www.linkedin.com/jobs/view/4504752986/) | Bethesda, MD +1 more | Remote | Dec 28 |
-| ↳ | [A/AI Machine Learning Engineering -Full Time Telework](https://www.linkedin.com/jobs/view/4504765402/) | Montgomery, AL +1 more | Remote | Dec 28 |
-| ↳ | [Ontology Agentic Software Engineer](https://www.linkedin.com/jobs/view/4504751897/) | Montgomery, AL +5 more | Remote | Dec 28 |
-| ↳ | [SAP Software Engineer Sr - E3](https://www.linkedin.com/jobs/view/4504756665/) | Chicago, IL +1 more | Remote | Dec 28 |
-| ↳ | [Systems Engineer Sr - E3](https://www.linkedin.com/jobs/view/4504760883/) | Three Lakes, FL +1 more | Remote | Dec 28 |
-| ↳ | [A/AI Software & Systems Engineer Sr Stf](https://www.linkedin.com/jobs/view/4504763579/) | Montgomery, AL +1 more | Remote | Dec 28 |
-| ↳ | [SAP Software Engineer - E2](https://www.linkedin.com/jobs/view/4504768403/) | Brandon, FL +1 more | Remote | Dec 28 |
-| ↳ | [Cyber Software Eng - E2](https://www.linkedin.com/jobs/view/4504764758/) | Two Bridges, NJ +1 more | Remote | Dec 28 |
-| ↳ | [Data Engineer Sr](https://www.linkedin.com/jobs/view/4504779187/) | Arvada, CO +1 more | Remote | Dec 28 |
-| ↳ | [Full Stack Engineer Stf](https://www.linkedin.com/jobs/view/4504768565/) | Lansing, MI +1 more | Remote | Dec 28 |
-| ↳ | [Agentic Ontology Software Engineer](https://www.linkedin.com/jobs/view/4504781001/) | Four Point, AL +10 more | Remote | Dec 28 |
-| ↳ | [AI Machine Learning Engineering Sr -](https://www.linkedin.com/jobs/view/4504756674/) | Brandon, FL +8 more | Remote | Dec 28 |
-| ↳ | [A/AI Machine Learning Engineering Senior](https://www.linkedin.com/jobs/view/4504751996/) | Moorestown-Lenola, NJ +6 more | Remote | Dec 28 |
-| ↳ | [AI Machine Learning Engineering Senior](https://www.linkedin.com/jobs/view/4504766800/) | Hartford, CT +4 more | Remote | Dec 28 |
-| **Honeywell** | [Advanced Application Engineer](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/159885) | Houston, TX | Remote | Dec 28 |
-| ↳ | [Director Software Engineering](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/163424) | Mays Landing, NJ | Remote | Dec 28 |
-| **Hilton** | [Software Test Engineer (contract)](https://hilton.talentnet.community/jobs/71ff074d-3610-4ed8-811f-a3da240698a9) | United States | Remote | Dec 28 |
-| ↳ | [Recruitment Technology Analyst (contract)](https://www.linkedin.com/jobs/view/4506868263/) | McLean, VA +1 more | Remote | Dec 28 |
-| **Ross Stores** | [Security Engineer II (Threat Hunter)](https://careers.rossstores.com/job/GREAT-FALLS-Security-Engineer-II-%28Threat-Hunter%29-MT-59405/1429354300/) | Great Falls, MT | Remote | Dec 28 |
-| **Cohere** | [Client Support QA Engineer](https://www.linkedin.com/jobs/view/4490790517/) | United States | Remote | Dec 28 |
-| **NVIDIA** | [Developer Relations Manager, Federal Cybersecurity](https://www.linkedin.com/jobs/view/4490202444/) | Washington, DC | Remote | Dec 28 |
-| **CVS Health** | [Security Engineer - Insider Risk](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Security-Engineer---Insider-Risk_R1134169-1) | Rhode Island | Remote | Dec 28 |
-| **Google** | [Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese)](https://careers.google.com/jobs/results/72390305076126406-offensive-security-consultant/) | United States | Remote | Dec 28 |
-| **Nuro** | [Senior Machine Learning Engineer (Unusual Scenes)](https://nuro.ai/careersitem?gh_jid=8357717) | Mountain View, CA | Remote | Dec 28 |
-| **General Dynamics** | [Integration Developer - Senior](https://www.gdit.com/careers/job/e5f98400b/integration-developer-senior/) | United States | Remote | Dec 28 |
-| **Accenture** | [Microsoft Power Platform App Maker (Developer/Engineer)](https://www.linkedin.com/jobs/view/4506822784/) | Washington, DC +1 more | Remote | Dec 28 |
-| **Microsoft** | [Principal Software Engineer - Compute Graph Compiler](https://www.linkedin.com/jobs/view/4491073976/) | Redmond, WA | Remote | Dec 28 |
-| **Maania Consultancy Services** | [Software Automation & Platform Engineer - Remote](https://maania.applytojob.com/apply/mo8eWSApK7/Software-Automation-Platform-Engineer-Remote) | United States | Remote | Dec 28 |
-| **HonorVet Technologies** | [Senior Programmer - Remote](https://www.linkedin.com/jobs/view/4506826706/) | Downey, CA | Remote | Dec 28 |
-| ↳ | [Remote Oracle ERP Database and PostgreSQL Systems Administrator on Premise and Cloud](https://www.linkedin.com/jobs/view/4506841172/) | Downey, CA | Remote | Dec 28 |
-| **TestingXperts** | [Remote Zuora Billing Platform Engineer \| SaaS Billing \| JavaScript \| Oracle PL/SQL \| SQL \| REST APIs \| US & Canada](https://www.linkedin.com/jobs/view/4505024625/) | United States | Remote | Dec 28 |
-| **Tachyon Technologies** | [Data Engineer.. Remote... (Only W2 Role)... Only USC and GC.](https://www.linkedin.com/jobs/view/4505023884/) | Plano, TX | Remote | Dec 28 |
-| **True Talent Solutions Partners** | [Software Engineer, Distributed Systems (Core)](https://jobs.ashbyhq.com/true-talent-solutions-partners/6868062e-2dd2-4872-a6bc-7d4ef46024b2) | United States | Remote | Dec 28 |
-| ↳ | [Staff Software Engineering Manager](https://jobs.ashbyhq.com/true-talent-solutions-partners/da4ff758-eec9-4ee6-97c9-b8609cde56ad) | United States | Remote | Dec 28 |
-| **Scopic** | [Remote Meteorology Software QA](https://www.linkedin.com/jobs/view/4505565931/) | Pennsylvania, PA | Remote | Dec 28 |
-| **Simpson Strong-Tie** | [Director, Software Engineering – Residential](https://www.linkedin.com/jobs/view/4479558735/) | Plano, TX | Remote | Dec 28 |
-| **Advantage Technical** | [Software Engineer](https://www.linkedin.com/jobs/view/4506846809/) | Valle Vista, CA | Remote | Dec 28 |
-| **Zorba** | [Lead Software Engineer, AI-Native Development](https://www.workatastartup.com/jobs/133171) | United States | Remote | Dec 28 |
-| ↳ | [Full-Stack Engineer, AI-Native](https://www.workatastartup.com/jobs/133174) | United States | Remote | Dec 28 |
-| **Redolent** | [Senior iOS Developer – Remote, Full-Time (W2 Only)](https://www.linkedin.com/jobs/view/4504747762/) | United States | Remote | Dec 28 |
-| **Samsara** | [Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)](https://www.linkedin.com/jobs/view/4491083802/) | Washington, DC | Remote | Dec 28 |
-| **Lynx** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506809115/) | Houston, TX | Remote | Dec 28 |
-| **neuroscale** | [Founding Software Engineer](https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995) | United States | Remote | Dec 28 |
-| **Extend** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506847831/) | New York City, NY | Remote | Dec 28 |
-| **Videoselz** | [Senior Full-Stack Engineer](https://videoselz.com/apply/?role=Senior+Full-Stack+Engineer) | San Mateo, CA | Remote | Dec 28 |
-| **SoTalent** | [Software Engineer III](https://www.linkedin.com/jobs/view/4504784340/) | United States | Remote | Dec 28 |
-| ↳ | [Cloud Network Engineer](https://www.linkedin.com/jobs/view/4504792031/) | United States | Remote | Dec 28 |
-| **Talent Groups** | [Cloud Site Reliability Engineer](https://www.linkedin.com/jobs/view/4506858434/) | Rhode Island, RI | Remote | Dec 28 |
-| ↳ | [Senior Cloud Solution Architect](https://www.linkedin.com/jobs/view/4506869000/) | Rhode Island, RI | Remote | Dec 28 |
-| **HUMAN** | [Senior Backend Engineer (EST)](https://www.linkedin.com/jobs/view/4505028277/) | New York City, NY | Remote | Dec 28 |
-| **Skyeton** | [Field Network Engineer](https://ats.rippling.com/skyeton-inc/jobs/deebbada-0f5c-4359-904b-83be6488e197) | North Las Vegas, NV | Remote | Dec 28 |
-| **Sourcewell** | [Principal Software Engineer](https://sourcewell.wd1.myworkdayjobs.com/en-US/SWCareers/job/Staples-MN/Principal-Software-Engineer_R-1854) | Staples, MN | Remote | Dec 28 |
-| **Arc.dev** | [Platform Engineer (SRE, CI/CD & Supply Chain)](https://www.linkedin.com/jobs/view/4506802328/) | Latin America | Remote | Dec 28 |
-| ↳ | [Platform Engineer (SRE / Cloud Security)](https://www.linkedin.com/jobs/view/4506807153/) | United States | Remote | Dec 28 |
-| **HUMAN Security** | [Senior Backend Engineer (EST)](https://jobs.ashbyhq.com/HUMAN/5ce4fb2a-88a9-48a9-bd02-465620499d4c) | New York City, NY | Remote | Dec 28 |
-| **Knexus** | [A.I Software Engineer](https://knexus.applicantpool.com/jobs/1348037-343204.html) | United States | Remote | Dec 28 |
-| **CommandLink** | [Principal Software Engineer](https://ats.rippling.com/commandlink/jobs/a4d812e8-5fb4-48a0-9a46-c9020b9c651e?jobSite=Indeed) | United States | Remote | Dec 28 |
-| **The Planet Group** | [Senior Backend Engineer (Python/Django)](https://www.linkedin.com/jobs/view/4504067337/) | United States | Remote | Dec 28 |
-| **Nextcloud** | [Developer Relations Engineer](https://www.linkedin.com/jobs/view/4504716712/) | United States | Remote | Dec 28 |
-| **Alpaca** | [Senior Software Engineer – Agent Developer Platform](https://www.linkedin.com/jobs/view/4506657654/) | New York City, NY | Remote | Dec 28 |
-| **Kyndryl** | [Sr. Security Engineer – Palo Alto Strata Firewalls & Migration Specialist](https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=17070&source=Indeed) | Atlanta, GA | Remote | Dec 28 |
-| **US Tech Solutions** | [Senior Programmer #26-32165](https://www.linkedin.com/jobs/view/4505818079/) | Downey, CA | Remote | Dec 28 |
-| ↳ | [Senior Proofpoint Email Security Engineer # 26-32174](https://www.linkedin.com/jobs/view/4505829120/) | Columbia, SC | Remote | Dec 28 |
-| **Georgia IT** | [RPA Developer](https://www.linkedin.com/jobs/view/4504291730/) | United States | Remote | Dec 28 |
-| ↳ | [Dotnet Developer](https://www.linkedin.com/jobs/view/4504299425/) | United States | Remote | Dec 28 |
-| **York Solutions** | [Senior Software Engineer – Elastic & IoT Observability](https://www.linkedin.com/jobs/view/4505597248/) | United States | Remote | Dec 28 |
-| **Naviteq** | [Senior Application Security Engineer](https://www.linkedin.com/jobs/view/4506646330/) | United States | Remote | Dec 28 |
-| **Aspect Software** | [Senior DevOps Engineer](https://www.linkedin.com/jobs/view/4505591886/) | Texas, TX | Remote | Dec 28 |
-| **Miratech** | [Senior Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000169106119-senior-full-stack-java-engineer) | United States | Remote | Dec 28 |
-| **LeadStack** | [Sr. Web Automation Quality Engineer\_](https://www.linkedin.com/jobs/view/4506836002/) | Blue Ash, OH | Remote | Dec 28 |
-| **Ascend Technologies** | [Senior Network Engineer](https://www.linkedin.com/jobs/view/4506836100/) | Little Rock, AR | Remote | Dec 28 |
-| **Unified Tech Group** | [Oracle Warehouse Management Cloud Techno-Functional Consultant (Remote)](https://utg.bamboohr.com/careers/62) | Bloomfield Hills, MI | Remote | Dec 28 |
-| ↳ | [Oracle Fusion Cloud Subscription Management Techno-Functional Consultant (Remote)](https://utg.bamboohr.com/careers/61) | Bloomfield Hills, MI | Remote | Dec 28 |
-| **Bridgeway Benefit Technologies** | [AI Engineer](https://job-boards.greenhouse.io/embed/job_app?for=bridgeway&validityToken=LAo51b78LFDkeoPR8T2XzDsvxAXxMjwW6btBMiZoFrx31K5z9ncyRnc_JXYfKijonxd9Qwv9Xr0b8ZQ0qJWKp-S3Y4KajQF8U_HrNIgod9SdvPLmXxGQbjeSSWSD1RNm11NcUVHNmnghxnDa2XbqU2L_ONZyRLEXkZJOG_0jdg2fbVp1qJ6SgHHTEBL0apfmgBk7D2inavRyIluyGYSTdZsPAQvn21fIP7G25tYxlhASFG3EdGQGPf0wUfayRdWJrkk9o3MMOB00SjO70oVk_aBHNG6CbyTw0bH4jW_qP2i_ZKeLxTo482ZcZ88Jb4BZc3HFh-nb-kU0tJlcCsEzRQ%3D%3D&token=8995162002) | Tampa, FL | Remote | Dec 28 |
-| ↳ | [AI Engineer (Security)](https://job-boards.greenhouse.io/embed/job_app?for=bridgeway&validityToken=AsyqbynxSqmb0mQybdHfHnuROTMZIqzswS6P-mrvMWgu4-Rt5lFJCGQdtMpSPY1PFJncfA3KjkXMr43KhsRoBpsb5jyY_lkTmcvjCk_OJ6bp7QeXrt5-i1-Dh4fwmZaN-YYrd0tmJwfxpWn8vVZrllLN2XzXpa0KIazFy4Sh77d5Xvrz3yzvuD2rIitYFPwlsx_I1GYcXjkYHizCOMOMoCG2KzamCmiECX4IR_x44MtY3r7uIeK8ToI8eXkAze3NsrYFuoWFhb-NB25F_9Y7zaXhYN7OL3kde2-QBqxlTk36mOtIH1FGj6kqLikgef95v1gZG25nnouaAQJOb6_yMQ%3D%3D&token=8995175002) | Tampa, FL | Remote | Dec 28 |
-| **CLOUDSUFI** | [AI-SRE Operations Engineer – VNOC](https://www.linkedin.com/jobs/view/4505012740/) | United States | Remote | Dec 28 |
-| **micro1** | [AI/ML Engineer, Internal Platforms](https://www.linkedin.com/jobs/view/4506815333/) | NAMER | Remote | Dec 28 |
-| **JRD Systems** | [Senior Programmer](https://www.linkedin.com/jobs/view/4506842219/) | Downey, CA | Remote | Dec 28 |
-| **NextGen IT Services** | [AI Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757484/Nextgen-IT-Services-1099/AI-Engineer?source=Indeed_Feed) | United States | Remote | Dec 28 |
-| **Zillow** | [Senior Manager, Software Development Engineering](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Manager--Software-Development-Engineering_P751672) | United States | Remote | Dec 28 |
-| **Strategic Operational Solutions** | [Cloud Security Engineer](https://stopso.isolvedhire.com/jobs/1927975-332579.html) | Washington, DC | Remote | Dec 28 |
-| ↳ | [Cloud Platform Engineer](https://stopso.isolvedhire.com/jobs/1927968-332579.html) | Washington, DC | Remote | Dec 28 |
-| ↳ | [Databricks Platform Engineer](https://stopso.isolvedhire.com/jobs/1927980-332579.html) | Washington, DC | Remote | Dec 28 |
-| **Trundl** | [DevOps Engineer](https://www.linkedin.com/jobs/view/4505560507/) | United States | Remote | Dec 28 |
-| **SynergieGlobal** | [Full Stack Engineer (Mid-Senior) - US Based Only](https://www.linkedin.com/jobs/view/4505547257/) | United States +1 more | Remote | Dec 28 |
-| **Triwave Solutions** | [Senior QA Automation Engineer – Playwright](https://triwavesolutions.com/careers/senior-qa-automation-engineer-playwright/) | United States | Remote | Dec 28 |
-| **Rainkernel Technologies** | [Senior GenAI / Agentic AI Engineer (US, contract, client placements)](https://www.naukri.com/job-listings-281226020098) | United States | Remote | Dec 28 |
-| **Ummc Umccareers** | [Network Engineer-Senior \| Division of Information Systems](https://ummc.wd5.myworkdayjobs.com/UMCCareers/job/Jackson-MS/Network-Engineer-Senior---Division-of-Information-Systems_R00056002) | Jackson, MS | Remote | Dec 28 |
-| **University of Mississippi Medical Center** | [Network Engineer-Senior \| Division of Information Systems](https://www.linkedin.com/jobs/view/4504781228/) | Jackson, MS | Remote | Dec 28 |
-| **Pyramid Technology Solutions** | [Security Engineer](https://www.linkedin.com/jobs/view/4505825290/) | Downey, CA | Remote | Dec 28 |
-| **Pavago** | [DevOps Engineer](https://apply.workable.com/j/291D328EE0) | United States | Remote | Dec 28 |
-| ↳ | [Mobile App Developer - (iOS/Android)](https://apply.workable.com/j/892A338621) | United States | Remote | Dec 28 |
-| ↳ | [Ruby on Rails Developer](https://apply.workable.com/j/E9EF738AFF) | United States | Remote | Dec 28 |
-| **Technogen** | [Network and cloud Security Engineer](https://www.linkedin.com/jobs/view/4505813356/) | Crownsville, MD | Remote | Dec 28 |
-| **IDR** | [Sr Java Developer](https://www.linkedin.com/jobs/view/4506819298/) | New Castle, DE | Remote | Dec 28 |
-| **TMS** | [AI FullStack Engineer- .NET](https://jobs.smartrecruiters.com/TMSLLC/744000169131529-ai-fullstack-engineer-net) | Somerville, NJ | Remote | Dec 28 |
-| **Archwell** | [IT - Manager, Application Development (Data Engineering)](https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30326) | United States | Remote | Dec 28 |
-| **Fuze Health** | [Senior Data Engineer](https://www.linkedin.com/jobs/view/4497527809/) | Texas, TX | Remote | Dec 28 |
-| **JPMC** | [AI/ML Engineer - Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573) | Jersey City, NJ | Remote | Dec 28 |
-| ↳ | [Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819601) | Jersey City, NJ | Remote | Dec 28 |
-| **Caylent** | [Senior QA Engineer](https://www.linkedin.com/jobs/view/4505597583/) | United States | Remote | Dec 28 |
-| **Devengine** | [Senior JAVA Engineer](https://devengine.ca/jobs/527652) | United States | Remote | Dec 28 |
-| **OhioHealth** | [Associate Data and AI Engineer](https://www.linkedin.com/jobs/view/4505010987/) | Columbus, OH | Remote | Dec 28 |
-| **J-Mack Technologies** | [DevOps Engineer - Mid-Level](https://jobs.workable.com/view/fRAp98CUByRayXWpRdbPA3) | United States | Remote | Dec 28 |
-| **SoFi Tech Solutions** | [Staff Data Engineer](https://www.linkedin.com/jobs/view/4506829067/) | Sandy, UT | Remote | Dec 28 |
-| **Indotronix** | [Senior ServiceNow Software Developer](https://www.linkedin.com/jobs/view/4505812217/) | Washington, DC | Remote | Dec 28 |
-| **D-Wave Quantum** | [Senior DevOps Developer (679)](https://ats.rippling.com/d-wave-quantum/jobs/81ecd4d9-9a6d-4309-a993-20583598926e) | United States | Remote | Dec 28 |
-| **Rapsys Tech Solutions** | [SAP Fiori Developer / Technical Consultant](https://www.linkedin.com/jobs/view/4505598510/) | New York City, NY | Remote | Dec 28 |
-| **BruntWork** | [Senior Full Stack Developer (Python & Rust)](https://www.linkedin.com/jobs/view/4505002367/) | United States | Remote | Dec 28 |
-| **ProIntegrate** | [Cybersecurity Research Expert - Offensive Security & Vulnerability Research](https://jobs.workable.com/view/aA8uX13aUVLyegh61HSUDJ) | United States | Remote | Dec 28 |
-| ↳ | [Embedded System/Kernel Engineer](https://jobs.workable.com/view/c5CUKZvbpqZmtpZDzsNoQD) | United States | Remote | Dec 28 |
-| **VSolvit** | [CLOUD ENGINEER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=567348&selectedMenuKey=CurrentOpenings) | Norco, CA | Remote | Dec 28 |
-| **Medisolv** | [Vice President, Data Engineering](https://www.linkedin.com/jobs/view/4500486494/) | Clarksville, TN | Remote | Dec 28 |
-| **Genpact** | [Backend Tech Lead 4C](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/3409-Genpact-LLC-Texas-WFH---Virtual-US/Backend-Tech-Lead-4C_JR10043116) | 3409-Genpact LLC: Texas WFH - Virtual, TX | Remote | Dec 28 |
-| **Blu Omega** | [Senior MUMPS Developers (VistA Accounts Receivable / Integrated Billing)](https://bluomega.com/wp-content/plugins/bullhorn-oscp/#/jobs/2594) | Ashburn, VA | Remote | Dec 28 |
-| **V Group** | [Senior Windows Server Security Engineer](https://www.linkedin.com/jobs/view/4506864253/) | Columbia, SC | Remote | Dec 28 |
-| **Southland Industries** | [Senior Technology Analyst - Business Lifecycle Solutions](https://www.linkedin.com/jobs/view/4505586508/) | United States | Remote | Dec 28 |
-| **Rang Technologies** | [Senior Programmer (DevOps)](https://www.linkedin.com/jobs/view/4506878321/) | Downey, CA | Remote | Dec 28 |
-| **Modern Family Law** | [Senior Frontend React Engineer](https://www.linkedin.com/jobs/view/4499213425/) | Seattle, WA +1 more | Remote | Dec 28 |
-| **Teleperson** | [Staff AI Engineer, Consumer Agents](https://www.teleperson.com/careers/staff-ai-engineer-consumer-agents) | United States | Remote | Dec 28 |
-| **Cyber 429** | [Senior Microsoft Security Engineer](https://apply.workable.com/j/2B0DEAAD4C) | Kansas City, MO | Remote | Dec 28 |
-| **Datavail** | [Senior Data Engineer](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs/preview/2058) | Boulder, CO | Remote | Dec 28 |
-| **SMART TECH SKILLS** | [Data Engineer](https://smart-tech-skills.careerplug.com/j/038u5b7) | Tallahassee, FL +4 more | Remote | Dec 28 |
-| **SRS Consulting** | [Staff / Java Tech Lead – Data Migration Platform (Direct Client)](https://www.linkedin.com/jobs/view/4506851311/) | Texas, TX | Remote | Dec 28 |
-| **City of Sacramento** | [Senior Applications Developer (eGov)](https://www.linkedin.com/jobs/view/4504795348/) | Sacramento, CA | Remote | Dec 28 |
-| **Trility Consulting** | [.NET Application Development Consultant](https://jobs.lever.co/trility/ef4d8425-7fb7-4046-9b2e-afec54ba369d) | United States | Remote | Dec 28 |
-| **Glynac** | [Quantitative Developer, Statistics and Research](https://www.naukri.com/job-listings-281226020275) | United States | Remote | Dec 28 |
-| ↳ | [Quantitative Developer - Procing and Scoring](https://www.naukri.com/job-listings-281226020368) | United States | Remote | Dec 28 |
-| **Next Gen IT** | [Ui Architect](https://www.linkedin.com/jobs/view/4506847506/) | Bolingbrook, IL | Remote | Dec 28 |
-| **Artech** | [Job opportunity for a Oracle ERP Database and PostgreSQL Systems Administrator on Premise and Cloud via Artech](https://www.linkedin.com/jobs/view/4506859502/) | Downey, CA | Remote | Dec 28 |
-| ↳ | [SAC Developer](https://www.linkedin.com/jobs/view/4505422178/) | Allentown, PA | Remote | Dec 28 |
-| **Any Lab Test Now** | [Vice President of Information Technology](https://www.linkedin.com/jobs/view/4504790938/) | Atlanta, GA | Remote | Dec 28 |
-| **Clevanoo** | [Oracle Developer](https://www.linkedin.com/jobs/view/4505573993/) | United States | Remote | Dec 28 |
-| ↳ | [Senior Business Intelligence Developer](https://www.linkedin.com/jobs/view/4505599816/) | United States | Remote | Dec 28 |
-| **BMC Helix** | [Network DevOps (NetDevOps) Manager](https://www.linkedin.com/jobs/view/4505018978/) | Houston, TX | Remote | Dec 28 |
-| **KGS Technology Group** | [Junior Dotnet Developer](https://www.linkedin.com/jobs/view/4505809297/) | Dallas, TX | Remote | Dec 28 |
-| **Aspire Global Tech** | [Senior Azure Integration Developer (Python and SQL)](https://aspire-global-tech.careerplug.com/j/038st8q) | United States | Remote | Dec 28 |
-| **Xcelerate** | [Junior Software Developer (Data Integration)](https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?SearchString=&StatesString=&a=08jdnwa7erm8w1uoan1xyrzhxbdg2t0242909pv1hlvora5i7tdqhuh7up224hjj&compid=1%2C&id=15993573&source=indeed.com) | United States | Remote | Dec 28 |
-| **Tetra Tech** | [Cloud DevSecOps Tech Support ​ - Linux/Unix](https://tetratech.referrals.selectminds.com/jobs/cloud%C2%A0devsecops%C2%A0tech%C2%A0support%C2%A0%E2%80%8B-linux-unix-58775) | United States | Remote | Dec 28 |
-| **Everforth** | [Angular Developer](https://lifeinpittsburgh.com/412jobs/jobs/1781137) | Pittsburgh, PA | Remote | Dec 28 |
-| **Cyclotron** | [Sr. Incident Response Consultant, Cloud & Identity-Microsoft Services Consulting](https://www.linkedin.com/jobs/view/4505814472/) | Chicago, IL | Remote | Dec 28 |
-| **Commonwealth of Pennsylvania** | [Western Region District Manager (Information Technology Generalist Administrator 1)](https://www.linkedin.com/jobs/view/4506686348/) | Westmoreland County, PA | Remote | Dec 28 |
-| **SAIC** | [Spatial ETL and Database Developer](https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261228T220419Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306) | Tennessee, TN | Remote | Dec 28 |
-| **Rapid Eagle** | [Workato Developer](https://rapid-eagle-inc-1.careerplug.com/j/038svzh) | Sunnyvale, CA | Remote | Dec 28 |
-| ↳ | [Workday Developer](https://www.linkedin.com/jobs/view/4504795801/) | Addison, TX +1 more | Remote | Dec 28 |
-| **Golden 1 Credit Union** | [IT - Service Delivery - Sr ServiceNow Developer](https://www.linkedin.com/jobs/view/4491035989/) | Sacramento, CA | Remote | Dec 28 |
-| **MD Anderson Cancer Center** | [Associate Cybersecurity Analyst](https://jobs.mdanderson.org/search/jobdetails/associate-cybersecurity-analyst/13079586-ee44-4824-a425-ac7899e6166c) | Houston, TX | Remote | Dec 28 |
-| **Fortified Health Security** | [Virtual Chief Information Security Officer](https://www.linkedin.com/jobs/view/4505592445/) | United States | Remote | Dec 28 |
-| **3DR Labs** | [Artificial Intelligence/Machine Learning Developer](https://www.linkedin.com/jobs/view/4504485890/) | United States | Remote | Dec 28 |
-| **Sarah Bush Lincoln Health Center** | [Data Analytics Developer](https://sarahbush.wd1.myworkdayjobs.com/SarahBush/job/Remote-Office---IL/Data-Analytics-Developer_JR105756) | Illinois | Remote | Dec 28 |
-| **RPL International** | [Business Intelligence Developer](https://www.linkedin.com/jobs/view/4505015286/) | Miami, FL | Remote | Dec 28 |
-| **Weill Cornell Medicine** | [Business Intelligence Developer II - PR - (Multiple Openings)](https://www.linkedin.com/jobs/view/4505038138/) | New York City, NY | Remote | Dec 28 |
-| **Applause** | [Director, DevOps & Infrastructure](https://jobs.ashbyhq.com/applausejobs/463d3a2e-9f13-412c-aa11-c11efe7542c4) | Framingham, MA | Remote | Dec 28 |
-| **Newhouse Project Consulting** | [SAP Certified Cloud Solution Consultant](https://newhouse-project-consulting.breezy.hr/p/81545d40cdc3-sap-certified-cloud-solution-consultant) | Chicago, IL | Remote | Dec 28 |
-| **Raas Infotek** | [Package Specialist - Oracle ERP Financials Cloud](https://www.linkedin.com/jobs/view/4506806854/) | United States | Remote | Dec 28 |
-| ↳ | [Oracle ERP Financials Cloud](https://www.linkedin.com/jobs/view/4506815706/) | United States | Remote | Dec 28 |
-| **Albireo Energy** | [Director of Information Security](https://apply.workable.com/j/F0E197EA8A) | United States | Remote | Dec 28 |
-| **ABCCoders** | [Python & AI Mentorship Lead](https://abccoders.com/hiring-tutors.html) | United States | Remote | Dec 28 |
-| **System Soft Technologies** | [ServiceNow developer](https://www.linkedin.com/jobs/view/4505586306/) | New York City, NY | Remote | Dec 28 |
-| **Fortune Brands Innovations** | [Cyber Security Manager (Governance, Risk and Compliance)](https://www.linkedin.com/jobs/view/4505804218/) | Chicago, IL | Remote | Dec 28 |
-| **Moritz** | [Cybersecurity Counsel (US)](https://www.workatastartup.com/jobs/133243) | US / Remote (US) | Remote | Dec 28 |
-| **McKesson** | [Sr. Specialist, Software Development & Engineering](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-OH-Columbus/Sr-Specialist--Software-Development---Engineering_JR0153022-1) | United States | Remote | Dec 27 |
-| **NVIDIA** | [Senior Staff Software Engineer](https://www.linkedin.com/jobs/view/4490202442/) | California City, CA | Remote | Dec 27 |
-| ↳ | [Senior Software Engineer, Nix Packaging and Release Automation](https://www.linkedin.com/jobs/view/4490203282/) | California City, CA | Remote | Dec 27 |
-| **Uber** | [Sr Software Engineer - ML Infrastructure](https://www.linkedin.com/jobs/view/4490565594/) | San Francisco, CA | Remote | Dec 27 |
-| **Leidos** | [Sr Power Platform Developer](https://us.edajobs.com/job/us_2026122443998) | Remote in Maryland | Remote | Dec 27 |
-| **Archer** | [REMOTE - Principal Platform Software Engineer- Oracle Health](https://www.linkedin.com/jobs/view/4505507628/) | United States | Remote | Dec 27 |
-| **Act** | [Software Engineer, AI Automation](https://jobs.ashbyhq.com/actcareers/40514b9d-01c4-4a7c-9ab4-5f465866536b) | United States | Remote | Dec 27 |
-| ↳ | [Software Engineer, Internal AI Tools](https://jobs.ashbyhq.com/actcareers/4a178e8f-24fb-4fed-96a9-e56f155255dc) | United States | Remote | Dec 27 |
-| ↳ | [iOS Software Engineer](https://jobs.ashbyhq.com/actcareers/b22150b6-5fa7-4842-b501-e5322f2f75b3) | United States | Remote | Dec 27 |
-| ↳ | [Android Software Engineer](https://jobs.ashbyhq.com/actcareers/c4272eb4-56fc-4f3e-8d5a-cc14c7e7c4ef) | United States | Remote | Dec 27 |
-| ↳ | [Frontend Engineer, Web](https://jobs.ashbyhq.com/actcareers/943e7184-c8fb-4aab-8f9e-9826ff5456f3) | United States | Remote | Dec 27 |
-| ↳ | [Full Stack Engineer, AI systems](https://jobs.ashbyhq.com/actcareers/462582df-b0c6-4371-8edb-8a7b492b3eb5) | United States | Remote | Dec 27 |
-| ↳ | [Staff Machine Learning Engineer](https://jobs.ashbyhq.com/actcareers/1729327d-d283-4c7d-824d-57649f48e220) | United States | Remote | Dec 27 |
-| ↳ | [AI Phone - Senior Android System Engineer](https://jobs.ashbyhq.com/actcareers/e60c7813-8975-4ef0-a3f7-c4ca88b1bae2) | United States | Remote | Dec 27 |
-| ↳ | [AI Phone - Android / AOSP Engineer](https://jobs.ashbyhq.com/actcareers/a9735756-e71b-4352-8b3a-c20fdc0cabca) | United States | Remote | Dec 27 |
-| ↳ | [AI Phone - On-device AI / ML Systems Engineer](https://jobs.ashbyhq.com/actcareers/35c196ae-294a-4f85-b2bf-094f8a065c0b) | United States | Remote | Dec 27 |
-| ↳ | [Applied AI Engineer](https://jobs.ashbyhq.com/actcareers/2410bf26-de9e-471b-9a2c-5bfa2cad4d00) | United States | Remote | Dec 27 |
-| ↳ | [Backend Engineer, AI Systems](https://jobs.ashbyhq.com/actcareers/800c8f3d-fed6-42ee-9ddd-3ee2c026bd30) | United States | Remote | Dec 27 |
-| ↳ | [Machine Learning Engineer, Ranking & Retrieval](https://jobs.ashbyhq.com/actcareers/bdc9f0e0-5fff-4689-b047-fb7c43fa0510) | United States | Remote | Dec 27 |
-| ↳ | [AI Phone - Android Device Integration Engineer](https://jobs.ashbyhq.com/actcareers/12b1eb0f-f597-462a-948d-f36c06d16314) | United States | Remote | Dec 27 |
-| ↳ | [AI Phone - Head of Android / AOSP](https://jobs.ashbyhq.com/actcareers/31bafe77-8106-4641-96f9-b80de1cd5b67) | United States | Remote | Dec 27 |
-| **NinjaOne** | [Staff Software Engineer - Java Architect](https://www.linkedin.com/jobs/view/4498820138/) | Seattle, WA +1 more | Remote | Dec 27 |
-| **Ojai Oil** | [entry level junior software engineer](https://workforce.intuit.com/recruiting/ojai-oil-company-decf2185ad625141/92bae740-4bd0-419e-914f-31fcd5117a11?source=Indeed) | Camarillo, CA | Remote | Dec 27 |
-| **Tebra** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4497093421/) | Corona del Mar, CA | Remote | Dec 27 |
-| **CACI** | [Software Engineer](https://de.jobsyn.org/cfdd97925acb4371b8bf96f1725520745087) | Reston, VA | Remote | Dec 27 |
-| **Bluebeam** | [Staff Software Engineer](https://www.linkedin.com/jobs/view/4489845841/) | Dallas, TX | Remote | Dec 27 |
-| **Aquent** | [Senior Software Development Engineer / AI (AQ-32615)](https://www.linkedin.com/jobs/view/4504705267/) | Austin, TX | Remote | Dec 27 |
-| **True Talent Solutions Partners** | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/a46526a8-37c3-4a76-acab-f24dfbcd6d6d) | United States | Remote | Dec 27 |
-| ↳ | [Software Engineer, Security](https://jobs.ashbyhq.com/true-talent-solutions-partners/94b32c70-f184-4267-a07d-80f67f4b942b) | United States | Remote | Dec 27 |
-| ↳ | [Senior Software Engineer, Customer Studio Backend](https://jobs.ashbyhq.com/true-talent-solutions-partners/03dc544b-11c6-41da-b2d1-d89e53b98c47) | United States | Remote | Dec 27 |
-| ↳ | [Full-Stack Product Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2085409a-801a-4b28-911b-5b0a943af842) | United States | Remote | Dec 27 |
-| **The Voleon Group** | [IT Systems Engineer - Voleon Securities](https://www.linkedin.com/jobs/view/4491005059/) | Berkeley, CA +1 more | Remote | Dec 27 |
-| **Clever Real Estate** | [Staff Full Stack Software Engineer](https://www.linkedin.com/jobs/view/4484574598/) | United States | Remote | Dec 27 |
-| **The University of Texas at Austin** | [C++/Cloud Engineering Scientist Associate](https://www.linkedin.com/jobs/view/4506600311/) | Austin, TX | Remote | Dec 27 |
-| **Metropolitan Transportation Authority** | [Advanced Software Engineer - Product Architect (Legal, Safety, and Risk)](https://www.linkedin.com/jobs/view/4489518194/) | New York City, NY | Remote | Dec 27 |
-| **Healthcare Shares** | [Back End Developer](https://www.linkedin.com/jobs/view/4505297780/) | United States | Remote | Dec 27 |
-| ↳ | [Frontend Developer](https://www.linkedin.com/jobs/view/4505513145/) | United States | Remote | Dec 27 |
-| ↳ | [Full Stack Engineer](https://www.linkedin.com/jobs/view/4505511239/) | United States | Remote | Dec 27 |
-| **The Trade Desk** | [Senior Front-End Engineer - Front-End Fundamentals](https://www.linkedin.com/jobs/view/4489504090/) | Boulder, CO +3 more | Remote | Dec 27 |
-| **SAIC** | [Systems Engineer/Data Manager](https://www.linkedin.com/jobs/view/4490325157/) | Chantilly, VA | Remote | Dec 27 |
-| ↳ | [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4481548565/) | Fort Belvoir, VA +2 more | Remote | Dec 27 |
-| **Alpaca** | [Senior Full Stack Engineer](https://www.linkedin.com/jobs/view/4506647386/) | United States | Remote | Dec 27 |
-| **SewerAI** | [Senior Site Reliability Engineer, Agentic Automation](https://www.linkedin.com/jobs/view/4490552174/) | United States | Remote | Dec 27 |
-| **Pipe** | [Lead Security Engineer](https://www.linkedin.com/jobs/view/4498806493/) | United States | Remote | Dec 27 |
-| **Iterable** | [Senior Cloud Security Engineer](https://www.linkedin.com/jobs/view/4483175043/) | United States | Remote | Dec 27 |
-| **Ethos** | [AI Engineer ($200/hr)](https://www.linkedin.com/jobs/view/4497719722/) | Houston, TX +1 more | Remote | Dec 27 |
-| **Haystack** | [Back End Developer](https://www.linkedin.com/jobs/view/4505522875/) | United States | Remote | Dec 27 |
-| **Ensono** | [Senior Java Consultant](https://de.jobsyn.org/6688ce6a518c42309425dc7a307840005087) | Saint Paul, MN +39 more | Remote | Dec 27 |
-| **Twine** | [Game Developer – Open World](https://www.linkedin.com/jobs/view/4504278852/) | United States | Remote | Dec 27 |
-| **Universal Music Group** | [Cloud Operations Engineer](https://www.linkedin.com/jobs/view/4492933873/) | Nashville, TN | Remote | Dec 27 |
-| **Gainwell Technologies** | [Senior Test Engineer - SQL / Python](https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Test-Engineer-SQL-Python-CA-99999/1457822900/) | California | Remote | Dec 27 |
-| **WhiteTech** | [QA Engineer](https://job-boards.eu.greenhouse.io/whitetech/jobs/4344905101) | United States | Remote | Dec 27 |
-| **Southland Industries** | [Senior Technology Analyst - Stratus](https://www.linkedin.com/jobs/view/4505297755/) | United States | Remote | Dec 27 |
-| **Southlandind** | [Senior Technology Analyst - Stratus](https://southland.wd504.myworkdayjobs.com/External/job/Remote/Senior-Technology-Analyst---Stratus_R-2000513) | United States | Remote | Dec 27 |
-| **ClickHouse** | [Senior Cloud Platform Engineer - Control Plane](https://www.linkedin.com/jobs/view/4505529725/) | San Francisco, CA +1 more | Remote | Dec 27 |
-| **Deloitte** | [Cybersecurity Threat Modeller Contractor](https://www.linkedin.com/jobs/view/4490762132/) | New York City, NY +1 more | Remote | Dec 27 |
-| **ERCOT** | [Senior MMS Application Developer - Markets & UI](https://www.linkedin.com/jobs/view/4490368754/) | Austin, TX | Remote | Dec 27 |
-| **Great Wolf Lodge** | [Contact Center Technology Analyst](https://www.linkedin.com/jobs/view/4490765307/) | Chicago, IL | Remote | Dec 27 |
-| **TekPillar** | [GPU Software Engineer (CUDA/C++)](https://www.linkedin.com/jobs/view/4504703983/) | United States | Remote | Dec 27 |
-| **American Psychological Association** | [Senior Web Developer](https://www.linkedin.com/jobs/view/4505527765/) | Washington, DC | Remote | Dec 27 |
-| **Wand AI** | [Staff Machine Learning Engineer, Agent Memory & Reasoning (University)](https://www.linkedin.com/jobs/view/4506650069/) | United States | Remote | Dec 27 |
-| **Apolis** | [Cybersecurity Technical Lead](https://www.linkedin.com/jobs/view/4505529619/) | New York City, NY | Remote | Dec 27 |
-| **Capital One** | [Staff Full-stack Engineer (Remote-Eligible) - Global Payment Network](https://www.linkedin.com/jobs/view/4474762484/) | McLean, VA | Remote | Dec 26 |
-| ↳ | [Senior Staff Full-stack Engineer (Remote-Eligible) - Global Payment Network](https://www.linkedin.com/jobs/view/4474754715/) | Richmond, VA | Remote | Dec 26 |
-| **RTX** | [Principal Specialist Data Engineer (Remote)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ny-remote/principal-specialist-data-engineer--remote-_01890585) | United States | Remote | Dec 26 |
-| **UnitedHealth** | [Director, AI/ML Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2405163&lang=en) | Virtual / Travel, MN | Remote | Dec 26 |
-| **Instacart** | [Staff Software Engineer, Ads Data Platform](https://www.linkedin.com/jobs/view/4488623926/) | United States | Remote | Dec 26 |
-| **General Dynamics** | [Data Managment Software Engineer](https://de.jobsyn.org/63a70c5ebedd4d538cc2056ff1b0c3885087) | Fairfax, VA +2 more | Remote | Dec 26 |
-| **Leidos** | [Cloud Security Engineer (Senior)](https://careers.leidos.com/job/-/-/46819/105023727840?APPLICANT_SOURCE-3-10470=) | Richmond, VA +1 more | Remote | Dec 26 |
-| ↳ | [Senior AI/ML Engineer - IT Operations & Data Science](https://de.jobsyn.org/b4b4b144e2a94a7f8ab157488703b5705087) | Odenton, MD +2 more | Remote | Dec 26 |
-| **Cognizant** | [Sr AWS Data Engineer](https://de.jobsyn.org/3945e205dbf64b8dbfefcbaac5f588bd5087) | Des Moines, IA +15 more | Remote | Dec 26 |
-| **ServiceNow** | [Staff Machine Learning Engineer](https://www.linkedin.com/jobs/view/4498176567/) | Santa Clara, CA | Remote | Dec 26 |
-| **YO IT Consulting** | [Software Engineer (Staff) Financial Platform & Infra - Remote](https://www.linkedin.com/jobs/view/4504463927/) | United States | Remote | Dec 26 |
-| **Gini Talent** | [Junior Software Engineer](https://www.linkedin.com/jobs/view/4506619511/) | New York City, NY | Remote | Dec 26 |
-| **Zachary Piper Solutions** | [CLEARED - REMOTE - Senior AI/ML Software Engineer](https://www.linkedin.com/jobs/view/4504947853/) | McLean, VA | Remote | Dec 26 |
-| ↳ | [AWS Cloud Engineer](https://www.linkedin.com/jobs/view/4504963301/) | Fort Belvoir, VA +1 more | Remote | Dec 26 |
-| **Crossing Hurdles** | [Systems Engineer \| Remote](https://www.linkedin.com/jobs/view/4496917097/) | United States | Remote | Dec 26 |
-| ↳ | [GPU Programmer \| Remote](https://www.linkedin.com/jobs/view/4505295654/) | United States | Remote | Dec 26 |
-| **Grafana Labs** | [Staff Mobile Engineer - Session Replay \| US \| Remote](https://www.linkedin.com/jobs/view/4490530192/) | United States | Remote | Dec 26 |
-| **CALNET** | [Senior DevOps/OpenShift Engineer- Remote position for a U.S Citizen with Public Trust](https://jobs.jobvite.com/calnet/job/oLhgBfwD?nl=1) | Virtual / Travel, VA +4 more | Remote | Dec 26 |
-| **BioSpace** | [Senior Data Engineer - Remote](https://www.linkedin.com/jobs/view/4506134782/) | Sacramento, CA | Remote | Dec 26 |
-| **CrowdStrike Holdings** | [Sr. Software Engineer - Mac Sensor (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Sr-Mac-Sensor-Engineer--Hybrid-_R30143) | Virtual / Travel, CA | Remote | Dec 26 |
-| **Koniag Government Services** | [QA Automation Engineer (Remote)](https://www.linkedin.com/jobs/view/4496979046/) | Maryland, MD | Remote | Dec 26 |
-| **elevait** | [Software Engineer](https://www.linkedin.com/jobs/view/4503851697/) | United States | Remote | Dec 26 |
-| **Lumen** | [SOFTWARE ENGINEER II - AI-Native Development & Rapid Prototyping](https://careers.lumen.com/careers/job/1133917583857?domain=lumen.com) | Jefferson City, MO +41 more | Remote | Dec 26 |
-| **PUMA** | [Senior Software Engineer (Backend) - Consumer Intelligence & Engagement](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Local-Office-Pune-Global-Function/Senior-Software-Engineer--Backend----Consumer-Intelligence---Engagement_R44978) | Local | Remote | Dec 26 |
-| ↳ | [Software Engineer II (Backend) - Consumer Intelligence & Engagement](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Local-Office-Pune-Global-Function/Software-Engineer-II--Backend----Consumer-Intelligence---Engagement_R44980) | Local | Remote | Dec 26 |
-| **Integrated Resources** | [System Engineer](https://www.linkedin.com/jobs/view/4506198516/) | United States | Remote | Dec 26 |
-| **Evolent** | [Manager, Software Engineering](https://de.jobsyn.org/46623aaa70314af2bc9d0d1b4699e27b5087) | Madison, WI +51 more | Remote | Dec 26 |
-| **CBTS** | [Enterprise Security Network Engineer (Firewall & Secure Access SME)](https://www.linkedin.com/jobs/view/4505205734/) | United States | Remote | Dec 26 |
-| **ON.energy** | [Senior Cybersecurity Engineer - OT/SCADA](https://www.linkedin.com/jobs/view/4504694378/) | Houston, TX | Remote | Dec 26 |
-| **Visionary Innovative Technology Solutions** | [Java Software Engineer with React Exp (GA Locals only)](https://www.linkedin.com/jobs/view/4504289648/) | Atlanta, GA | Remote | Dec 26 |
-| **Empire State Realty Trust** | [Applied AI Engineer](https://www.linkedin.com/jobs/view/4489855131/) | New York City, NY | Remote | Dec 26 |
-| **State of CT Judicial Branch** | [Information Technology Enterprise Specialist](https://b.recruitology.com/beacon/click/uqiydyy4jlqw5cwq41qk5i7a1u33gx/) | East Hartford, CT | Remote | Dec 26 |
-| **Stefanini** | [Automation Engineer](https://www.linkedin.com/jobs/view/4506190987/) | Miami, FL +1 more | Remote | Dec 26 |
-| **Alkami Technology** | [Staff Security Engineer](https://www.linkedin.com/jobs/view/4488074324/) | United States | Remote | Dec 26 |
-| **Honor** | [Staff Platform Engineer - Infra + DevOps](https://www.linkedin.com/jobs/view/4488642155/) | United States | Remote | Dec 26 |
-| **Korn Ferry** | [Lead Java Software Engineer](https://www.linkedin.com/jobs/view/4506603669/) | Columbus, OH | Remote | Dec 26 |
-| **Dragos** | [Senior Systems Engineer](https://diversityjobs.com/career/17832255) | Hanover, MD | Remote | Dec 26 |
-| **Archer** | [Senior Site Reliability Engineer - Oracle Heath (Cloud Engineering)](https://www.linkedin.com/jobs/view/4505290071/) | United States | Remote | Dec 26 |
-| **Ethos** | [AI-Native Software Engineer, Paid Expert Panel ($200/hr)](https://www.linkedin.com/jobs/view/4497725371/) | Los Angeles, CA | Remote | Dec 26 |
-| ↳ | [Full Stack Engineer ($200/hr)](https://www.linkedin.com/jobs/view/4497732119/) | Los Angeles, CA | Remote | Dec 26 |
-| ↳ | [Open Source Developer ($200/hr)](https://www.linkedin.com/jobs/view/4497713817/) | Los Angeles, CA | Remote | Dec 26 |
-| **KPG99** | [Microsoft 365 Application Developer – Google Workspace Migration :: Remote](https://www.linkedin.com/jobs/view/4506174950/) | United States | Remote | Dec 26 |
-| ↳ | [Microsoft 365 Developer /w Google Workspace](https://www.linkedin.com/jobs/view/4506308019/) | United States | Remote | Dec 26 |
-| ↳ | [Microsoft 365 Application Developer](https://www.linkedin.com/jobs/view/4506182544/) | United States | Remote | Dec 26 |
-| **STI** | [FIX developer - REMOTE](https://www.linkedin.com/jobs/view/4506365563/) | United States | Remote | Dec 26 |
-| **Syneos Health/ inVentiv Health Commercial** | [Sr RW Programmer/Sr Data Scientist/Analyst - Real World Data(US and UK Only)](https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-NC-Remote/Sr-RW-Programmer-Sr-Data-Scientist-Analyst----Real-World-Data-US-and-UK-Only-_25108521) | Massachusetts, MA | Remote | Dec 26 |
-| **GeorgiaTEK Systems** | [Automation Anywhere Developer](https://www.linkedin.com/jobs/view/4504287870/) | United States | Remote | Dec 26 |
-| ↳ | [Cloud Engineer](https://www.linkedin.com/jobs/view/4504285903/) | United States | Remote | Dec 26 |
-| ↳ | [Snowflake Data Engineer](https://www.linkedin.com/jobs/view/4504292669/) | United States | Remote | Dec 26 |
-| ↳ | [Java Developer](https://www.linkedin.com/jobs/view/4504290782/) | United States | Remote | Dec 26 |
-| ↳ | [Cyber Security Consultant](https://www.linkedin.com/jobs/view/4504708001/) | United States | Remote | Dec 26 |
-| ↳ | [Frontend Developer](https://www.linkedin.com/jobs/view/4504295512/) | United States | Remote | Dec 26 |
-| **Invoca** | [Site Reliability Engineer I/II](https://careers.kula.ai/invoca/70687-site-reliability-engineer-i-ii?source=linkedin) | United States | Remote | Dec 26 |
-| **Spectraforce Technologies** | [Senior PKI Security Engineer](https://spectraforce.com/Careers/JobDetails.html?OrgId=1&UserId=47&jobid=0ff2b757-c13c-478d-81ec-defe1a8c575c&refr=99&source=localJobNetwork) | McLean, VA | Remote | Dec 26 |
-| **Sargent & Lundy** | [Lead Cyber Security Engineer 1 - Nuclear](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Remote/Lead-Cyber-Security-Engineer-1---Nuclear_JR-2026-29254) | United States | Remote | Dec 26 |
-| ↳ | [Automation & Control Systems Engineering Consultant 2 - Mission Critical](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Remote/Automation---Control-Systems-Engineering-Consultant-2---Mission-Critical_JR-2026-28715) | United States | Remote | Dec 26 |
-| **NeerInfo Solutions** | [Genesys Developer](https://www.linkedin.com/jobs/view/4506178925/) | United States | Remote | Dec 26 |
-| **CALIBRE** | [Lead Security Engineer](https://jobs.silkroad.com/CalibreSys/httpscalibresyscareerssilkroadcom/jobs/5604) | Virtual / Travel | Remote | Dec 26 |
-| **Diné Development** | [Independent Test/Automation Engineer IIIMDS](https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/remote/independent-test-automation-engineer-ii--imds_jr100534-1) | United States | Remote | Dec 26 |
-| **Peraton** | [Senior Cloud / OSCAL Developer](https://www.linkedin.com/jobs/view/4489548316/) | Washington, DC | Remote | Dec 26 |
-| **Qualis1** | [PTC Windchill Developer](https://www.linkedin.com/jobs/view/4505211005/) | United States | Remote | Dec 26 |
-| **IMCS Group** | [Principal Security Engineer – Imperva Application Security](https://www.linkedin.com/jobs/view/4505212590/) | United States | Remote | Dec 26 |
-| **Haystack** | [Application Developer](https://www.linkedin.com/jobs/view/4505250178/) | United States | Remote | Dec 26 |
-| **Pro Integrate** | [GPU Programming Software Engineer](https://www.linkedin.com/jobs/view/4506194415/) | United States | Remote | Dec 26 |
-| **Amerihealth Caritas Health Plan** | [Developer Programmer Senior](https://de.jobsyn.org/cf6b1013b452494da162fb92bc54b9a95087) | Newtown Square, PA | Remote | Dec 26 |
-| **Xtalks** | [Senior Quality Systems Engineer](https://www.linkedin.com/jobs/view/4505282507/) | Miami, FL | Remote | Dec 26 |
-| **Cognizant** | [AI Engineer - Remote](https://de.jobsyn.org/ca66a5bd4de049d2a07bffe43ea361ce5087) | Des Moines, IA +10 more | Remote | Dec 25 |
-| ↳ | [Senior Platform Developer](https://de.jobsyn.org/755de11a4c2f4acdacaf3a7cc3507e5d5087) | Santa Fe, NM +9 more | Remote | Dec 25 |
-| **Capital One** | [Senior Staff Full-stack Engineer – Customer Resiliency (Senior Director, IC) (Remote-Eligible)](https://www.linkedin.com/jobs/view/4482075043/) | McLean, VA | Remote | Dec 25 |
-| **IBM** | [Confluent - Staff Software Engineer - Stream Processing & Analytics](https://www.linkedin.com/jobs/view/4502567658/) | Lowell, MA | Remote | Dec 25 |
-| ↳ | [Confluent Senior Software Engineer II, Secure Compute](https://www.linkedin.com/jobs/view/4503874007/) | Armonk, NY +1 more | Remote | Dec 25 |
-| ↳ | [Confluent - Staff Software Developer](https://www.linkedin.com/jobs/view/4503867106/) | Boston, MA +3 more | Remote | Dec 25 |
-| **Whatnot** | [Staff Software Engineer, CX](https://www.linkedin.com/jobs/view/4487966290/) | San Francisco, CA | Remote | Dec 25 |
-| **Block** | [Senior Software Engineer - Data Enablement](https://www.linkedin.com/jobs/view/4489678285/) | San Francisco, CA | Remote | Dec 25 |
-| ↳ | [Staff Software Engineer, Cards](https://www.linkedin.com/jobs/view/4494872987/) | San Francisco, CA +2 more | Remote | Dec 25 |
-| **Leidos** | [Network Engineer (Senior)](https://careers.leidos.com/job/-/-/46819/105019050208?APPLICANT_SOURCE-3-10470=) | Richmond, VA | Remote | Dec 25 |
-| ↳ | [Systems Engineer (Senior)](https://careers.leidos.com/job/-/-/46819/105011200576?APPLICANT_SOURCE-3-10470=) | Richmond, VA +1 more | Remote | Dec 25 |
-| ↳ | [Network Engineer](https://careers.leidos.com/job/-/-/46819/105019050128?APPLICANT_SOURCE-3-10464=) | Richmond, VA +1 more | Remote | Dec 25 |
-| ↳ | [Cloud Network Engineer](https://careers.leidos.com/job/-/-/46819/105019050160?APPLICANT_SOURCE-3-10470=) | Richmond, VA +2 more | Remote | Dec 25 |
-| ↳ | [Cloud Engineer (Senior)](https://careers.leidos.com/job/-/-/46819/105019050240?APPLICANT_SOURCE-3-10464=) | Richmond, VA | Remote | Dec 25 |
-| ↳ | [Cloud Solutions Subject Matter Expert (Senior)](https://careers.leidos.com/job/-/-/46819/105019050016?APPLICANT_SOURCE-3-10464=) | Richmond, VA | Remote | Dec 25 |
-| ↳ | [ServiceNow Developer (Senior)](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/ServiceNow-Developer--Senior-_R-00199914) | 6314 Remote/Teleworker US +1 more | Remote | Dec 25 |
-| ↳ | [Cloud Database Specialist / Data Architect](https://careers.leidos.com/job/-/-/46819/105019050176?APPLICANT_SOURCE-3-10464=) | Richmond, VA +1 more | Remote | Dec 25 |
-| **Twilio** | [Senior Platform Engineer (Agentic Engineering)](https://job-boards.greenhouse.io/twilio/jobs/8400397) | United States | Remote | Dec 25 |
-| **Tailscale** | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | United States | Remote | Dec 25 |
-| **Starbucks** | [senior full stack engineer, Data & AI Experience Engineering (Seattle, WA)](https://starbucks.eightfold.ai/careers/job/481082651178) | 2401 Utah Ave S #800, WA | Remote | Dec 25 |
-| **Humana** | [Senior Full Stack Engineer](https://careers.humana.com/us/en/job/HUMHUMUSR441362EXTERNALENUS) | Louisville, KY | Remote | Dec 25 |
-| ↳ | [Lead AI Automation Engineer](https://careers.humana.com/us/en/job/HUMHUMUSR441356EXTERNALENUS) | Louisville, KY | Remote | Dec 25 |
-| **Oracle** | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355417) | Nashville, TN | Remote | Dec 25 |
-| ↳ | [Software Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355417) | Nashville, TN +2 more | Remote | Dec 25 |
-| **Allstate** | [Senior Counsel, Incident Management and Cybersecurity (Remote)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Remote---Remote/Senior-Counsel--Incident-Management-and-Cybersecurity--Remote-_R37010-1) | United States | Remote | Dec 25 |
-| **Zimmer Biomet** | [Senior Software Developer - C++/Qt/MiTK/VTK](https://www.linkedin.com/jobs/view/4504609675/) | Fremont, CA | Remote | Dec 25 |
-| **Labcorp** | [Test Automation Engineer I](https://de.jobsyn.org/0d389fa217e347d4993bf2a348126f735087) | Boston, MA +42 more | Remote | Dec 25 |
-| **General Dynamics** | [Systems Engineer Senior](https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/USA-MD-Rockville/Systems-Engineer-Senior_RQ226288-2) | USA MD Rockville, MD | Remote | Dec 25 |
-| **Stripe** | [Cloud Security Engineer](https://www.linkedin.com/jobs/view/4506104243/) | United States | Remote | Dec 25 |
-| **Onyx Point** | [Software Engineer 0-KR-5740](https://www.linkedin.com/jobs/view/4506103196/) | Annapolis Junction, MD +1 more | Remote | Dec 25 |
-| ↳ | [Software Engineer 1-KR-4759](https://onyxpointinc.catsone.com/careers/46015/jobs/16884189-Software-Engineer-1-KR-4759) | Annapolis Junction, MD | Remote | Dec 25 |
-| ↳ | [Software Engineer 3-KR-5641](https://onyxpointinc.catsone.com/careers/46015/jobs/16884148-Software-Engineer-3-KR-5641) | Annapolis Junction, MD | Remote | Dec 25 |
-| ↳ | [System Engineer 1-KR-6090](https://www.linkedin.com/jobs/view/4505994514/) | Annapolis Junction, MD | Remote | Dec 25 |
-| **TekPillar** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4504243998/) | United States | Remote | Dec 25 |
-| **CareFirst** | [Senior Software Engineer - ERP Financial Systems (Remote)](https://www.linkedin.com/jobs/view/4489990586/) | Baltimore, MD | Remote | Dec 25 |
-| **OnHires** | [Information Technology Project Engineer](https://www.linkedin.com/jobs/view/4505448966/) | United States | Remote | Dec 25 |
-| **Coupa** | [Sr Software Engineer (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547/apply?lever-origin=applied&lever-source%5B%5D=BuiltInNationwide) | Fremont, CA +1 more | Remote | Dec 25 |
-| **Chatterboxes** | [Remote GTM & AI Systems Engineer (Part-Time to Full-Time)](https://www.linkedin.com/jobs/view/4505483320/) | United States | Remote | Dec 25 |
-| **Compass** | [FIELD SYSTEMS ENGINEER-REMOTE](https://jobs.compassgroupcareers.com/United_States/job/CHICAGO-FIELD-SYSTEMS-ENGINEER-REMOTE-IL-REMOTE/1460681900/) | Virtual / Travel, IL | Remote | Dec 25 |
-| **TSR Consulting Services** | [Lead Software Engineer](https://www.linkedin.com/jobs/view/4504901326/) | United States | Remote | Dec 25 |
-| **ZapCom Group** | [Senior AI Engineer (Remote)](https://www.linkedin.com/jobs/view/4504461776/) | United States | Remote | Dec 25 |
-| **Freenome** | [Staff Software Engineer](https://www.linkedin.com/jobs/view/4497854974/) | United States | Remote | Dec 25 |
-| **Digital Links** | [Python full stack developer - 100% Remote](https://www.linkedin.com/jobs/view/4506375253/) | Detroit, MI | Remote | Dec 25 |
-| **BeyondTrust** | [Cyber Defense Engineer- Remote](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698) | United States | Remote | Dec 25 |
-| **Genesys Cloud Services** | [Sr. Software Security Engineer](https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Utah-USA/Sr-Software-Security-Engineer_JR113361-1) | Salt Lake City, UT | Remote | Dec 25 |
-| **Zilliz** | [Senior Software Engineer, Cloud Reliability](https://jobs.ashbyhq.com/zilliz/56f8831b-cf18-4260-8716-ab9a632ad335) | Virtual / Travel | Remote | Dec 25 |
-| **eTeam** | [Software Engineer](https://www.linkedin.com/jobs/view/4505956817/) | Mountain View, CA | Remote | Dec 25 |
-| **AmeriSave Mortgage** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4503532483/) | United States | Remote | Dec 25 |
-| ↳ | [VP of Software Engineering](https://www.linkedin.com/jobs/view/4503523873/) | United States | Remote | Dec 25 |
-| ↳ | [Cloud Network Engineer](https://www.linkedin.com/jobs/view/4503525782/) | United States | Remote | Dec 25 |
-| ↳ | [SVP of Software Development](https://www.linkedin.com/jobs/view/4503536229/) | United States | Remote | Dec 25 |
-| ↳ | [Software Development Manager](https://www.linkedin.com/jobs/view/4503523851/) | United States | Remote | Dec 25 |
-| **KAnand** | [Contractual role for Commvault Cloud Backup Engineer- Remote - W2 Only](https://www.linkedin.com/jobs/view/4504608449/) | United States | Remote | Dec 25 |
-| **Netrolynx AI** | [Software Engineer -Python](https://www.linkedin.com/jobs/view/4504217885/) | United States | Remote | Dec 25 |
-| ↳ | [ML Engineer](https://www.linkedin.com/jobs/view/4504275415/) | United States | Remote | Dec 25 |
-| **Foothill-De Anza Community College District** | [Software Engineer, Runtime (JIT/VM)](https://www.maneki.work/jobs/software-engineer-runtime-jit-vm-103893217) | New York City, NY | Remote | Dec 25 |
-| **Strategic Education** | [Senior Software Engineer - SaaS Applications](https://www.linkedin.com/jobs/view/4505441228/) | United States | Remote | Dec 25 |
-| **InvestEngine** | [Senior Backend Engineer, Pensions & Transfers (Python)](https://www.linkedin.com/jobs/view/4504201660/) | United States | Remote | Dec 25 |
-| **Mitchell Martin** | [Senior Network Engineer](https://www.linkedin.com/jobs/view/4503112706/) | Fort Pierce, FL | Remote | Dec 25 |
-| ↳ | [Cloud Engineer](https://www.linkedin.com/jobs/view/4503530212/) | Fort Pierce, FL | Remote | Dec 25 |
-| **Paylocity** | [Staff Engineer Software](https://www.linkedin.com/jobs/view/4506152297/) | United States | Remote | Dec 25 |
-| **Abbott** | [Sr. Software Engineer](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/Sr-Software-Engineer_31165827-1) | United States - Illinois - Abbott Park, IL | Remote | Dec 25 |
-| **Codefeast** | [Systems Software Engineer \| $65–120/hour](https://www.linkedin.com/jobs/view/4504975162/) | United States | Remote | Dec 25 |
-| ↳ | [Frontend Engineer \| $60–120/hour](https://www.linkedin.com/jobs/view/4504969260/) | United States | Remote | Dec 25 |
-| ↳ | [Full Stack Developer \| $65–120/hour](https://www.linkedin.com/jobs/view/4504955967/) | United States | Remote | Dec 25 |
-| **Think Us - It Staff Augmentation** | [Senior Software Engineer \| .NET, Azure & Java](https://www.linkedin.com/jobs/view/4505424849/) | Latin America | Remote | Dec 25 |
+| **Cognizant** | [Senior Software Engineer - Content Platform - REMOTE](https://de.jobsyn.org/8247e6f8fe3b4e87980c618b67d69e035087) | Nashville, TN +35 more | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Linux Infrastructure Engineer](https://de.jobsyn.org/fb98ba967c1c4ce5bfa1cdc4a8c77e9a5087) | Albany, NY +35 more | Remote | Dec&nbsp;30 |
+| ↳ | [Java Full Stack Technical Lead (Remote)](https://careers.cognizant.com/global-en/jobs/00071629781/java-full-stack-technical-lead-remote/) | Dallas, NC | Remote | Dec&nbsp;30 |
+| ↳ | [Software Quality Assurance Automation Engineer](https://careers.cognizant.com/global-en/jobs/00071486321/software-quality-assurance-automation-engineer/) | Phoenix, AZ | Remote | Dec&nbsp;30 |
+| ↳ | [Application Security Engineer](https://careers.cognizant.com/global-en/jobs/00071701271/application-security-engineer/) | New York City, NY | Remote | Dec&nbsp;30 |
+| ↳ | [AWS Data Engineer](https://de.jobsyn.org/54bc5aa636964b29b7926f372b0f9fc95087) | Hartford, CT +40 more | Remote | Dec&nbsp;30 |
+| ↳ | [Java Developer](https://de.jobsyn.org/d8dd84fb3b4342eda17733f749f15c195087) | Boston, MA +40 more | Remote | Dec&nbsp;30 |
+| ↳ | [Lead Developer](https://cognizant.taleo.net/careersection/Lateral/jobdetail.ftl?job=00071627021&lang=en) | Washington, DC | Remote | Dec&nbsp;30 |
+| **UnitedHealth** | [Senior Director Software Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2381850&lang=en) | Virtual / Travel, MN | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Manager, AI/ML Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408907&lang=en) | Virtual / Travel, MN | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Director, AI/ML Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2408844&lang=en) | Virtual / Travel, MN | Remote | Dec&nbsp;30 |
+| **Motorola Solutions** | [DevOps Engineer (US Remote)](https://www.linkedin.com/jobs/view/4507305344/) | Riverside, MO +1 more | Remote | Dec&nbsp;30 |
+| **Comcast** | [Sr. Manager, Software Engineering-7254](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/NY---New-York-1407-Broadway-Floor-12/Sr-Manager--Software-Engineering-7254_R451130) | New York City, NY | Remote | Dec&nbsp;30 |
+| ↳ | [Sr. Manager, Software Engineering-3353](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Sr-Manager--Software-Engineering-3353_R450994) | Reston, VA +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Sr. Principal Software Architect (Data)-6606](https://comcast.wd115.myworkdayjobs.com/Comcast_Careers/job/VA---Reston-11951-Freedom-Dr-Ste-900/Sr-Principal-Software-Architect--Data--6606_R450995-1) | Reston, VA | Remote | Dec&nbsp;30 |
+| **Tyler Technologies** | [Senior Software Engineer - Data & Insights](https://app.jobvite.com/j?cj=ouFrgfwA) | Mobile, AL | Remote | Dec&nbsp;30 |
+| ↳ | [Software Support Specialist - Data & Insights Solutions](https://www.tylertech.com/careers/job-listings/software-support-specialist-data-insights-solutions-22-14465-01) | Denver, CO | Remote | Dec&nbsp;30 |
+| **Amazon** | [Software Development Engineer, Global Connectivity and Infrastructure Delivery (GCID), DevLabs](https://www.amazon.jobs/en/jobs/10633493/software-development-engineer-global-connectivity-and-infrastructure-delivery-gcid-devlabs) | Denver, CO | Remote | Dec&nbsp;30 |
+| **Bank of America** | [Vice President; Software Engineer](https://ghr.wd1.myworkdayjobs.com/Lateral-US/job/Vice-President--Software-Engineer_26047284) | Addison, IL | Remote | Dec&nbsp;30 |
+| **General Dynamics** | [Software Developer/Software Engineer in Test](https://www.linkedin.com/jobs/view/4507314390/) | Virginia, MN +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Enterprise Network Engineer - TS/SCI w/Poly](https://www.linkedin.com/jobs/view/4490762056/) | Annapolis Junction, MD | Remote | Dec&nbsp;30 |
+| ↳ | [Integration Developer - Mid](https://gdit.wd5.myworkdayjobs.com/gdit_empl_ref/job/any-location--remote/integration-developer---mid_rq234522-1) | USA Maryland Home Office | Remote | Dec&nbsp;30 |
+| **NVIDIA** | [Senior Software Engineer, JAX](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Senior-Software-Engineer--JAX_JR2032518) | Santa Clara, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Senior System Software Engineer - GPU Power Management](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Senior-System-Software-Engineer---GPU-Power-Management_JR2032288) | Redmond, WA +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Senior System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Senior-System-Software-Engineer_JR2032382) | Virtual / Travel, CA +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/System-Software-Engineer_JR2032388) | Virtual / Travel, CA +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Firmware Engineer, Networking](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Senior-Firmware-Engineer--Networking_JR2031156-1) | Santa Clara, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Infrastructure Engineer, Kubernetes Platform – EDA](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Remote/Senior-Infrastructure-Engineer--Kubernetes-Platform---EDA_JR2032596) | California City, CA +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Cybersecurity AI Product Engineer, Software Enterprise Products](https://nvidia.eightfold.ai/careers/job/893399655554) | Santa Clara, CA | Remote | Dec&nbsp;30 |
+| **ElevenLabs** | [Full-Stack Engineer (Backend Leaning)](https://jobs.ashbyhq.com/elevenlabs/c7d59014-b918-4c15-ae33-79f5c9f2cf9f) | United States | Remote | Dec&nbsp;30 |
+| **Databricks** | [AI Engineer – Forward Deployed Engineering (AI FDE), U.S. Public Sector (Federal Focus)](https://www.linkedin.com/jobs/view/4497473960/) | Baltimore, MD | Remote | Dec&nbsp;30 |
+| **Prefect** | [Security Engineer, Incident Response & Detection](https://jobs.ashbyhq.com/prefect/35878950-429e-4d07-ad60-765e8816848f) | United States | Remote | Dec&nbsp;30 |
+| **Centene** | [Senior Cloud Platform Engineer](https://centene.wd5.myworkdayjobs.com/Centene_External/job/Senior-Cloud-Platform-Engineer_1680654) | Virtual / Travel, IL +1 more | Remote | Dec&nbsp;30 |
+| **Robinhood** | [Senior Security Engineer, Insider Trust](https://job-boards.greenhouse.io/robinhood/jobs/8521264) | Denver, CO +1 more | Remote | Dec&nbsp;30 |
+| **Accenture** | [Full Stack Developer](https://de.jobsyn.org/6c6928d2d23e44a9a22b3b86f81ea9db5087) | Herndon, VA | Remote | Dec&nbsp;30 |
+| ↳ | [Sr. Pega Developer](https://job-boards.greenhouse.io/accenturefederalservices/jobs/4739241006?gh_jid=4739241006&gh_src=pumn07j96us) | Arlington, VA | Remote | Dec&nbsp;30 |
+| **Boeing** | [Appian Developer](https://www.linkedin.com/jobs/view/4506522869/) | Reston, VA | Remote | Dec&nbsp;30 |
+| **Roblox** | [Technical Developer Support Specialist, Jumpstart (Part-Time Contract)](https://careers.roblox.com/jobs/8493017) | United States | Remote | Dec&nbsp;30 |
+| **American Express** | [Staff Cybersecurity](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26018455) | Phoenix, AZ | Remote | Dec&nbsp;30 |
+| **CVS Health** | [Principal Cloud Infrastructure Engineer (GCP)](https://www.linkedin.com/jobs/view/4443316402/) | Woonsocket, RI | Remote | Dec&nbsp;30 |
+| **Progressive** | [Lead Mainframe Developer](https://careers.progressive.com/en/jobs/18602407-lead-mainframe-developer?tm_company=90779&tm_event=view&tm_job=263813) | United States | Remote | Dec&nbsp;30 |
+| **Humana** | [Senior Cybersecurity Defense Operations Analyst](https://careers.humana.com/us/en/job/HUMHUMUSR441319EXTERNALENUS) | Louisville, KY | Remote | Dec&nbsp;30 |
+| **Willis Towers Watson** | [Manager, Information and Cyber Security](https://eedu.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/202607709) | United States | Remote | Dec&nbsp;30 |
+| **Brown & Brown** | [BI Developer](https://www.linkedin.com/jobs/view/4506608980/) | Michigan, MI | Remote | Dec&nbsp;30 |
+| **Brigit** | [Software Engineer - Fullstack, US Remote](https://jobs.ashbyhq.com/brigit/ce751b1c-3d59-4ed9-bd4e-7274ead8b23c) | New York City, NY | Remote | Dec&nbsp;30 |
+| **EverCommerce** | [EverHealth - Staff Software Engineer (Remote, US)](https://careers.evercommerce.com/us/en/job/EVERUSR106816EXTERNALENUS) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [EverHealth - Senior Software Engineer (Remote, US)](https://www.linkedin.com/jobs/view/4507326481/) | United States | Remote | Dec&nbsp;30 |
+| **ClearCaptions** | [Sr. Web Platform Engineer (100% Remote)](https://www.linkedin.com/jobs/view/4498655254/) | United States | Remote | Dec&nbsp;30 |
+| **Crossing Hurdles** | [AI Engineer \| Remote](https://www.linkedin.com/jobs/view/4496881574/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Cybersecurity Researcher \| Remote](https://www.linkedin.com/jobs/view/4506292981/) | United States | Remote | Dec&nbsp;30 |
+| **VMD** | [Test Automation Engineer - Secret (Remote)](https://www.linkedin.com/jobs/view/4507358093/) | McLean, VA | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Cybersecurity/ RMF Lead - Secret (Remote)](https://www.linkedin.com/jobs/view/4507353252/) | McLean, VA | Remote | Dec&nbsp;30 |
+| **Telnyx** | [Senior Network Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244958003) | United States +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Network Platform Engineer (Remote)](https://job-boards.greenhouse.io/telnyx54/jobs/8244967003) | United States +1 more | Remote | Dec&nbsp;30 |
+| **Koniag Government Services** | [VoIP Network Engineer (REMOTE)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17702) | Colorado City, TX | Remote | Dec&nbsp;30 |
+| **Xcelerate** | [Test Automation Engineer - Secret (Remote)](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oOLgBfwa&s=Indeed) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Software Developer Jr. - Secret](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o4LgBfwq&s=Indeed) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Software Developer Mid - Secret](https://app.jobvite.com/CompanyJobs/Job.aspx?j=o3LgBfwp&s=Indeed) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Cybersecurity/ RMF Lead - Secret (Remote)](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oJLgBfw5&s=Indeed) | United States | Remote | Dec&nbsp;30 |
+| **Fanatics** | [Senior Security Engineer (Remote)](https://www.linkedin.com/jobs/view/4497477511/) | New York City, NY | Remote | Dec&nbsp;30 |
+| ↳ | [Principal Identity Software Engineer -Ecosystem (FES) REMOTE](https://www.linkedin.com/jobs/view/4497461941/) | New York City, NY | Remote | Dec&nbsp;30 |
+| ↳ | [Staff Engineer - Backend/Java](https://www.linkedin.com/jobs/view/4499042315/) | New York City, NY | Remote | Dec&nbsp;30 |
+| ↳ | [Staff Full Stack Engineer - Partnerships Engineering](https://www.linkedin.com/jobs/view/4497461937/) | New York City, NY | Remote | Dec&nbsp;30 |
+| ↳ | [Vice President, Security Engineering](https://www.linkedin.com/jobs/view/4505067681/) | New York City, NY +1 more | Remote | Dec&nbsp;30 |
+| **Optum** | [Lead AI/ML Engineer - Remote - Basking Ridge NJ](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2410259&lang=en) | Basking Ridge, NJ | Remote | Dec&nbsp;30 |
+| **Placeq** | [Full Stack Software Developer Remote](https://jobs.gohire.io/rdpezdce/311154/) | San Francisco, CA | Remote | Dec&nbsp;30 |
+| **Corporate Tools** | [Software Engineer](https://www.corporatetools.com/job-postings/engineering-operations/software-engineer/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Software Engineer - Dallas, TX](https://www.corporatetools.com/job-postings/engineering-operations/software-engineer-dallas-tx/) | Dallas, TX | Remote | Dec&nbsp;30 |
+| ↳ | [Junior Software Engineer](https://www.corporatetools.com/job-postings/engineering-operations/junior-software-engineer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Software Engineer - Dallas, TX](https://www.corporatetools.com/job-postings/engineering-operations/senior-software-engineer-dallas-tx/) | Dallas, TX | Remote | Dec&nbsp;30 |
+| ↳ | [Software Engineering Manager](https://www.corporatetools.com/job-postings/engineering-operations/software-engineering-manager/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Software Engineer (Ruby on Rails)](https://www.corporatetools.com/job-postings/engineering-operations/senior-software-engineer-ruby-on-rails/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Director of Software Engineering](https://www.corporatetools.com/job-postings/engineering-operations/director-of-software-engineering/) | Dallas, TX | Remote | Dec&nbsp;30 |
+| ↳ | [Application Security Engineer](https://www.corporatetools.com/job-postings/engineering-operations/application-security-engineer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Site Reliability Engineer](https://www.corporatetools.com/job-postings/it-operations/site-reliability-engineer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Internal Applications Developer](https://www.corporatetools.com/job-postings/it-operations/internal-applications-developer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Infrastructure Engineer - Hosting](https://www.corporatetools.com/job-postings/it-operations/senior-infrastructure-engineer-hosting/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Senior DevOps Engineer](https://www.corporatetools.com/job-postings/engineering-operations/senior-devops-engineer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Security Engineering Manager](https://www.corporatetools.com/job-postings/engineering-operations/security-engineering-manager/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Data Engineer](https://www.corporatetools.com/job-postings/engineering-operations/senior-data-engineer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Front-End Web Developer](https://www.corporatetools.com/job-postings/marketing-operations/front-end-web-developer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Android App Developer](https://www.corporatetools.com/job-postings/phones/android-app-developer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Sr. iOS App Developer](https://www.corporatetools.com/job-postings/phones/sr-ios-app-developer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Android App Developer](https://www.corporatetools.com/job-postings/phones/senior-android-app-developer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [iOS App Developer](https://www.corporatetools.com/job-postings/phones/ios-app-developer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Front-End Vue Developer](https://www.corporatetools.com/job-postings/builders/senior-front-end-vue-developer/) | Post Falls, ID | Remote | Dec&nbsp;30 |
+| **NikSoft Systems** | [Remote ALM Platform Engineer (OpenText/Serena Business Manager)](https://www.linkedin.com/jobs/view/4505812881/) | United States | Remote | Dec&nbsp;30 |
+| **Creative Information Technology** | [Back-End Developer – Remote](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&jobId=577475&selectedMenuKey=CurrentOpenings) | Virginia | Remote | Dec&nbsp;30 |
+| **salesforce.com** | [Staff Security Software Engineer, SecOps - Slack](https://diversityjobs.com/career/18955324) | Seattle, WA | Remote | Dec&nbsp;30 |
+| **SFP Health Group** | [Software Engineer, Connected Fleet & Operations](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9ed6bd94-ed5a-45e0-8a0d-8a2180dd4ee0&jobId=618840&selectedMenuKey=CurrentOpenings) | New York City, NY | Remote | Dec&nbsp;30 |
+| **Ledgebrook** | [IT Systems Engineer](https://www.comeet.com/jobs/ledgebrook/D9.006/x/21.674) | United States | Remote | Dec&nbsp;30 |
+| **Mytra** | [Software Engineer](https://www.linkedin.com/jobs/view/4491151501/) | Brisbane, CA | Remote | Dec&nbsp;30 |
+| **Optomi** | [Senior Encompass Web Administrator - (ICE DDA - Data & Document Automation, Mortgage Technology) - 100% Remote](https://www.linkedin.com/jobs/view/4506235992/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Infrastructure Engineer (Direct Hire/100% Remote)](https://www.linkedin.com/jobs/view/4506222262/) | Charlotte, NC | Remote | Dec&nbsp;30 |
+| ↳ | [Sr. Platform/DevOps Engineer](https://www.linkedin.com/jobs/view/4505810453/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Senior System Engineer](https://www.linkedin.com/jobs/view/4506235762/) | United States | Remote | Dec&nbsp;30 |
+| **Farfield Systems** | [Software Engineer](https://talent.contractforgeai.com/apply/065c1e69-9f39-4483-92fc-888f788942b2) | Annapolis Junction, MD | Remote | Dec&nbsp;30 |
+| **FullStack Labs** | [Data Engineer - Snowflake, AWS & SQL Server CDC - Remote - USA](https://www.linkedin.com/jobs/view/4505978476/) | Salem, OR +15 more | Remote | Dec&nbsp;30 |
+| **Veracity Ventures** | [java remote 1016](https://veracity-ventures-inc.careerplug.com/j/038xlr1) | Jersey City, NJ +1 more | Remote | Dec&nbsp;30 |
+| **Chandra Technologies** | [Senior Proofpoint Email Security Engineer (Cybersecurity) - REMOTE](https://www.linkedin.com/jobs/view/4505347866/) | Washington, DC | Remote | Dec&nbsp;30 |
+| **Bonterra** | [Software Engineer](https://bonterra.wd1.myworkdayjobs.com/en-US/bonterratech/job/Remote-United-States/Software-Engineer_R2026-0514) | United States | Remote | Dec&nbsp;30 |
+| **Rise Broadband** | [Engineer, Software I](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=025c6b1c-d982-48ca-a361-edd0625dd097&jobId=958291&selectedMenuKey=CurrentOpenings) | Irving, TX | Remote | Dec&nbsp;30 |
+| **Guidehouse** | [AI/ML Software Engineer (FWA - Anomaly)](https://guidehouse.wd1.myworkdayjobs.com/External/job/AI-ML-Software-Engineer--FWA---Anomaly-_47577) | Virtual / Travel | Remote | Dec&nbsp;30 |
+| **XpertDirect** | [AI Software Engineer](https://www.linkedin.com/jobs/view/4505003255/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Security Automation Engineer](https://www.linkedin.com/jobs/view/4505012040/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505003295/) | United States | Remote | Dec&nbsp;30 |
+| **MissionTek Advisors** | [Software Engineer (Mid-Level / Senior-Level)](https://www.linkedin.com/jobs/view/4505594863/) | United States | Remote | Dec&nbsp;30 |
+| **micro1** | [Software Engineer, Platform Engineering](https://www.linkedin.com/jobs/view/4507078286/) | NAMER | Remote | Dec&nbsp;30 |
+| **Accuity** | [Sr. Software Engineer](https://www.linkedin.com/jobs/view/4507510801/) | Laurel Township, IN | Remote | Dec&nbsp;30 |
+| **VLinc** | [Software Engineer, Sustainment Analytics](https://vlinc.applicantpro.com/jobs/4323319) | United States | Remote | Dec&nbsp;30 |
+| **NextGen Federal Systems** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4491021163/) | United States | Remote | Dec&nbsp;30 |
+| **Premier** | [Senior Site Reliability Engineer](https://premierinc.wd1.myworkdayjobs.com/External_Professional/job/Remote/Senior-Site-Reliability-Engineer_R0008653-1) | Virtual / Travel | Remote | Dec&nbsp;30 |
+| **Grey Matters Defense Solutions** | [Senior Software Engineer](https://apply.appone.com:443/job/6b340c1ad826ae61a827b756) | Aurora, CO | Remote | Dec&nbsp;30 |
+| **Tripleseat** | [Senior Software Engineer, Platform](https://www.linkedin.com/jobs/view/4506804916/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Data Engineer-2](https://www.linkedin.com/jobs/view/4506810708/) | United States | Remote | Dec&nbsp;30 |
+| **TM Floyd &** | [Windows Server Security Engineer (GPO / Security Hardening) (Remote)](https://www.linkedin.com/jobs/view/4506856994/) | Columbia, SC | Remote | Dec&nbsp;30 |
+| **The Allen Institute for Artificial Intelligence** | [Software Engineer II, Front-End](https://boards.greenhouse.io/thealleninstitute/jobs/4210212) | Seattle, WA | Remote | Dec&nbsp;30 |
+| **Sovrano AI** | [Software Engineer (2+ Years) – AI Code Review](https://www.linkedin.com/jobs/view/4506217583/) | New York City, NY | Remote | Dec&nbsp;30 |
+| **MeridianLink** | [Staff Software Engineer - TazWorks](https://jobs.ashbyhq.com/meridianlink/bf4e6637-94ce-4302-924c-501d1d9f4a58) | United States | Remote | Dec&nbsp;30 |
+| **Alignerr** | [Software Engineer - Project Creation](https://www.linkedin.com/jobs/view/4507346004/) | New York City, NY | Remote | Dec&nbsp;30 |
+| ↳ | [Software Developer — Get Paid to Build Your Own Project with an AI Coding Assistant](https://www.linkedin.com/jobs/view/4506669847/) | New York City, NY +2 more | Remote | Dec&nbsp;30 |
+| **Prime Therapeutics** | [Sr. Cloud Platform Engineer GCP - Remote](https://de.jobsyn.org/4179cf8000084378b300f73058d2a36a5087) | Tallahassee, FL +42 more | Remote | Dec&nbsp;30 |
+| **Teamworks** | [Senior Software Engineer (Applied AI)](https://jobs.ashbyhq.com/teamworks/165b6ecf-c32e-4fdd-9adc-e70f133af3bf) | United States | Remote | Dec&nbsp;30 |
+| **Juniper Square** | [Staff Software Engineer, Application Security](https://www.linkedin.com/jobs/view/4506277993/) | United States | Remote | Dec&nbsp;30 |
+| **MORI Associates** | [Flight Software Systems Engineer](https://moriassociates.applytojob.com/apply/Xl475khaZk/Flight-Software-Systems-Engineer?source=INDE&~=) | United States | Remote | Dec&nbsp;30 |
+| **Voxel51** | [Principal Software Engineer](https://voxel51.com/jd/?4767428005=&gh_jid=4767428005) | United States | Remote | Dec&nbsp;30 |
+| **EITACIES** | [Platform Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505367603/) | Santa Clara, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Kubernetes Site Reliability Engineer](https://www.linkedin.com/jobs/view/4505371514/) | Santa Clara, CA | Remote | Dec&nbsp;30 |
+| ↳ | [AWS Cloud Foundations Engineer](https://www.linkedin.com/jobs/view/4505367583/) | Santa Clara, CA | Remote | Dec&nbsp;30 |
+| **BigPanda** | [Senior Software Engineer, AI SRE (US)](https://boards.greenhouse.io/bigpanda/jobs/4739021006) | Virtual / Travel | Remote | Dec&nbsp;30 |
+| **Fuze Health** | [Staff Software Engineer](https://www.linkedin.com/jobs/view/4506584036/) | Texas, TX | Remote | Dec&nbsp;30 |
+| **Kin Insurance** | [Senior Software Engineer, AI Engineering](https://www.linkedin.com/jobs/view/4505316131/) | United States +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Software Engineer, AI Engineering](https://www.linkedin.com/jobs/view/4505305568/) | United States +1 more | Remote | Dec&nbsp;30 |
+| **Sharetec** | [Senior Full Stack Software Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4672590) | United States | Remote | Dec&nbsp;30 |
+| **Payscale** | [Software Engineer II](https://jobs.ashbyhq.com/Payscale/be974743-d293-4f64-a6fb-e5804c0201e0) | United States +1 more | Remote | Dec&nbsp;30 |
+| **ICF** | [ServiceNow Developer- Remote](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/ServiceNow-Developer--Remote_R2604217) | Virtual / Travel, VA | Remote | Dec&nbsp;30 |
+| ↳ | [Senior ServiceNow Developer- Remote](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Senior-ServiceNow-Developer--Remote_R2604216) | Reston, VA | Remote | Dec&nbsp;30 |
+| **cyDaptiv Solutions** | [Senior Network Engineer – Regional Network Lead](https://cydaptivsolutions.bamboohr.com/careers/77?source=BuiltInNationwide) | Washington, DC | Remote | Dec&nbsp;30 |
+| **onescreenai** | [Software Engineer – Geospatial and Visualization](https://ats.rippling.com/onescreenai/jobs/3fa8e485-8576-4796-abaa-fd043432105d) | Boston, MA | Remote | Dec&nbsp;30 |
+| **DCS** | [Senior Software Engineer](https://phh.tbe.taleo.net/phh04/ats/careers/v2/viewRequisition?cws=37&org=DCSCORP2&rid=8727) | California, MD | Remote | Dec&nbsp;30 |
+| **BBG Ventures** | [Senior Software Safety Engineer](https://www.linkedin.com/jobs/view/4505523242/) | Jersey City, NJ | Remote | Dec&nbsp;30 |
+| **The Carrera Agency** | [Senior/ Lead Software Engineer](https://www.linkedin.com/jobs/view/4505800848/) | United States | Remote | Dec&nbsp;30 |
+| **Mission Veterinary Partners** | [Senior Platform Engineer](https://missionpethealth.avature.net/careersmarketplace/JobDetail/64907) | United States | Remote | Dec&nbsp;30 |
+| **Hydra Host** | [Sr Network Automation Engineer](https://www.linkedin.com/jobs/view/4507043921/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Application Security Engineer](https://www.linkedin.com/jobs/view/4507310194/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Database Platform Engineer](https://www.linkedin.com/jobs/view/4507304372/) | United States | Remote | Dec&nbsp;30 |
+| **Bright Vision Technologies** | [Vue.js Front-End Engineer](https://brightvisiontechnologies.applytojob.com/apply/lKppAbs85U/Vuejs-FrontEnd-Engineer) | Spring Park, MN | Remote | Dec&nbsp;30 |
+| ↳ | [UI Engineering Lead](https://brightvisiontechnologies.applytojob.com/apply/f8FnX5cpBT/UI-Engineering-Lead) | Council Bluffs, IA +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Design Systems Engineer](https://brightvisiontechnologies.applytojob.com/apply/WZM7Hfxxap/Design-Systems-Engineer) | Glendale, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Java API Integration Engineer](https://brightvisiontechnologies.applytojob.com/apply/NbbJyZZm3j/Java-API-Integration-Engineer) | Garland, TX | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Full Stack TypeScript Engineer](https://brightvisiontechnologies.applytojob.com/apply/xxjquQuj9d/Senior-Full-Stack-TypeScript-Engineer) | Whitehall, OH | Remote | Dec&nbsp;30 |
+| ↳ | [Accessibility UI Developer](https://brightvisiontechnologies.applytojob.com/apply/qQ7kQBv1Nr/Accessibility-UI-Developer) | West Chester, OH | Remote | Dec&nbsp;30 |
+| ↳ | [Python Automation Developer](https://brightvisiontechnologies.applytojob.com/apply/8Izs6XJxSJ/Python-Automation-Developer) | Maitland, FL | Remote | Dec&nbsp;30 |
+| ↳ | [Kotlin Backend Developer](https://brightvisiontechnologies.applytojob.com/apply/NcROfhPCZa/Kotlin-Backend-Developer) | Ucon, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Sitecore Developer](https://brightvisiontechnologies.applytojob.com/apply/DEtFEcvFZn/Sitecore-Developer) | Omaha, NE | Remote | Dec&nbsp;30 |
+| ↳ | [Ruby on Rails Developer](https://brightvisiontechnologies.applytojob.com/apply/EANIozklZm/Ruby-On-Rails-Developer) | Garland, TX | Remote | Dec&nbsp;30 |
+| ↳ | [Web Application Architect](https://brightvisiontechnologies.applytojob.com/apply/aj9kJMlhD9/Web-Application-Architect) | Ucon, ID | Remote | Dec&nbsp;30 |
+| ↳ | [WebAssembly Application Developer](https://brightvisiontechnologies.applytojob.com/apply/lVw3lG0p8g/WebAssembly-Application-Developer) | Whitehall, OH | Remote | Dec&nbsp;30 |
+| ↳ | [Power Automate Developer](https://brightvisiontechnologies.applytojob.com/apply/LJ4VrJllzo/Power-Automate-Developer) | Huston, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Spring Cloud Developer](https://brightvisiontechnologies.applytojob.com/apply/Qkz9XNJ7Lu/Spring-Cloud-Developer) | Prosper, TX | Remote | Dec&nbsp;30 |
+| ↳ | [OutSystems Developer](https://brightvisiontechnologies.applytojob.com/apply/bOdxKYn2zy/OutSystems-Developer) | Ucon, ID | Remote | Dec&nbsp;30 |
+| ↳ | [Next.js Application Developer](https://brightvisiontechnologies.applytojob.com/apply/D2BDtcdLvF/Nextjs-Application-Developer) | Springfield, OH | Remote | Dec&nbsp;30 |
+| ↳ | [SharePoint Framework Developer](https://brightvisiontechnologies.applytojob.com/apply/xyPXPU7LiH/SharePoint-Framework-Developer) | Maitland, FL | Remote | Dec&nbsp;30 |
+| ↳ | [AI Agent Application Developer](https://brightvisiontechnologies.applytojob.com/apply/tSj06Zbjmm/AI-Agent-Application-Developer) | La Vista, NE | Remote | Dec&nbsp;30 |
+| ↳ | [Contentful CMS Developer](https://brightvisiontechnologies.applytojob.com/apply/56ciQKU0e0/Contentful-CMS-Developer) | Gahanna, OH | Remote | Dec&nbsp;30 |
+| ↳ | [Dynamics 365 CE Developer](https://brightvisiontechnologies.applytojob.com/apply/sOXcmWlJ3x/Dynamics-365-CE-Developer) | Temple Crest, FL | Remote | Dec&nbsp;30 |
+| **Adept Consulting Services** | [Senior Software Quality Engineer](https://www.linkedin.com/jobs/view/4507509881/) | Harrisburg, PA | Remote | Dec&nbsp;30 |
+| **Porter** | [Senior Software Engineer](https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26/apply?lever-origin=applied&lever-source%5B%5D=BuiltInNationwide) | United States | Remote | Dec&nbsp;30 |
+| **Univedge Consulting** | [Sr. Security Engineer](https://www.linkedin.com/jobs/view/4505597374/) | United States | Remote | Dec&nbsp;30 |
+| **SoTalent** | [Senior Security Engineer](https://www.linkedin.com/jobs/view/4505309989/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Android Developer](https://www.linkedin.com/jobs/view/4505310314/) | United States | Remote | Dec&nbsp;30 |
+| **Eventeny** | [Mobile App Engineer](https://ats.rippling.com/eventeny/jobs/bcba5835-6b3e-4e07-969e-c187e01f6e66) | United States | Remote | Dec&nbsp;30 |
+| **Head Field Solutions** | [Full Stack Engineer (Mobile, Web & Backend)](https://www.linkedin.com/jobs/view/4505315494/) | United States | Remote | Dec&nbsp;30 |
+| **VSolvit** | [SENIOR ATLASSIAN PLATFORM ENGINEER/SME](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=592479&lang=en_US&source=IN) | United States +1 more | Remote | Dec&nbsp;30 |
+| **IronOrbit** | [Senior Infrastructure Engineer](https://www.linkedin.com/jobs/view/4506270879/) | Anaheim, CA +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Network Engineer](https://shieldtp.pinpointhq.com/postings/0f1d0743-5595-4cb4-94db-39c15c57a2aa) | United States +1 more | Remote | Dec&nbsp;30 |
+| **Bering Straits Native** | [Junior Software Engineer](https://beringstraits.rec.pro.ukg.net/BER1502BSNC/JobBoard/ac286e4d-e260-46ff-8aa0-b5e4a2fdfebf/OpportunityDetail?opportunityId=9786c5fb-2ba3-4615-9235-4d4ad3d542ec&postingId=7cc81fc6-0ced-4cfa-825b-00273a322dcc) | Dayton, OH | Remote | Dec&nbsp;30 |
+| **Concent Software Solutions** | [W2 Only - Lead Oracle Apex Developer - Remote (Occasional Travel Required)](https://www.linkedin.com/jobs/view/4506528579/) | Atlanta, GA | Remote | Dec&nbsp;30 |
+| **SIRI** | [Senior Embedded Engineer](https://www.linkedin.com/jobs/view/4507081784/) | United States | Remote | Dec&nbsp;30 |
+| **Elegant Enterprise-Wide Solutions** | [Senior DevOps/OpenShift Engineer](https://www.linkedin.com/jobs/view/4506211735/) | United States | Remote | Dec&nbsp;30 |
+| **Shield Technology Partners** | [Senior Infrastructure Engineer](https://shieldtp.pinpointhq.com/postings/5be605d0-9ec6-48ff-9470-2ed7465dde0b) | IronOrbit - Remote, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Network Engineer](https://shieldtp.pinpointhq.com/postings/0f1d0743-5595-4cb4-94db-39c15c57a2aa) | IronOrbit - Remote, CA | Remote | Dec&nbsp;30 |
+| **NCC/ProMax** | [AI Software Engineer II (Credit)](https://nationalcreditcenter.applytojob.com/apply/uIF8KkB2dU/AI-Software-Engineer-II-Credit?source=INDE&~=) | United States | Remote | Dec&nbsp;30 |
+| **COMMERCIAL REALTY** | [Senior Full-Stack Software Developer & AI Integration Architect](https://app.careerplug.com/j/038xx1y) | United States | Remote | Dec&nbsp;30 |
+| **Serco** | [Senior Systems Engineer - MBSE & Requirements- Washington, D.C.](https://www.linkedin.com/jobs/view/4507321524/) | Arlington, VA +1 more | Remote | Dec&nbsp;30 |
+| **Compass** | [Senior Security Engineer - Enterprise](https://www.linkedin.com/jobs/view/4506838398/) | Boca Raton, FL +3 more | Remote | Dec&nbsp;30 |
+| **Intuitive Machines** | [Simulation Software Engineer](https://www.linkedin.com/jobs/view/4474341024/) | United States | Remote | Dec&nbsp;30 |
+| **Coalition Technologies** | [Front End Developer](https://app.testedrecruits.com/posting/16886) | Los Angeles, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Laravel Developer](https://app.testedrecruits.com/posting/16869) | Los Angeles, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Magento Developer](https://app.testedrecruits.com/posting/16868) | Los Angeles, CA | Remote | Dec&nbsp;30 |
+| ↳ | [WordPress Developer](https://app.testedrecruits.com/posting/16862) | Los Angeles, CA | Remote | Dec&nbsp;30 |
+| ↳ | [BigCommerce Developer](https://app.testedrecruits.com/posting/16875) | Los Angeles, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Shopify Developer](https://app.testedrecruits.com/posting/16871) | Los Angeles, CA | Remote | Dec&nbsp;30 |
+| **Sunshine Enterprise USA** | [Senior Windows Server Security Engineer - Contract - Columbia, SC](https://seu-usa.zohorecruit.com/jobs/Careers/455829000024881689/) | Columbia, SC | Remote | Dec&nbsp;30 |
+| **SimSpace** | [Senior Software Engineer (UI)](https://www.linkedin.com/jobs/view/4507311411/) | United States | Remote | Dec&nbsp;30 |
+| **Centific** | [Software Development Engineer – Azure CLI / Azure PowerShell-4](https://centific.wd1.myworkdayjobs.com/Centific_Global/job/Remote-Work-Malaysia-Penang/Software-Development-Engineer---Azure-CLI---Azure-PowerShell-4_JR108806) | Redmond, WA | Remote | Dec&nbsp;30 |
+| **York Solutions** | [Senior Offensive Security Engineer](https://www.linkedin.com/jobs/view/4506236097/) | United States | Remote | Dec&nbsp;30 |
+| **Rimini Street** | [Sr. Full-Stack Engineer](https://riministreet.wd1.myworkdayjobs.com/RiminiStreet/job/Sr-Full-Stack-Engineer_R-102562) | Virtual / Travel +1 more | Remote | Dec&nbsp;30 |
+| **Agility Technologies** | [Senior MuleSoft Developer](https://agility-technologies-inc.careerplug.com/j/038yi1g) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Senior MuleSoft Developer / Technical Lead](https://agility-technologies-inc.careerplug.com/j/038yicy) | United States | Remote | Dec&nbsp;30 |
+| **Eon.io** | [Software Engineer, GTM AI Systems](https://job-boards.eu.greenhouse.io/eonio/jobs/5054474101) | New York City, NY | Remote | Dec&nbsp;30 |
+| **Travelport** | [Manager Software Development Engineering](https://www.linkedin.com/jobs/view/4505033654/) | Atlanta, GA +1 more | Remote | Dec&nbsp;30 |
+| **Tekgence** | [Ciena 6500 Packet Engineer (Software & Upgrade Lead)](https://www.linkedin.com/jobs/view/4505584708/) | United States | Remote | Dec&nbsp;30 |
+| **Confiz** | [Senior Security Engineer](https://confiz.simplicant.com/jobs/63366-senior-security-engineer/detail) | Virtual / Travel +1 more | Remote | Dec&nbsp;30 |
+| **Ping Identity** | [Senior Director, Site Reliability Engineering](https://job-boards.greenhouse.io/pingidentity/jobs/8911647002&gh_src=5a2b90772us) | United States | Remote | Dec&nbsp;30 |
+| **HighlightTA** | [Senior Security Engineer](https://jobs.ashbyhq.com/HighlightTA/0fa4b9e3-dd72-4c6f-b686-07a486636aca) | United States | Remote | Dec&nbsp;30 |
+| **i3 Verticals** | [Principal Software Engineer](https://recruiting2.ultipro.com/ive1000ivec/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=c40cdda3-d783-4938-8900-d7ab04229848) | Nashville, TN | Remote | Dec&nbsp;30 |
+| **Arrowmark** | [Data & Platform Engineer](https://www.linkedin.com/jobs/view/4506547922/) | Denver, CO | Remote | Dec&nbsp;30 |
+| **Fingerprint** | [Staff Security Engineer](https://www.linkedin.com/jobs/view/4507352061/) | Chicago, IL | Remote | Dec&nbsp;30 |
+| **ASTRA** | [Backend Engineer](https://jobs.ashbyhq.com/astra/34527903-a744-4039-a43d-0d2272866e56) | United States | Remote | Dec&nbsp;30 |
+| **Travoom** | [Principal Backend Architect – Rust & Distributed Systems](https://jobs.smartrecruiters.com/Travoom/744000169284329-principal-backend-architect-rust-distributed-systems) | Austin, TX | Remote | Dec&nbsp;30 |
+| **Cogent** | [Lead Offensive Security Engineer (Specular)](https://www.linkedin.com/jobs/view/4507309368/) | United States | Remote | Dec&nbsp;30 |
+| **3500 Square** | [Senior Identity Engineer \| Systems Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f8a9ef1a-f0f5-48e8-9728-9f3c57495aaa&jobId=558162&selectedMenuKey=CurrentOpenings) | United States | Remote | Dec&nbsp;30 |
+| **DNI** | [Network Engineer II - 300206](https://apply.workable.com/dnigov/j/05C0C17D08/) | Oregon | Remote | Dec&nbsp;30 |
+| **Charles River Development** | [Front-Office Software Technical Trading Engineers AVP (API, ETL, Java, C#), AVP - Charles River Development](https://www.linkedin.com/jobs/view/4507068847/) | Austin, TX +1 more | Remote | Dec&nbsp;30 |
+| **Angel Studios** | [Senior iOS Engineer](https://www.linkedin.com/jobs/view/4505318511/) | Provo, UT | Remote | Dec&nbsp;30 |
+| ↳ | [Data Engineer - Data Bricks](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4758004) | Provo, UT | Remote | Dec&nbsp;30 |
+| **CareDx** | [Staff Software Engineer](https://job-boards.greenhouse.io/caredxinc/jobs/4272026009) | Brisbane, CA | Remote | Dec&nbsp;30 |
+| **EPITEC** | [Security Engineer – Zero Trust and Secure Access to AI](https://www.linkedin.com/jobs/view/4507051490/) | Downey, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Oracle ERP Database and PostgreSQL Systems Administrator on Premise and Cloud](https://www.linkedin.com/jobs/view/4507057342/) | Los Angeles, CA | Remote | Dec&nbsp;30 |
+| **Bezos Academy** | [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4496824314/) | Seattle, WA | Remote | Dec&nbsp;30 |
+| **BankUnited** | [Cloud Infrastructure Engineer I](https://recruiting.adp.com/srccar/public/RTI.home?c=1210801&d=External&r=5001217359406&rb=AMERICAS_JOB_EXCHANGE) | Miami Lakes, FL | Remote | Dec&nbsp;30 |
+| **Jack Henry** | [Data Engineer II](https://www.linkedin.com/jobs/view/4490942360/) | Springfield, MO | Remote | Dec&nbsp;30 |
+| **ZobeLab** | [Lead Full Stack Engineer](https://www.linkedin.com/jobs/view/4506843284/) | United States | Remote | Dec&nbsp;30 |
+| **Apptad** | [Virtual Desktop Infrastructure Engineer](https://www.linkedin.com/jobs/view/4506542119/) | Atlanta, GA | Remote | Dec&nbsp;30 |
+| **Anonymous** | [Senior Mulesoft Developer](https://www.linkedin.com/jobs/view/4504627717/) | Dallas, TX | Remote | Dec&nbsp;30 |
+| **Salinasvalleyhealth** | [Workday Reporting & Analytics Developer - Remote](https://salinasvalleyhealth.wd5.myworkdayjobs.com/SalinasValleyHealth/job/Salinas-CA/Workday-Reporting---Analytics-Developer---Remote_SVH-103842) | Salinas, CA | Remote | Dec&nbsp;30 |
+| **Acronis** | [Senior Director, Cyber Platform R&D](https://www.linkedin.com/jobs/view/4490147957/) | South Carolina, SC | Remote | Dec&nbsp;30 |
+| **ARRO Systems** | [Cyber Security Engineer](https://www.linkedin.com/jobs/view/4505803248/) | United States | Remote | Dec&nbsp;30 |
+| **PGTEK** | [VMware VCF Automation Engineer (Aria Automation / vRA / vRO)](https://www.linkedin.com/jobs/view/4507520219/) | Washington, DC +1 more | Remote | Dec&nbsp;30 |
+| **TechClub** | [Senior Data Engineer \|\| New York, NY \| Boston, MA \| Austin, TX \| San Jose, CA](https://www.linkedin.com/jobs/view/4507514326/) | Fort Ashby, WV | Remote | Dec&nbsp;30 |
+| ↳ | [Azure Cloud Solutions Architect - Reston, VA \| Dallas, TX \| San Francisco, CA \| Charlotte, NC](https://www.linkedin.com/jobs/view/4507509818/) | Fort Ashby, WV | Remote | Dec&nbsp;30 |
+| **Delaware Nation Industries** | [Network Engineer II - 300206](https://apply.workable.com/j/05C0C17D08) | Virtual / Travel, OR +2 more | Remote | Dec&nbsp;30 |
+| **Hire Digital** | [Generative AI Engineer](https://www.linkedin.com/jobs/view/4506510020/) | San Francisco, CA | Remote | Dec&nbsp;30 |
+| **MSP Hire** | [Senior IT & Cloud Solutions Engineer](https://jobs.msphire.com/apply/QwPs1ZcMdB/Senior-IT-Cloud-Solutions-Engineer) | Baltimore, MD | Remote | Dec&nbsp;30 |
+| **Iowa State University** | [Software Developer III](https://isu.wd1.myworkdayjobs.com/confidentialopensearchwaiver/job/remote---international/software-developer-iii_r20454) | Remote - International | Remote | Dec&nbsp;30 |
+| **CenterWell Primary Care** | [Cybersecurity Engineer](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Cybersecurity-Engineer_R-437147) | Virtual / Travel, FL | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Cloud Services Engineer](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Louisville-KY/Senior-Cloud-Services-Engineer_R-433738) | Fort Lauderdale, FL | Remote | Dec&nbsp;30 |
+| ↳ | [Director, Data & AI Engineering](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Director--Data---AI-Engineering_R-437873) | Frisco, TX | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Cybersecurity Defense Operations Analyst](https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Senior-Cybersecurity-Defense-Operations-Analyst_R-441305) | Virtual / Travel, FL | Remote | Dec&nbsp;30 |
+| **Calance** | [Automation Engineer](https://www.linkedin.com/jobs/view/4505597241/) | United States | Remote | Dec&nbsp;30 |
+| **Marco Technologies** | [SaaS Developer](https://recruiting.adp.com/srccsh/public/RTI.home?c=2195731&d=eSign_only&idUnique=5001244651506&r=5001244651506&rb=INDEED) | United States | Remote | Dec&nbsp;30 |
+| **Wal-Mart** | [Data Engineer III](https://b.recruitology.com/beacon/click/0nkdlmu8bshklm9iw77s37zczr4vpb/) | Bentonville, AR | Remote | Dec&nbsp;30 |
+| **Avive** | [Senior Devops Engineer](https://jobs.lever.co/AviveSolutions/2523f879-87b9-4135-aa0b-99c2b0d0c2df/apply?lever-origin=applied&lever-source%5B%5D=BuiltInNationwide) | United States | Remote | Dec&nbsp;30 |
+| **Cherokee Nation Businesses** | [Mulesoft Developer](https://ibtcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/44821) | Virtual / Travel | Remote | Dec&nbsp;30 |
+| **Snap** | [Principal Security Engineer, Security Strategy and Risk](https://snapchat.wd1.myworkdayjobs.com/snap/job/Senior-Manager--Security-Strategy-and-Risk_R0047905-2) | Bellevue, WA | Remote | Dec&nbsp;30 |
+| **Cogniify** | [Applied AI /ML Engineer](https://www.linkedin.com/jobs/view/4505350643/) | San Francisco, CA | Remote | Dec&nbsp;30 |
+| ↳ | [Lead Applied AI /ML Engineer](https://www.linkedin.com/jobs/view/4505383542/) | San Francisco, CA | Remote | Dec&nbsp;30 |
+| **Career Movement** | [DevOps Engineer](https://www.linkedin.com/jobs/view/4507314889/) | West Palm Beach, FL | Remote | Dec&nbsp;30 |
+| **Syncreon Consulting** | [Linux DevOps Engineer - Debugging experience is required](https://jobs.smartrecruiters.com/SyncreonConsulting/744000169413768-linux-devops-engineer-debugging-experience-is-required) | Dallas, TX | Remote | Dec&nbsp;30 |
+| **BV Tech** | [Sitecore Developer](https://brightvisiontechnologies.applytojob.com/apply/DEtFEcvFZn/Sitecore-Developer?source=INDE&~=) | Omaha, NE | Remote | Dec&nbsp;30 |
+| **Deloitte** | [Cyber ServiceNow - Senior Technical Consultant](https://www.linkedin.com/jobs/view/4500037697/) | Arlington, VA +5 more | Remote | Dec&nbsp;30 |
+| **Sherpa 6** | [Solution Architect- Cybersecurity & Zero Trust](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756854) | United States | Remote | Dec&nbsp;30 |
+| **Kuikco** | [English Android Rater - United States (Remote)](https://www.linkedin.com/jobs/view/4507069188/) | United States | Remote | Dec&nbsp;30 |
+| **Wisepath Financial Group** | [Senior Data Acquisition Engineer — Web Scraping & Automation](https://wisepathgroup.applytojob.com/apply/PXFF0eXS6z/Senior-Data-Acquisition-Engineer-Web-Scraping-Automation?source=BuiltInNationwide) | High Point, NC | Remote | Dec&nbsp;30 |
+| **NTT DATA** | [Senior Full Stack Python Engineer (Databricks & AI/GenAI)](https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?SearchString=&StatesString=&a=vtjdnw5v1z1v2psgylbu76nbkkhb0y080epfxtsjq71b065808wxj6cim4ud5upr&compid=1%2C&id=33800904&source=indeed.com) | Atlanta, GA | Remote | Dec&nbsp;30 |
+| **SoLo Funds** | [Senior Infrastructure and Security Engineer](https://jobs.ashbyhq.com/SoLo%20Funds/ed97421c-824a-4c17-892b-bee7f18ad0a2) | United States | Remote | Dec&nbsp;30 |
+| **TRT** | [Consulting Engineer - Cybersecurity Advanced Technical Expert](https://www.linkedin.com/jobs/view/4506242041/) | Dallas, TX | Remote | Dec&nbsp;30 |
+| **Ad Hoc** | [Staff DevOps Eng](https://adhoc.team/careers/jobs/?ashby_jid=be90b333-c7ba-4570-b45a-c96e0c84d35d) | Mc Lean | Remote | Dec&nbsp;30 |
+| ↳ | [DevOps Engingeering Lead](https://adhoc.team/careers/jobs/?ashby_jid=34b6b674-5c4c-4c41-823e-1e8422969102) | Mc Lean | Remote | Dec&nbsp;30 |
+| **Mindex** | [Snowflake Data Engineer (Matillion)](https://www.linkedin.com/jobs/view/4506564718/) | Rochester, NY | Remote | Dec&nbsp;30 |
+| **Pearson** | [Senior Manager, Data Engineering](https://pearson.jobs/honolulu-hi/senior-manager-data-engineering/6122B6E131084BEDBC9F2BC712A6F5D2/job/) | United States | Remote | Dec&nbsp;30 |
+| **ABCO Facility Maintenance** | [AI Automation Developer (Claude, SQL, .NET), Part-time](https://www.linkedin.com/jobs/view/4507519715/) | St. Louis, MO +3 more | Remote | Dec&nbsp;30 |
+| ↳ | [AI Automation Developer (Claude, SQL, .NET), Full-time](https://www.linkedin.com/jobs/view/4507514817/) | Manchester, NH +10 more | Remote | Dec&nbsp;30 |
+| ↳ | [AI Automation Developer (Claude, SQL, .NET), Contract](https://www.linkedin.com/jobs/view/4507516750/) | Manchester, NH | Remote | Dec&nbsp;30 |
+| **Access Healthcare** | [Platform Engineer, AI Products](https://www.linkedin.com/jobs/view/4507082934/) | United States | Remote | Dec&nbsp;30 |
+| **ExaTech** | [QA Engineer with Playwright ,Ometria (CDP) and Loyalty Experience](https://www.linkedin.com/jobs/view/4507389055/) | United States | Remote | Dec&nbsp;30 |
+| **NR Consulting** | [Data Engineer – Talend / Snowflake](https://www.linkedin.com/jobs/view/4505034700/) | United States | Remote | Dec&nbsp;30 |
+| **Children's Nebraska** | [Interface Analyst / Information Technology](https://egnx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25284/) | Omaha, NE | Remote | Dec&nbsp;30 |
+| **Hyring** | [Sr. Mean/ Mern Developer](https://www.linkedin.com/jobs/view/4506851006/) | Santa Clara, CA | Remote | Dec&nbsp;30 |
+| **ClearLync** | [Guidewire InsuranceNow Java Development Trainee](https://justjoin.it/job-offer/clearlync-guidewire-insurancenow-java-development-trainee-land-o-lakes-java-ac66d71b) | Land O' Lakes, FL | Remote | Dec&nbsp;30 |
+| **Sriven Systems** | [Information Security Specialist( AI Penetration Tester)](https://www.linkedin.com/jobs/view/4507060247/) | United States | Remote | Dec&nbsp;30 |
+| **Itential** | [AI GTM Systems Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761335) | United States | Remote | Dec&nbsp;30 |
+| **Trantor** | [Customer Success Engineer – Prisma Cloud](https://www.linkedin.com/jobs/view/4494773934/) | United States | Remote | Dec&nbsp;30 |
+| **Highmark** | [Lead Decision Support Analyst – Python Developer](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Lead-Decision-Support-Analyst---Python-Developer_J291244) | Home, WA | Remote | Dec&nbsp;30 |
+| **Aneka Talent Solutions** | [SAP Fiori SAP Developer / Technical Consultant](https://www.linkedin.com/jobs/view/4506814877/) | United States | Remote | Dec&nbsp;30 |
+| **Lean TECHniques** | [Data Engineer](https://jobs.ashbyhq.com/leantechniques/44977c7b-5296-459f-bdb4-eaf01ce0fd31) | Louisiana +1 more | Remote | Dec&nbsp;30 |
+| **Inspira Financial** | [Security Engineer I-0128](https://recruiting.adp.com/srccsh/public/RTI.home?c=2202139&d=ExternalCareerSite&idUnique=5001244303606&r=5001244303606&rb=INDEED) | Oak Brook, IL | Remote | Dec&nbsp;30 |
+| **Burtch Works** | [Information Security Analyst - Red Team](https://www.linkedin.com/jobs/view/4507322372/) | United States | Remote | Dec&nbsp;30 |
+| **Deviark** | [FULLSTACK DEVELOPER (JAVASCRIPT)](https://www.linkedin.com/jobs/view/4505329477/) | Center, IN | Remote | Dec&nbsp;30 |
+| **Convergenz** | [Junior OneStream Developer](https://www.linkedin.com/jobs/view/4507310044/) | Washington, DC | Remote | Dec&nbsp;30 |
+| **IST** | [IT Systems Engineer I, II, or III](https://www.linkedin.com/jobs/view/4506575316/) | Atlanta, GA | Remote | Dec&nbsp;30 |
+| **Prudentia Sciences** | [Principal Applied AI Engineer](https://www.linkedin.com/jobs/view/4505311577/) | California City, CA | Remote | Dec&nbsp;30 |
+| **ETFbook** | [Senior Platform Engineer (Data Platform)](https://www.linkedin.com/jobs/view/4505097162/) | United States | Remote | Dec&nbsp;30 |
+| **SANS** | [Ai/ML Data Engineer with Databricks, Spark/Pyspark](https://www.linkedin.com/jobs/view/4505053050/) | Wisconsin, WI | Remote | Dec&nbsp;30 |
+| **Turing Enterprise** | [Senior Cybersecurity Expert](https://jobs.workable.com/view/ke4pRmE9FcDSb1xftYvgx7) | Seattle, WA +1 more | Remote | Dec&nbsp;30 |
+| ↳ | [Principal Cybersecurity Expert](https://jobs.workable.com/view/pzvBX1bAcM3uNQRqYHrayG) | New York City, NY | Remote | Dec&nbsp;30 |
+| ↳ | [Cybersecurity Expert](https://jobs.workable.com/view/oWr3eLW2eeW4CphLRAGxVe) | New York City, NY +1 more | Remote | Dec&nbsp;30 |
+| **Kaiser Permanente** | [Data Reporting and Analytics Consultant III, Programming - Python, SQL, Research (Durational w/ Benefits)](https://www.linkedin.com/jobs/view/4506209685/) | Seattle, WA | Remote | Dec&nbsp;30 |
+| **UST** | [Senior PySpark Developer / AWS Data Engineer](https://www.linkedin.com/jobs/view/4505348194/) | Chicago, IL | Remote | Dec&nbsp;30 |
+| ↳ | [AWS Cloud Database Administrator](https://www.linkedin.com/jobs/view/4505338706/) | Chicago, IL | Remote | Dec&nbsp;30 |
+| **Quantum World Technologies** | [Python Developer](https://www.linkedin.com/jobs/view/4506855138/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Lead Boomi Integration Developer](https://www.linkedin.com/jobs/view/4506863711/) | Jersey City, NJ | Remote | Dec&nbsp;30 |
+| **United States Senate Federal Credit Union** | [Data Engineer](https://ussfcu.atsondemand.com/index.cfm?CID=512806&JID=917913&fuseaction=512806.viewjobdetail&source=Indeed) | United States | Remote | Dec&nbsp;30 |
+| **The Baer Group** | [SAP Fiori Developer (17841)](https://www.linkedin.com/jobs/view/4505307782/) | Herndon, VA | Remote | Dec&nbsp;30 |
+| **Virtue America** | [Industrial Automation Engineer](https://www.linkedin.com/jobs/view/4506224392/) | United States | Remote | Dec&nbsp;30 |
+| **Lifespan** | [Cloud Engineer II](https://brownhealth.wd12.myworkdayjobs.com/en-US/External_Careers/job/Remote/Cloud-Engineer-II_JR-113072) | United States | Remote | Dec&nbsp;30 |
+| **Lincoln Financial** | [Lead Cyber IR Analyst](https://jobs.lincolnfinancial.com/job/Greensboro-Lead-Cyber-IR-Analyst-NC-27395/1461493600/?campaignId=3&feedId=92800) | Greensboro, NC | Remote | Dec&nbsp;30 |
+| ↳ | [Lead Cyber Defense Analyst](https://jobs.lincolnfinancial.com/job/Charlotte-Lead-Cyber-Defense-Analyst-NC-28201/1461495100/?campaignId=3&feedId=92800) | Charlotte, NC | Remote | Dec&nbsp;30 |
+| **Lincoln Financial Media** | [Lead Cyber IR Analyst](https://jobs.lincolnfinancial.com/job/Greensboro-Lead-Cyber-IR-Analyst-NC-27395/1461493600/) | Greensboro, NC | Remote | Dec&nbsp;30 |
+| ↳ | [Lead Cyber Defense Analyst](https://jobs.lincolnfinancial.com/job/Charlotte-Lead-Cyber-Defense-Analyst-NC-28201/1461495100/) | Charlotte, NC | Remote | Dec&nbsp;30 |
+| **Raas Infotek** | [ABAP Developer/Architect](https://www.linkedin.com/jobs/view/4507089799/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [ABAP Developer](https://www.linkedin.com/jobs/view/4507087870/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [ServiceNow Developer - ITAM](https://www.linkedin.com/jobs/view/4507071307/) | United States | Remote | Dec&nbsp;30 |
+| **GoFasti** | [1222 - .Net Solutions Architect](https://careers.gofasti.com/job-application/6307431004?gh_jid=6307431004) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [1221 - Fullstack Developer (.Net & Angular)](https://careers.gofasti.com/job-application/6307430004?gh_jid=6307430004) | United States | Remote | Dec&nbsp;30 |
+| **Seneca Resources** | [Mid Appian Developer](https://www.linkedin.com/jobs/view/4506562274/) | Washington, DC | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Power BI/Qlik Developer](https://www.linkedin.com/jobs/view/4506285288/) | Washington, DC | Remote | Dec&nbsp;30 |
+| ↳ | [Jr. Data Analytics Developer](https://www.linkedin.com/jobs/view/4506280628/) | Washington, DC | Remote | Dec&nbsp;30 |
+| **L3Harris** | [Senior Specialist, Application Developer - Full Stack Developer](https://careers.harris.com/job/-/-/4832/105227937104) | United States +1 more | Remote | Dec&nbsp;30 |
+| **Arrow Electronics** | [CCoE, Cloud Architect](https://www.linkedin.com/jobs/view/4507305664/) | Dover, DE +2 more | Remote | Dec&nbsp;30 |
+| **Reinsurance Group of America** | [Senior AI Engineer](https://www.linkedin.com/jobs/view/4507344387/) | Chesterfield, MO | Remote | Dec&nbsp;30 |
+| **SAIC** | [FPGA/Embedded Hardware Design Engineer](https://www.linkedin.com/jobs/view/4492062249/) | College Park, MD | Remote | Dec&nbsp;30 |
+| **NexGen Tech Solutions** | [Python Developer – Python Migration & AI](https://www.linkedin.com/jobs/view/4507075936/) | United States | Remote | Dec&nbsp;30 |
+| **eClinical Solutions** | [Principal Data Engineer](https://www.linkedin.com/jobs/view/4507334308/) | Mansfield, MA | Remote | Dec&nbsp;30 |
+| **Redbock - an NES Fircroft** | [Sr Clinical Programmer](https://www.linkedin.com/jobs/view/4505825321/) | United States | Remote | Dec&nbsp;30 |
+| **Saige Partners** | [Senior Information Technology Business Analyst](https://www.linkedin.com/jobs/view/4505598341/) | Sun Prairie, WI | Remote | Dec&nbsp;30 |
+| **Fusion Global Solutions** | [(Oracle Cloud) ERP Developer](https://www.linkedin.com/jobs/view/4505342905/) | Washington, DC | Remote | Dec&nbsp;30 |
+| **QualityAI** | [Power Platform Developer](https://careers.quality-ai.com/job/Santa-Clara-Power-Platform-Developer-CA-95054/62724644/) | Santa Clara, CA | Remote | Dec&nbsp;30 |
+| **Healthcare IT Leaders** | [(Oracle Cloud) ERP Developer](https://www.linkedin.com/jobs/view/4505830334/) | United States | Remote | Dec&nbsp;30 |
+| **Texas Sports Academy** | [Sports Mobile App Developer](https://apply.workable.com/texas-sports-academy-main/j/FCD2FFABC4/) | United States | Remote | Dec&nbsp;30 |
+| **Gainwell Technologies** | [Senior Claims Payer System Batch Developer (LINUX/C/SQL)](https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Claims-Payer-System-Batch-Developer-%28LINUXCSQL%29-WI-99999/1461703900/) | Wisconsin, WI | Remote | Dec&nbsp;30 |
+| ↳ | [Senior Batch Developer (LINUX/C/SQL)](https://www.linkedin.com/jobs/view/4505322469/) | Wisconsin, WI +1 more | Remote | Dec&nbsp;30 |
+| **PKA Advocates** | [AI Engineer](https://www.linkedin.com/jobs/view/4504210451/) | United States | Remote | Dec&nbsp;30 |
+| **Piper Companies** | [Technical Program Manager - Cyber Resilience Act](https://www.linkedin.com/jobs/view/4506286630/) | Raleigh, NC | Remote | Dec&nbsp;30 |
+| **Celebal Technologies** | [Databricks Champion (Principal / Staff Data Engineer)](https://www.linkedin.com/jobs/view/4505347342/) | United States | Remote | Dec&nbsp;30 |
+| **Rang Technologies** | [SAP Fiori Developer](https://www.linkedin.com/jobs/view/4507302804/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [z/OS Systems Hardware Programmer](https://www.linkedin.com/jobs/view/4507087412/) | United States | Remote | Dec&nbsp;30 |
+| **SEIDOR NORTH AMERICA** | [SAP Cloud ERP – Functional Architect / Lead Configuration Expert](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4762029/SEIDOR-North-America/SAP-Cloud-ERP-Functional-Architect-Lead-Configuration-Expert?source=Indeed_Feed) | United States | Remote | Dec&nbsp;30 |
+| **Worcester Polytechnic Institute** | [Assistant Teaching Professor in Systems Engineering](https://www.linkedin.com/jobs/view/4506899819/) | Worcester, MA | Remote | Dec&nbsp;30 |
+| **KPG99** | [M365 Application Developer--Only W2](https://www.linkedin.com/jobs/view/4506827437/) | United States | Remote | Dec&nbsp;30 |
+| **Texas Sports Academy Main** | [Sports Mobile App Developer](https://jobs.workable.com/view/2zocUgvwoZT9HZiNEY3hF7) | United States | Remote | Dec&nbsp;30 |
+| **Vanderbilt Health** | [Term Data Engineer](https://vumc.wd1.myworkdayjobs.com/en-US/vumccareers/job/Nashville-TN/Data-Engineer_R-73196) | Nashville, TN | Remote | Dec&nbsp;30 |
+| **FastTek Global** | [Workflow Java Developer](https://www.linkedin.com/jobs/view/4507087890/) | United States | Remote | Dec&nbsp;30 |
+| **Ensono** | [Senior Mainframe Systems Programmer - CICS](https://www.linkedin.com/jobs/view/4499045351/) | Downers Grove, IL | Remote | Dec&nbsp;30 |
+| **Roamler** | [Medior PHP Developer](https://roamlercareers.recruitee.com/o/medior-php-developer/c/new) | West Virginia | Remote | Dec&nbsp;30 |
+| **Biagi Bros Transportation** | [.NET Developer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4761924) | Napa, CA | Remote | Dec&nbsp;30 |
+| **Catapult Solutions Group** | [Nutanix Cloud Infrastructure Deployment Engineer](https://www.linkedin.com/jobs/view/4505807791/) | United States | Remote | Dec&nbsp;30 |
+| **Arkhya Tech** | [GCP Looker/ BI Developer](https://www.linkedin.com/jobs/view/4507064535/) | United States | Remote | Dec&nbsp;30 |
+| **Biagi Bros** | [.NET Developer](https://www.linkedin.com/jobs/view/4507327975/) | Napa, CA | Remote | Dec&nbsp;30 |
+| **Hallmark Global Solutions** | [Mainframe Hogan Umbrella Developer](https://www.linkedin.com/jobs/view/4505801860/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Mainframe Developer](https://www.linkedin.com/jobs/view/4506228579/) | United States | Remote | Dec&nbsp;30 |
+| ↳ | [Hogan Umbrella Mainframe Developer](https://www.linkedin.com/jobs/view/4505826122/) | United States | Remote | Dec&nbsp;30 |
+| **Tier One Technologies** | [COBOL/CICS Developer - Payroll applications (US Citizen)](https://www.linkedin.com/jobs/view/4507303551/) | Indianapolis, IN | Remote | Dec&nbsp;30 |
+| **Infoshare Systems** | [ArcherIRM Developer](https://www.linkedin.com/jobs/view/4505591222/) | United States | Remote | Dec&nbsp;30 |
+| **Talenzaa** | [Windchill Developer](https://www.linkedin.com/jobs/view/4505801892/) | United States | Remote | Dec&nbsp;30 |
+| **KTek Resourcing** | [AWS Cloud Migration Architect](https://www.linkedin.com/jobs/view/4507372836/) | United States | Remote | Dec&nbsp;30 |
+| **Rosewood Hotel Group** | [Analyst, Cybersecurity Operations, Global](https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Dallas-Analyst-Cybersecurity-Operations-Global/433041) | Dallas, TX | Remote | Dec&nbsp;30 |
+| **Memorial Hospital** | [Information Security Analyst Full Time Day Shift](https://pipeline.rec.pro.ukg.net/PIP1500PPLN/JobBoard/e4b8ba2e-3c6c-4bfd-ae60-9449295e6adf/OpportunityDetail?opportunityId=1d82cd3c-3195-4bec-af5e-5b5ab6760924) | Oregon | Remote | Dec&nbsp;30 |
+| **Pipeline Health** | [Information Security Analyst Full Time Day Shift](https://pipeline.rec.pro.ukg.net/PIP1500PPLN/JobBoard/663afd70-7892-48da-a106-a2deaafde171/OpportunityDetail?opportunityId=1d82cd3c-3195-4bec-af5e-5b5ab6760924) | Oregon | Remote | Dec&nbsp;30 |
+| **Kodeva** | [.Net Technical Architect with GCP](https://www.linkedin.com/jobs/view/4506815547/) | United States | Remote | Dec&nbsp;30 |
+| **VRIZE** | [AWS Connect Developer](https://www.linkedin.com/jobs/view/4506813731/) | United States | Remote | Dec&nbsp;30 |
+| **Rower** | [Senior Power BI Developer, UI/UX and Analytics Lead](https://www.linkedin.com/jobs/view/4507324738/) | Atlanta, GA | Remote | Dec&nbsp;30 |
+| **Defense Information Systems Agency** | [IT Cybersecurity Specialist (SYSANALYSIS/INFOSEC)](https://www.linkedin.com/jobs/view/4506505173/) | Gunter Grove, AL +4 more | Remote | Dec&nbsp;30 |
+| **STAFFXPERT** | [Cyber Security Analyst](https://www.linkedin.com/jobs/view/4505031143/) | United States | Remote | Dec&nbsp;30 |
+| **Haystack** | [Information Technology Business Analyst](https://www.linkedin.com/jobs/view/4505805541/) | United States | Remote | Dec&nbsp;30 |
+| **Wesco** | [Senior IBM Sterling Integrator Developer](https://eklm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/36888) | Glenview, IL | Remote | Dec&nbsp;30 |
+| **NLB** | [Lead SQL Developer](https://www.linkedin.com/jobs/view/4506209991/) | Texas, TX | Remote | Dec&nbsp;30 |
+| **Precision Technologies** | [Full Stack Dotnet Developer](https://www.linkedin.com/jobs/view/4505588481/) | United States | Remote | Dec&nbsp;30 |
+| **Infinite Computer Solutions** | [Senior C/Linux Developer](https://www.linkedin.com/jobs/view/4505593319/) | United States | Remote | Dec&nbsp;30 |
+| **Lorven Technologies** | [Oracle Risk Management Cloud Consultant](https://www.linkedin.com/jobs/view/4506228387/) | United States | Remote | Dec&nbsp;30 |
+| **Unisys** | [Senior COBOL Programmer, zOS Mainframe](https://unisys.wd5.myworkdayjobs.com/External/job/Senior-COBOL-Programmer--zOS-Mainframe_REQ577795) | Virtual / Travel, PA | Remote | Dec&nbsp;30 |
+| ↳ | [COBOL Programmer, zOS Mainframe](https://unisys.wd5.myworkdayjobs.com/External/job/COBOL-Programmer--zOS-Mainframe_REQ577796) | Virtual / Travel, PA +1 more | Remote | Dec&nbsp;30 |
+| **Datavail** | [Power BI Developer](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/2059) | United States | Remote | Dec&nbsp;30 |
+| **Stitch Fix** | [Principal Full-Stack Data Scientist - Foundational Models](https://www.stitchfix.com/careers/jobs?gh_jid=8521715&gh_jid=8521715) | United States | Remote | Dec&nbsp;30 |
+| **Softthink Solutions** | [Mainframe Developer](https://softthink-solutions-inc.careerplug.com/jobs/3753319) | United States | Remote | Dec&nbsp;30 |
+| **Europa Search** | [Cyber Forensic Analyst](https://www.linkedin.com/jobs/view/4506222184/) | United States | Remote | Dec&nbsp;30 |
+| **Purple Drive Technologies** | [ServiceNow CMDB Developer](https://www.linkedin.com/jobs/view/4506269624/) | Boulder, CO | Remote | Dec&nbsp;30 |
+| **Installation Made Easy** | [Director - Information Security](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=98301773-e68b-4e39-a97b-745c0460efd9&jobId=580151&lang=en_US&source=IN) | United States | Remote | Dec&nbsp;30 |
+| **VySystems** | [Senior Kafka Administrator / Kafka Lead – Data Streaming & Cloud](https://www.linkedin.com/jobs/view/4507099853/) | Austin, TX | Remote | Dec&nbsp;30 |
+| **Booz Allen Hamilton** | [Cyber Threat Specialist](https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Lorton-VA/Cyber-Threat-Specialist_R0255890) | Lorton, VA | Remote | Dec&nbsp;30 |
+| **Concurrent Investment Advisors** | [Cybersecurity Manager](https://poweredbyconcurrent.pinpointhq.com/postings/ee51428b-3738-40b0-b8da-9c95e5de8ec8) | Tampa, FL | Remote | Dec&nbsp;30 |
+| **Allucent** | [Principal Clinical Programmer](https://jobs.workable.com/view/wHwxmU9T2LYWcToNbPFwBM) | United States | Remote | Dec&nbsp;30 |
+| **CrowdStrike** | [Sr. AI Engineer, Marketing Systems (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Full-Stack-Engineer--Remote-_R29072-1?source=BuiltInNationwide) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Infrastructure Engineer III, TechOps CICD Image Management (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174?source=BuiltInNationwide) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Principal AI Engineer, AI Systems (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Principal-AI-Engineer--AI-Systems--Remote-_R31491) | United States | Remote | Dec&nbsp;29 |
+| **Elastic** | [Senior Platform Engineer (RevTech Engineering)](https://jobs.elastic.co/jobs?gh_jid=8486320&gh_jid=8486320) | United States | Remote | Dec&nbsp;29 |
+| **CVS Health** | [Senior Software Development Engineer (SRE & Production Support)](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/IL---Work-from-home/Senior-Software-Development-Engineer--SRE---Production-Support--Engineer_R1138601) | Illinois +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [Executive Director, Cyber Performance and Insights](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/Work-At-Home-Rhode-Island/Executive-Director--Cyber-Performance-and-Insights_R1122708-1) | Work At Home-Rhode Island, RI | Remote | Dec&nbsp;29 |
+| **RTX** | [Lead Full Stack Engineer](https://www.linkedin.com/jobs/view/4490685930/) | Hartford, CT | Remote | Dec&nbsp;29 |
+| **NVIDIA** | [Senior Offensive Security Engineer – Data Center Systems](https://www.linkedin.com/jobs/view/4490202445/) | North Carolina, NC +1 more | Remote | Dec&nbsp;29 |
+| **GE Vernova** | [HMI/Cybersecurity Field Engineer](https://www.linkedin.com/jobs/view/4505833090/) | Boston, MA | Remote | Dec&nbsp;29 |
+| **General Dynamics** | [Cloud Security Information Analyst](https://www.gdit.com/careers/job/98892b854/cloud-security-information-analyst/) | United States +1 more | Remote | Dec&nbsp;29 |
+| **JPMorgan Chase** | [AI/ML Engineer - Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/210819573) | Jersey City, NJ | Remote | Dec&nbsp;29 |
+| **Cognizant** | [ETL & SQL Test Automation Engineer](https://careers.cognizant.com/global-en/jobs/00071361302/etl-sql-test-automation-engineer/) | Phoenix, AZ | Remote | Dec&nbsp;29 |
+| ↳ | [QA Automation Engineer (ETL, Database Testing)](https://careers.cognizant.com/global-en/jobs/00071730892/qa-automation-engineer-etl-database-testing/) | Phoenix, AZ | Remote | Dec&nbsp;29 |
+| **IBM** | [Management Consultant - Data Engineer](https://www.linkedin.com/jobs/view/4505032748/) | Jefferson City, MO | Remote | Dec&nbsp;29 |
+| **Accenture** | [Analytics FDI Design / Developer 2](https://job-boards.greenhouse.io/accenturefederalservices/jobs/4714104006?gh_jid=4714104006&gh_src=t9nqq5b86us) | Arlington, VA | Remote | Dec&nbsp;29 |
+| **Progressive** | [Lead ServiceNow Developer](https://careers.progressive.com/en/jobs/18606350-lead-servicenow-developer?tm_company=90779&tm_event=view&tm_job=263787) | United States | Remote | Dec&nbsp;29 |
+| **CareFirst** | [Lead Software Engineer (Remote)](https://carefirstcareers.ttcportals.com/jobs/18598734-lead-software-engineer-remote?tm_company=2380&tm_event=view&tm_job=22850-1A) | Baltimore, MD | Remote | Dec&nbsp;29 |
+| **Atria Health** | [Senior Software Engineer, Product - Remote US](https://www.atria.org/careers/4568839009?gh_jid=4568839009) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Network Engineer](https://www.atria.org/careers/4570219009?gh_jid=4570219009) | United States | Remote | Dec&nbsp;29 |
+| **Atria Health and Research Institute** | [Senior Software Engineer, Product - Remote US](https://www.atria.org/careers/4568839009?gh_jid=4568839009&gh_src=3h03pa929us) | Austin, TX +6 more | Remote | Dec&nbsp;29 |
+| ↳ | [Network Engineer](https://www.atria.org/careers/4570219009?gh_jid=4570219009&gh_src=jph4wo8j9us) | United States | Remote | Dec&nbsp;29 |
+| **Cisco** | [Data Engineer- Supply Chain (Remote)](https://careers.cisco.com/global/en/job/CISCISGLOBAL2032698EXTERNALENGLOBAL/Data-Engineer-Supply-Chain-Remote) | Portland, OR | Remote | Dec&nbsp;29 |
+| **Koniag Professional Services** | [DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17656) | Washington, DC | Remote | Dec&nbsp;29 |
+| ↳ | [Sr DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17676) | Chantilly, VA | Remote | Dec&nbsp;29 |
+| ↳ | [Senior DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17672) | Chantilly, VA | Remote | Dec&nbsp;29 |
+| **WithMe** | [Sr Software Engineer](https://www.linkedin.com/jobs/view/4507099684/) | Chicago, IL | Remote | Dec&nbsp;29 |
+| **Optum** | [Lead AI/ML Engineer - Digital Experience - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407801&lang=en) | Eden Prairie, MN | Remote | Dec&nbsp;29 |
+| ↳ | [AI/ML Engineer- Digital Experience - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2407803&lang=en) | Eden Prairie, MN | Remote | Dec&nbsp;29 |
+| **LTM** | [.Net Support Engineer - Remote](https://www.linkedin.com/jobs/view/4507048479/) | Jersey City, NJ | Remote | Dec&nbsp;29 |
+| **Koniag Government Services** | [Sr DevOps Engineer (Remote)](https://jobs.dayforcehcm.com/kgs/candidateportal/jobs/17676) | Chantilly, VA | Remote | Dec&nbsp;29 |
+| ↳ | [Senior DevOps Engineer (Remote)](https://www.linkedin.com/jobs/view/4505839265/) | Chantilly, VA | Remote | Dec&nbsp;29 |
+| **Onyx Point** | [Cloud Software Engineer 2-KR-5886](https://onyxpointinc.catsone.com/careers/46015-General/jobs/16885274-Cloud-Software-Engineer-2KR5886/?ref=Indeed) | Hanover, MD | Remote | Dec&nbsp;29 |
+| ↳ | [Cloud Software Engineer 1-KR--6290](https://onyxpointinc.catsone.com/careers/46015-General/jobs/16885267-Cloud-Software-Engineer-1KR6290/?ref=Indeed) | Hanover, MD | Remote | Dec&nbsp;29 |
+| **AxisCare** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506216678/) | Waco, TX | Remote | Dec&nbsp;29 |
+| **Yochana** | [Contract role: Agentic AI Engineer at Bellevue, WA (Remote) - Open for W2](https://www.linkedin.com/jobs/view/4505825308/) | Bellevue, WA | Remote | Dec&nbsp;29 |
+| ↳ | [SAP Fiori Developer - (S/4HANA Conversion & Cloud Migration)](https://www.linkedin.com/jobs/view/4505805202/) | United States | Remote | Dec&nbsp;29 |
+| **Weave** | [Staff Software Engineer-Messaging](https://www.linkedin.com/jobs/view/4507310123/) | Lehi, UT | Remote | Dec&nbsp;29 |
+| **ClickHouse** | [Sr. Software Engineer - Console Core API](https://jobs.ashbyhq.com/clickhouse/c324f19f-67d6-43ca-97ba-4a76a98a809a) | San Francisco, CA | Remote | Dec&nbsp;29 |
+| **Veritas Partners** | [Senior Developer (Remote, Greater NYC)](https://www.linkedin.com/jobs/view/4505025504/) | New York City, NY | Remote | Dec&nbsp;29 |
+| **Zeektek** | [QA Engineer – Healthcare (Facets) API & Integration Testing (Manual & Automation) 100% Remote](https://www.linkedin.com/jobs/view/4505802850/) | United States | Remote | Dec&nbsp;29 |
+| **Pro Integrate** | [Software Engineer, Platform Engineering](https://www.linkedin.com/jobs/view/4505862023/) | United States | Remote | Dec&nbsp;29 |
+| **Cedar** | [Sr. Software Engineer (Corporate Acceleration)](https://www.linkedin.com/jobs/view/4506883828/) | New York City, NY | Remote | Dec&nbsp;29 |
+| **PTR Global** | [Software Engineer IV](https://www.linkedin.com/jobs/view/4506827290/) | Sunnyvale, CA | Remote | Dec&nbsp;29 |
+| **PUNCH Cyber Analytic Group** | [Senior Software Engineer](https://punch-cyber-analytics-group.breezy.hr/p/54b87864a027-senior-software-engineer/apply?source=BuiltInNationwide) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [AI/Cybersecurity Research Engineer](https://punch-cyber-analytics-group.breezy.hr/p/459374c9581c-ai-cybersecurity-research-engineer/apply?source=BuiltInNationwide) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Cybersecurity Engineer](https://punch-cyber-analytics-group.breezy.hr/p/da368a8d39cf-cybersecurity-engineer/apply?source=BuiltInNationwide) | United States | Remote | Dec&nbsp;29 |
+| **CenturyLink** | [Lead Software Engineer - Public Sector](https://internaljobs.centurylink.com/job/Remote-Lead-Software-Engineer-Public-Sector/1461467200/) | Oregon | Remote | Dec&nbsp;29 |
+| **Lumen** | [Lead Software Engineer - Public Sector](https://lumen.eightfold.ai/careers/job/1133917718433) | Oregon +1 more | Remote | Dec&nbsp;29 |
+| **TPI Global Solutions** | [Software Engineer](https://www.linkedin.com/jobs/view/4499994218/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Security Engineer – Zero Trust and Secure Access to AI](https://www.linkedin.com/jobs/view/4505302578/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Cyber Security Compliance Analyst](https://www.linkedin.com/jobs/view/4505308056/) | Akron, OH | Remote | Dec&nbsp;29 |
+| **Republic Space** | [Sr. Software Engineer (Contract)](https://www.linkedin.com/jobs/view/4505092571/) | Merritt Island, FL | Remote | Dec&nbsp;29 |
+| ↳ | [Sr. Software Systems Engineer](https://www.linkedin.com/jobs/view/4505094433/) | Merritt Island, FL | Remote | Dec&nbsp;29 |
+| ↳ | [Project Engineer - Flight Software (Contract)](https://www.linkedin.com/jobs/view/4505081996/) | Merritt Island, FL | Remote | Dec&nbsp;29 |
+| ↳ | [Principal Software Systems Engineer (Contract)](https://www.linkedin.com/jobs/view/4505095398/) | Merritt Island, FL | Remote | Dec&nbsp;29 |
+| ↳ | [Sr. Systems Engineer (Modeling & Analysis)](https://www.linkedin.com/jobs/view/4505087817/) | Merritt Island, FL | Remote | Dec&nbsp;29 |
+| **Deterrence Defense** | [Software Engineer, Full Stack (Engineer / Senior / Staff / Senior Staff) – Bay Area, CA or Austin, TX](https://job-boards.greenhouse.io/deterrencedefenseinc/jobs/4571842009) | Fremont, CA | Remote | Dec&nbsp;29 |
+| **Harrison Clarke** | [Staff Software Engineer](https://www.linkedin.com/jobs/view/4506837871/) | Boston, MA | Remote | Dec&nbsp;29 |
+| **Skill** | [Senior Software Development Engineer / AI](https://talent.aquent.com/quick-apply/215298/start) | Austin, TX | Remote | Dec&nbsp;29 |
+| **Akamai** | [Senior Software Engineer - Linux Performance](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4588) | United States | Remote | Dec&nbsp;29 |
+| **Info Origin** | [Jr AI Engineer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&jobId=580049&selectedMenuKey=CurrentOpenings) | New Jersey +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Snowflake AI Engineer (Cortex AI & LLM](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&jobId=580068&selectedMenuKey=CurrentOpenings) | London, OH +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [Web Developer / Web Accessibility Specialist](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&jobId=579965&selectedMenuKey=CurrentOpenings) | Virginia | Remote | Dec&nbsp;29 |
+| ↳ | [MS Power Platform Developer](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&jobId=579971&selectedMenuKey=CurrentOpenings) | North Carolina | Remote | Dec&nbsp;29 |
+| **SimonMed** | [Senior Security Engineer](https://jobs.lever.co/simonmed/ed132c1d-f38d-450f-8c78-79a1fff6f3f3) | United States | Remote | Dec&nbsp;29 |
+| **VARITE** | [Systems Engineer - IV](https://www.linkedin.com/jobs/view/4506809640/) | Richmond, VA | Remote | Dec&nbsp;29 |
+| **Cannon Search** | [Lead Software Engineer](https://www.linkedin.com/jobs/view/4505032521/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Infrastructure Automation Engineer](https://www.linkedin.com/jobs/view/4505320253/) | New York City, NY | Remote | Dec&nbsp;29 |
+| **pOpshelf** | [Software Engineer II](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/5190) | Goodlettsville, TN | Remote | Dec&nbsp;29 |
+| ↳ | [PRINCIPAL SOFTWARE ENGINEER](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/5135) | Goodlettsville, TN | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Software Engineer - Store Systems](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/5181) | Goodlettsville, TN | Remote | Dec&nbsp;29 |
+| ↳ | [LEAD SOFTWARE ENGINEER (MERCHANDISING)](https://ibxwjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs/preview/5137) | Goodlettsville, TN | Remote | Dec&nbsp;29 |
+| **Accellor** | [Senior Software Engineer - Frontend/Full Stack](https://www.linkedin.com/jobs/view/4505030243/) | San Jose, CA | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Java Developer - Java J2EE, Cursor AI, Claude Code](https://www.linkedin.com/jobs/view/4505025474/) | San Jose, CA | Remote | Dec&nbsp;29 |
+| **Axiom Global Technologies** | [Senior Infrastructure Engineer – Storage, Windows, Linux & VMware](https://www.linkedin.com/jobs/view/4506223202/) | United States | Remote | Dec&nbsp;29 |
+| **GAC Solutions** | [REMOTE \_ Informatica IICS & IDQ Developer](https://www.linkedin.com/jobs/view/4505804605/) | United States | Remote | Dec&nbsp;29 |
+| **Sherpa 6** | [Cybersecurity Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4751229/Sherpa-6/Cybersecurity-Engineer?source=Indeed_Feed) | United States | Remote | Dec&nbsp;29 |
+| **PhillyTech.Co** | [Senior Platform / Applied AI Engineer \| $90 to $105 per hour \| Remote C2H \| Build the Most Powerful AI Coach for an Inc. 500 Coaching Company](https://jobs.smartrecruiters.com/PhillyTechCo/744000169273739-senior-platform-applied-ai-engineer-90-to-105-per-hour-remote-c2h-build-the-most-powerful-ai-coach-for-an-inc-500-coaching-company) | Miami, FL | Remote | Dec&nbsp;29 |
+| **Auguste Escoffier School of Culinary Arts** | [Cloud Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4759106/Auguste-Escoffier-School-of-Culinary-Arts/Cloud-Engineer?source=Indeed_Feed) | Schaumburg, IL | Remote | Dec&nbsp;29 |
+| **Artech** | [Software Engineering - Software Engineer II](https://www.linkedin.com/jobs/view/4506119656/) | California City, CA | Remote | Dec&nbsp;29 |
+| ↳ | [AI / ML Engineer](https://www.linkedin.com/jobs/view/4506117013/) | Austin, TX | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Programmer](https://www.linkedin.com/jobs/view/4507306257/) | Downey, CA | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Technical Lead – Cybersecurity / Cryptography: 6-9 years (Advanced)](https://www.linkedin.com/jobs/view/4506319168/) | New York City, NY | Remote | Dec&nbsp;29 |
+| ↳ | [Splunk Cloud Administrator / Engineer](https://www.linkedin.com/jobs/view/4506105725/) | Hyde Park, NY | Remote | Dec&nbsp;29 |
+| ↳ | [Lead Developer](https://www.linkedin.com/jobs/view/4504888507/) | New York City, NY | Remote | Dec&nbsp;29 |
+| **Software Solutions at i3 Verticals** | [Principal Software Engineer](https://recruiting2.ultipro.com/IVE1000IVEC/JobBoard/ec3e4530-b925-46c7-8da5-602b6abf81e7/OpportunityDetail?opportunityId=c40cdda3-d783-4938-8900-d7ab04229848) | Nashville, TN | Remote | Dec&nbsp;29 |
+| **Umbra** | [Senior Radar Systems Engineer](https://www.linkedin.com/jobs/view/4507094391/) | Reston, VA | Remote | Dec&nbsp;29 |
+| **Norm Ai** | [Staff Software Engineer – Norm Compliance](https://www.linkedin.com/jobs/view/4506838106/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Software Engineer – Norm Compliance](https://www.linkedin.com/jobs/view/4506834226/) | United States | Remote | Dec&nbsp;29 |
+| **Point C** | [Cloud Infrastructure & Telephony Engineer](https://www.linkedin.com/jobs/view/4505312393/) | United States | Remote | Dec&nbsp;29 |
+| **Resolve Tech Solutions** | [Forward Deployment Engineer (FDE) – Full Stack, Agentic AI & Machine Learning](https://www.linkedin.com/jobs/view/4505820354/) | Texas, TX | Remote | Dec&nbsp;29 |
+| **Spectraforce Technologies** | [Senior Java Backend Engineer](https://spectraforce.com/Careers/JobDetails.html?OrgId=1&UserId=6965&jobid=94128b72-8566-4f38-bb2e-fd2f4f7cb1d8&refr=99&source=localJobNetwork) | Raleigh, NC | Remote | Dec&nbsp;29 |
+| ↳ | [QA Engineer, Digital Assets](https://spectraforce.com/Careers/JobDetails.html?OrgId=1&UserId=6965&jobid=6669b904-e17f-4180-adb3-b0c21cb04f57&refr=99&source=localJobNetwork) | Raleigh, NC | Remote | Dec&nbsp;29 |
+| **Pavago** | [Full Stack Engineer](https://jobs.workable.com/view/565wVymUkTEUPC5rLWbdqt) | United States | Remote | Dec&nbsp;29 |
+| **Porter Cares** | [Senior Software Engineer](https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26) | United States | Remote | Dec&nbsp;29 |
+| **salesforce.com** | [Staff iOS Developer Experience Engineer - Slack](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Staff-iOS-Developer-Experience-Engineer---Slack_JR362155-1) | Mississippi, MS | Remote | Dec&nbsp;29 |
+| **BV Tech** | [UI Engineering Lead](https://brightvisiontechnologies.applytojob.com/apply/f8FnX5cpBT/UI-Engineering-Lead?source=INDE&~=) | Council Bluffs, IA | Remote | Dec&nbsp;29 |
+| ↳ | [Design Systems Engineer](https://brightvisiontechnologies.applytojob.com/apply/WZM7Hfxxap/Design-Systems-Engineer?source=INDE&~=) | Glendale, CA | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Full Stack TypeScript Engineer](https://brightvisiontechnologies.applytojob.com/apply/xxjquQuj9d/Senior-Full-Stack-TypeScript-Engineer?source=INDE&~=) | Whitehall, OH | Remote | Dec&nbsp;29 |
+| ↳ | [Accessibility UI Developer](https://brightvisiontechnologies.applytojob.com/apply/qQ7kQBv1Nr/Accessibility-UI-Developer?source=INDE&~=) | West Chester, OH | Remote | Dec&nbsp;29 |
+| ↳ | [Python Automation Developer](https://brightvisiontechnologies.applytojob.com/apply/8Izs6XJxSJ/Python-Automation-Developer?source=INDE&~=) | Maitland, FL | Remote | Dec&nbsp;29 |
+| ↳ | [Web Application Architect](https://brightvisiontechnologies.applytojob.com/apply/aj9kJMlhD9/Web-Application-Architect?source=INDE&~=) | Ucon, ID | Remote | Dec&nbsp;29 |
+| ↳ | [Kotlin Backend Developer](https://brightvisiontechnologies.applytojob.com/apply/NcROfhPCZa/Kotlin-Backend-Developer?source=INDE&~=) | Ucon, ID | Remote | Dec&nbsp;29 |
+| ↳ | [Ruby on Rails Developer](https://brightvisiontechnologies.applytojob.com/apply/EANIozklZm/Ruby-On-Rails-Developer?source=INDE&~=) | Garland, TX | Remote | Dec&nbsp;29 |
+| ↳ | [Power Automate Developer](https://brightvisiontechnologies.applytojob.com/apply/LJ4VrJllzo/Power-Automate-Developer?source=INDE&~=) | Huston, ID | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Data Engineer](https://brightvisiontechnologies.applytojob.com/apply/F6mASuke25/Senior-Data-Engineer?source=INDE&~=) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Spring Cloud Developer](https://brightvisiontechnologies.applytojob.com/apply/Qkz9XNJ7Lu/Spring-Cloud-Developer?source=INDE&~=) | Prosper, TX | Remote | Dec&nbsp;29 |
+| ↳ | [Data Engineer](https://brightvisiontechnologies.applytojob.com/apply/O9f7RNMPst/Data-Engineer?source=INDE&~=) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [WebAssembly Application Developer](https://brightvisiontechnologies.applytojob.com/apply/lVw3lG0p8g/WebAssembly-Application-Developer?source=INDE&~=) | Whitehall, OH | Remote | Dec&nbsp;29 |
+| ↳ | [Lead Data Engineer](https://brightvisiontechnologies.applytojob.com/apply/g33iPKcNwZ/Lead-Data-Engineer?source=INDE&~=) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Next.js Application Developer](https://brightvisiontechnologies.applytojob.com/apply/D2BDtcdLvF/Nextjs-Application-Developer?source=INDE&~=) | Springfield, OH | Remote | Dec&nbsp;29 |
+| ↳ | [AI Agent Application Developer](https://brightvisiontechnologies.applytojob.com/apply/tSj06Zbjmm/AI-Agent-Application-Developer?source=INDE&~=) | La Vista, NE | Remote | Dec&nbsp;29 |
+| ↳ | [OutSystems Developer](https://brightvisiontechnologies.applytojob.com/apply/bOdxKYn2zy/OutSystems-Developer?source=INDE&~=) | Ucon, ID | Remote | Dec&nbsp;29 |
+| ↳ | [Contentful CMS Developer](https://brightvisiontechnologies.applytojob.com/apply/56ciQKU0e0/Contentful-CMS-Developer?source=INDE&~=) | Gahanna, OH | Remote | Dec&nbsp;29 |
+| ↳ | [Snowflake Developer](https://brightvisiontechnologies.applytojob.com/apply/MAXYkIkS0i/Snowflake-Developer?source=INDE&~=) | United States | Remote | Dec&nbsp;29 |
+| **State of Colorado** | [Manager, Cloud Operations (Google Cloud) Remote From Anywhere In CO](https://www.governmentjobs.com/careers/colorado/jobs/5591691/manager-cloud-operations-google-cloud-remote-from-anywhere-in-co) | Colorado City, TX +1 more | Remote | Dec&nbsp;29 |
+| **TechClub** | [Cybersecurity Application Migration Architect \|\| Remote \|\| Contract](https://www.linkedin.com/jobs/view/4507084838/) | Fort Ashby, WV | Remote | Dec&nbsp;29 |
+| **Hire Ventures** | [Principal Embedded Firmware Engineer](https://hireventures.applytojob.com/apply/KZwUm0rHzy/Principal-Embedded-Firmware-Engineer?source=BuiltInNationwide) | Los Alamitos, CA | Remote | Dec&nbsp;29 |
+| **Software** | [CID - Software Engineer](https://jobs.dayforcehcm.com/en-US/sagann/sagportal/jobs/1715) | United States | Remote | Dec&nbsp;29 |
+| **HRUCKUS** | [PeopleSoft Developer - Advanced Software Engineer](https://www.linkedin.com/jobs/view/4494559737/) | New York City, NY | Remote | Dec&nbsp;29 |
+| **Trilyon** | [Site Reliability Engineer (SRE)](https://www.linkedin.com/jobs/view/4506238849/) | United States | Remote | Dec&nbsp;29 |
+| **BAE Systems** | [Software Engineering Manager](https://www.linkedin.com/jobs/view/4505314361/) | Merrimack, NH | Remote | Dec&nbsp;29 |
+| **Roo** | [Software Engineer II](https://job-boards.greenhouse.io/roo/jobs/5520900008) | United States | Remote | Dec&nbsp;29 |
+| **Tenna** | [Senior Full Stack Software Engineer](https://jobs.lever.co/tenna/d5648c71-c3bd-4694-9864-8859b770dcb8?lever-source=Indeed) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Full Stack Software Engineer](https://jobs.lever.co/tenna/dec8e98d-b0e1-4799-b5b1-3344b2ffef3d?lever-source=Indeed) | United States | Remote | Dec&nbsp;29 |
+| **EPITEC** | [Senior Programmer](https://www.linkedin.com/jobs/view/4507048704/) | Downey, CA | Remote | Dec&nbsp;29 |
+| **RAZOR** | [Jr. Systems Engineers- DevOps](https://www.linkedin.com/jobs/view/4504471868/) | Rockville, MD | Remote | Dec&nbsp;29 |
+| ↳ | [DevOps Engineer Mid](https://www.linkedin.com/jobs/view/4504472758/) | Rockville, MD | Remote | Dec&nbsp;29 |
+| **HYR Global Source** | [Fully Remote - Oracle HCM Cloud OIC Integration Developer - Contract to Hire](https://www.linkedin.com/jobs/view/4506823048/) | United States | Remote | Dec&nbsp;29 |
+| **Prolific** | [Senior Platform Engineer](https://www.linkedin.com/jobs/view/4507007968/) | New York City, NY | Remote | Dec&nbsp;29 |
+| **Aquent** | [Test Automation Engineer (AQ-32880)](https://www.linkedin.com/jobs/view/4505049274/) | Austin, TX | Remote | Dec&nbsp;29 |
+| ↳ | [Java Developer (AQ-32881)](https://www.linkedin.com/jobs/view/4505053043/) | Austin, TX | Remote | Dec&nbsp;29 |
+| ↳ | [Creative Developer — Media Technology & Tools Design (AQ-32823)](https://www.linkedin.com/jobs/view/4504793838/) | Cupertino, CA | Remote | Dec&nbsp;29 |
+| **R4 IT SOLUTIONS** | [DevOps/Security Engineer](https://r4-it-solutions.careerplug.com/jobs/3750287) | United States | Remote | Dec&nbsp;29 |
+| **Miratech** | [Senior Full-Stack Java Engineer (CX domain)](https://jobs.smartrecruiters.com/Miratech1/744000169261289-senior-full-stack-java-engineer-cx-domain-) | New York City, NY +6 more | Remote | Dec&nbsp;29 |
+| **US Tech Solutions** | [Security Engineer #26-32182](https://www.linkedin.com/jobs/view/4506224248/) | Downey, CA | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Windows Server Security Engineer # 26-32172](https://www.linkedin.com/jobs/view/4505817399/) | Columbia, SC | Remote | Dec&nbsp;29 |
+| **VivSoft** | [Senior Cybersecurity Engineer](https://vivsofttechnologiesfa.applytojob.com/apply/y4idkhPrmV/Senior-Cybersecurity-Engineer) | Herndon, VA +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Data Engineer](https://vivsofttechnologiesfa.applytojob.com/apply/M1xOoRwQsO/Senior-Data-Engineer) | Herndon, VA +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [Senior Java Developer](https://vivsofttechnologiesfa.applytojob.com/apply/71OML0Xr67/Senior-Java-Developer?source=INDE&~=) | United States +1 more | Remote | Dec&nbsp;29 |
+| **Rise8** | [Senior Security Engineer](https://job-boards.greenhouse.io/rise8/jobs/4957053007) | United States | Remote | Dec&nbsp;29 |
+| **Accord Technologies** | [Cybersecurity Programmer/ Proofpoint Engineer](https://www.linkedin.com/jobs/view/4507304181/) | Columbia, SC | Remote | Dec&nbsp;29 |
+| **NinjaOne** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506876451/) | United States | Remote | Dec&nbsp;29 |
+| **Blue River Technology** | [Sr Robotics Software Manager, Perception](https://www.linkedin.com/jobs/view/4493983042/) | United States | Remote | Dec&nbsp;29 |
+| **PGTEK** | [VMware Network & Security Engineer (NSX / vDefend / Avi)](https://apply.workable.com/j/9FE8C41B92) | United States | Remote | Dec&nbsp;29 |
+| **Nebius** | [Senior Customer AI Engineer - Token Factory](https://careers.nebius.com/?gh_jid=5082350101) | United States | Remote | Dec&nbsp;29 |
+| **Hadiamondstar Software Solutions** | [Quality Assurance Automation Engineer](https://www.linkedin.com/jobs/view/4505093570/) | Fairfax, VA | Remote | Dec&nbsp;29 |
+| **University of Maryland Global Campus** | [Artificial Intelligence (BS Program), Department of Information Technology - Adjunct Faculty](https://umgc.wd1.myworkdayjobs.com/en-US/UMGC_Careers/job/North-America-Remote/Artificial-Intelligence--BS-Program---Department-of-Information-Technology---Adjunct-Faculty_10026545) | United States | Remote | Dec&nbsp;29 |
+| **Evlo AI** | [Frontend Engineer](https://www.linkedin.com/jobs/view/4506248225/) | Washington, DC +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [Data Engineer](https://www.linkedin.com/jobs/view/4506256029/) | Atlanta, GA +1 more | Remote | Dec&nbsp;29 |
+| **SAIC** | [Senior Principal Cloud Computing Engineer](https://www.linkedin.com/jobs/view/4491590611/) | Fort Meade, MD | Remote | Dec&nbsp;29 |
+| **Pacer Group** | [Java CMS & GraphQL Backend Engineer (AI-Enabled)](https://www.linkedin.com/jobs/view/4505329013/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Business System Analyst \|\| Senior Full-Stack Developer (Java \| .NET Core \| React \| Azure)](https://www.linkedin.com/jobs/view/4505027768/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Pega SSA Developer \|\| Pega Senior System Architect - FEPOC Outbound & ACMP Integrations](https://www.linkedin.com/jobs/view/4505328081/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Pega Administrator & DevOps Lead (Pega 8.x/24.x, Deployment Manager, CI/CD)](https://www.linkedin.com/jobs/view/4505314783/) | United States | Remote | Dec&nbsp;29 |
+| **Infor** | [Senior Director, Software Development](https://www.linkedin.com/jobs/view/4490194995/) | Atlanta, GA | Remote | Dec&nbsp;29 |
+| **United Concordia Dental** | [Senior Information Security Engineer - Secure SDLC](https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Senior-Information-Security-Engineer---Secure-SDLC_J291251-1) | Pennsylvania, PA | Remote | Dec&nbsp;29 |
+| **Highmark** | [Senior Information Security Engineer - Secure SDLC](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Senior-Information-Security-Engineer---Secure-SDLC_J291251-1) | Home, WA | Remote | Dec&nbsp;29 |
+| ↳ | [Team Manager Information Security and Risk Management](https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Team-Manager-Information-Security-and-Risk-Management_J292823) | Home, WA | Remote | Dec&nbsp;29 |
+| **Synergy Systems** | [Mid-Level C#/.Net API Engineer](https://www.linkedin.com/jobs/view/4506238200/) | Nashville, TN | Remote | Dec&nbsp;29 |
+| **Altimetrik** | [Generative AI Engineer (AWS) \| Full-time](https://www.linkedin.com/jobs/view/4507059798/) | United States | Remote | Dec&nbsp;29 |
+| **Gravity Payments** | [Senior DevOps Engineer](https://job-boards.greenhouse.io/gravitypayments17/jobs/4525854009) | United States | Remote | Dec&nbsp;29 |
+| **Astra** | [Senior Platform Engineer](https://jobs.ashbyhq.com/astra/177619fc-4ce9-444c-b554-f48b37b7dbb6) | United States | Remote | Dec&nbsp;29 |
+| **Irvine Technology** | [System Engineering Manager](https://www.linkedin.com/jobs/view/4506249501/) | San Diego, CA | Remote | Dec&nbsp;29 |
+| **Kelly Science, Engineering, Technology & Telecom** | [Cloud Engineer](https://www.linkedin.com/jobs/view/4506853214/) | United States | Remote | Dec&nbsp;29 |
+| **SunStream Business Services** | [Senior IT Security Engineer](https://jobs.dayforcehcm.com/fcf/sbscareersite/jobs/646) | Saint Paul, MN | Remote | Dec&nbsp;29 |
+| **The Squires Group** | [Appian Developer - CLEARED](https://www.linkedin.com/jobs/view/4507099313/) | Arlington, VA | Remote | Dec&nbsp;29 |
+| **XeneX** | [Certified Security Engineer (XCSE) – SOC](https://xenexsoc.com/careers/certified-security-engineer-xcse-soc/) | Chattanooga, TN | Remote | Dec&nbsp;29 |
+| **Jama Software** | [Vice President, Information Security & CISO](https://www.jamasoftware.com/company/careers/posting/8521348?gh_jid=8521348&gh_src=qzmvil151us) | United States | Remote | Dec&nbsp;29 |
+| **Applab** | [AI Engineer](https://www.linkedin.com/jobs/view/4507011513/) | Washington, DC | Remote | Dec&nbsp;29 |
+| ↳ | [Angular Developer/Technical lead](https://www.linkedin.com/jobs/view/4507004720/) | Three Rivers, MI | Remote | Dec&nbsp;29 |
+| **Relativity** | [Advanced AI Engineer](https://kcura.wd1.myworkdayjobs.com/External_Career_Site/job/Washington/Advanced-AI-Engineer_26-0533) | Seattle, WA | Remote | Dec&nbsp;29 |
+| **AspiringIT** | [Senior Site Reliability Engineer (AWS, New Relic)](https://www.linkedin.com/jobs/view/4506870428/) | Texas, TX | Remote | Dec&nbsp;29 |
+| **VIRTUOSO TECHNOLOGY CONSULTING** | [AI Application Developer](https://virtuoso-technology-consulting.careerplug.com/jobs/3751443) | United States | Remote | Dec&nbsp;29 |
+| **Forward Financing** | [Manager, DevOps & SRE](https://jobs.ashbyhq.com/Forward%20Financing/00687b9f-501a-4238-a6d4-b46c00e25264) | Boston, MA | Remote | Dec&nbsp;29 |
+| **Wisepath Group** | [Senior Data Acquisition Engineer — Web Scraping & Automation](https://wisepathgroup.applytojob.com/apply/PXFF0eXS6z/Senior-Data-Acquisition-Engineer-Web-Scraping-Automation) | High Point, NC | Remote | Dec&nbsp;29 |
+| **ECS** | [Cyber-Threat Analyst](https://recruiting.adp.com/srccsh/public/RTI.home?c=2201039&d=ExternalCareerSite&r=5001242987406) | Homeland, VA | Remote | Dec&nbsp;29 |
+| ↳ | [Non-Human Identity (NHI) Security Engineer](https://recruiting.adp.com/srccsh/public/RTI.home?c=2201039&d=ExternalCareerSite&r=5001243704806) | Homeland, VA | Remote | Dec&nbsp;29 |
+| ↳ | [ServiceNow Mid-Level Developer](https://recruiting.adp.com/srccsh/public/RTI.home?c=2201039&d=ExternalCareerSite&r=5001244361200) | Homeland, VA | Remote | Dec&nbsp;29 |
+| **Agile Defense** | [Senior AI Engineer](https://jobs.lever.co/agile-defense/b1bbb904-ffdc-4ffd-85db-074035efe0d3/apply?lever-origin=applied&lever-source%5B%5D=BuiltInNationwide) | New Orleans, LA | Remote | Dec&nbsp;29 |
+| **Netrist Solutions** | [Full Stack Developer - Mid Level](https://netrist.zohorecruit.com/jobs/careers/363984000010006212/Full-Stack-Developer-Mid-Level?%24apply=true&source=CareerSite) | Charleston, SC | Remote | Dec&nbsp;29 |
+| **TMS International** | [AI FullStack Engineer- .NET](https://jobs.smartrecruiters.com/TMSLLC/9f43f3d4-2cb0-48be-a15a-00028d8c1306) | Somerville, NJ | Remote | Dec&nbsp;29 |
+| **Computer Consultants International** | [Email Security Engineer](https://www.linkedin.com/jobs/view/4507017613/) | United States | Remote | Dec&nbsp;29 |
+| **T-Rex Solutions** | [Junior Java Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8996229002) | United States +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [IBM webMethods Integration Developer](https://www.trexsolutionsllc.com/current-opportunities-at-trex/?gh_jid=8996232002) | United States | Remote | Dec&nbsp;29 |
+| **Triveni IT** | [Senior C++ Engineer – ProScript Pharmacy](https://www.linkedin.com/jobs/view/4505031400/) | United States | Remote | Dec&nbsp;29 |
+| **Sourcewell** | [Principal Information Security Engineer](https://sourcewell.wd1.myworkdayjobs.com/SWCareers/job/Staples-MN/Principal-Information-Security-Engineer_R-1855) | Staples, MN | Remote | Dec&nbsp;29 |
+| **EverCommerce** | [EverPro - Senior Software Developer](https://careers.evercommerce.com/us/en/job/R-106689/EverPro-Senior-Software-Developer) | Colorado City, TX +2 more | Remote | Dec&nbsp;29 |
+| **Capital District Physicians Health Plan** | [Long Term Care Client Server Programmer I/II/III](https://careers.cdphp.com/us/en/job/JR104455/Long-Term-Care-Client-Server-Programmer-I-II-III) | Albany, NY | Remote | Dec&nbsp;29 |
+| **Point of Rental Software** | [DevOps Engineer](https://www.linkedin.com/jobs/view/4506252463/) | Aubrey, TX | Remote | Dec&nbsp;29 |
+| **brightwheel** | [Staff Corporate Security Engineer](https://jobs.ashbyhq.com/brightwheel/248c591c-7392-4729-892f-6e6f4dffd741) | United States | Remote | Dec&nbsp;29 |
+| **SPD Technology** | [Senior Test Automation Engineer - HIL Verification](https://www.linkedin.com/jobs/view/4505001780/) | United States | Remote | Dec&nbsp;29 |
+| **AGE Solutions** | [Senior Telecommunications Network Engineer](https://job-boards.greenhouse.io/agecareers/jobs/5124539008&gh_src=41b4809f8us) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Telecommunications Network Engineer - Basic](https://job-boards.greenhouse.io/agecareers/jobs/5124545008&gh_src=41b4809f8us) | United States | Remote | Dec&nbsp;29 |
+| **Southlandind** | [Technology Analyst - Stratus](https://southland.wd504.myworkdayjobs.com/External/job/Remote/Technology-Analyst---Stratus_R-2000515) | United States | Remote | Dec&nbsp;29 |
+| **Ncontracts** | [Cloud Engineer](https://jobs.ashbyhq.com/ncontracts/997bcb77-7f37-4bfc-9c73-8fd1e726d6a8) | United States | Remote | Dec&nbsp;29 |
+| **Veracity Insurance Solutions** | [Principal Security Engineer](https://ats.rippling.com/veracityinsurance-careers/jobs/286c357e-7229-4e44-81cf-fb9f5e36887c) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Lead DevOps Engineer](https://ats.rippling.com/veracityinsurance-careers/jobs/5c9e68bd-32f3-4769-84d6-c039b166b34c) | Pleasant Grove, UT | Remote | Dec&nbsp;29 |
+| **Franciscan Health** | [Devops Systems Engineer](https://jobs.franciscanhealth.org/us/en/job/FHBFHYUSR135734EXTERNALENUS) | Indiana | Remote | Dec&nbsp;29 |
+| **Inabia Software & Consulting** | [Software Developer – Blazor/C#/.NET](https://inabia.applytojob.com/apply/YHmAO3RuuC/Software-Developer-BlazorCNET) | Seattle, WA | Remote | Dec&nbsp;29 |
+| ↳ | [Software Tester](https://inabia.applytojob.com/apply/ZOapFipbzC/Software-Tester) | Seattle, WA | Remote | Dec&nbsp;29 |
+| ↳ | [Drupal Developer](https://inabia.applytojob.com/apply/uEFpsO5uyr/Drupal-Developer) | Seattle, WA | Remote | Dec&nbsp;29 |
+| **Tekgence** | [Python AI Search & MCP Engineer](https://www.linkedin.com/jobs/view/4505599033/) | United States | Remote | Dec&nbsp;29 |
+| **CAI** | [Windows Server Security Engineer](https://careers.cai.io/us/en/job/R9197/Windows-Server-Security-Engineer) | United States +1 more | Remote | Dec&nbsp;29 |
+| **Shrive Technologies** | [Oracle EBS Developer](https://shrive-technologies-llc.careerplug.com/jobs/3750823) | United States | Remote | Dec&nbsp;29 |
+| **Halvik** | [Azure DevOps Engineer](https://halvik.isolvedhire.com/jobs/1929148-338778.html) | Washington, DC | Remote | Dec&nbsp;29 |
+| **RR Software Solutions** | [Senior .NET Developer](https://www.linkedin.com/jobs/view/4507091260/) | United States | Remote | Dec&nbsp;29 |
+| **BN Associates** | [Senior Power BI, SQL Server & Business Process Automation Developer](https://www.linkedin.com/jobs/view/4505043233/) | United States | Remote | Dec&nbsp;29 |
+| **GeoControl Systems** | [Part-time C/C++ GUI Developer](https://geocontrol.zohorecruit.com/jobs/careers/460115000023955083/Part-time-C-C-GUI-Developer?%24apply=true&source=CareerSite) | Houston, TX | Remote | Dec&nbsp;29 |
+| **Sistema Technologies** | [Java Programmer](https://www.linkedin.com/jobs/view/4507046614/) | Austin, TX | Remote | Dec&nbsp;29 |
+| **K&L Gates** | [Power Platform Developer](https://www.linkedin.com/jobs/view/4507304695/) | Harrisburg, PA | Remote | Dec&nbsp;29 |
+| **MARICI Solutions** | [Senior MERN Developer](https://www.linkedin.com/jobs/view/4506229252/) | Washington, DC | Remote | Dec&nbsp;29 |
+| **Logicalis** | [Senior Professional Services Consultant – Cybersecurity](https://logicalis.wd3.myworkdayjobs.com/en-US/LogicalisCareers/job/US-Virtual-Location/Senior-Professional-Services-Consultant---Cybersecurity_JR05815) | United States | Remote | Dec&nbsp;29 |
+| **Vintti** | [Senior Full Stack Developer](https://www.linkedin.com/jobs/view/4505819451/) | United States | Remote | Dec&nbsp;29 |
+| **One10** | [Junior DevOps Engineer](https://one10llc.wd108.myworkdayjobs.com/ONE10/job/Minneapolis-Minnesota/Junior-DevOps-Engineer_R100225) | Minneapolis, MN | Remote | Dec&nbsp;29 |
+| **Stealth Talent Solutions** | [Medicaid Data Engineer](https://www.linkedin.com/jobs/view/4507050330/) | United States | Remote | Dec&nbsp;29 |
+| **Connexus Credit Union** | [Business Intelligence Data Engineer](https://connexuscu.wd1.myworkdayjobs.com/ConnexusCareers/job/Remote/Business-Intelligence-Data-Engineer_JR1702) | United States +1 more | Remote | Dec&nbsp;29 |
+| **Conduent** | [Java Developer (MMIS - 8 years + experience)](https://egua.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/27775) | United States | Remote | Dec&nbsp;29 |
+| **University Of Iowa Hospitals And Clinics** | [Application Developer - Epic Optime](https://uiowa.taleo.net:443/careersection/2b/jobdetail.ftl?job=442398&tz=GMT%2B00%3A00) | Iowa City, IA | Remote | Dec&nbsp;29 |
+| **Connexions** | [SAP FIORI DEVELOPER](https://www.linkedin.com/jobs/view/4505025305/) | United States | Remote | Dec&nbsp;29 |
+| **CohnReznick** | [Director/Managing Director, AI Software Development](https://www.linkedin.com/jobs/view/4507080325/) | Atlanta, GA | Remote | Dec&nbsp;29 |
+| **Amtex Systems** | [AWS DevOps Engineer](https://www.linkedin.com/jobs/view/4506810723/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Flutter Developer](https://www.linkedin.com/jobs/view/4506869492/) | United States | Remote | Dec&nbsp;29 |
+| ↳ | [Cyber Fraud Investigations Analyst](https://www.linkedin.com/jobs/view/4507097957/) | United States | Remote | Dec&nbsp;29 |
+| **Avanti Hospitals** | [Information Security Analyst Full Time Day Shift](https://pipeline.rec.pro.ukg.net/PIP1500PPLN/JobBoard/663afd70-7892-48da-a106-a2deaafde171/OpportunityDetail?opportunityId=1d82cd3c-3195-4bec-af5e-5b5ab6760924&postingId=25e56992-0be5-4bb1-9ce4-310ec3a2480c) | United States | Remote | Dec&nbsp;29 |
+| **Forte Group** | [AI Practitioner (Java)](https://www.linkedin.com/jobs/view/4507051397/) | United States | Remote | Dec&nbsp;29 |
+| **IDR** | [ServiceNow Developer](https://www.linkedin.com/jobs/view/4507032957/) | Atlanta, GA | Remote | Dec&nbsp;29 |
+| **Talent Groups** | [Cloud Solution Architect](https://www.linkedin.com/jobs/view/4505048931/) | Providence, RI | Remote | Dec&nbsp;29 |
+| **University of Iowa** | [Application Developer - Epic Optime](https://www.linkedin.com/jobs/view/4505838079/) | Iowa City, IA | Remote | Dec&nbsp;29 |
+| **LS Technologies** | [Cloud DevSecOps Tech Support ​ - Linux/Unix](https://tetratech.referrals.selectminds.com/lstech/jobs/cloud%C2%A0devsecops%C2%A0tech%C2%A0support%C2%A0%E2%80%8B-linux-unix-58775) | United States | Remote | Dec&nbsp;29 |
+| **Guidehouse** | [Health Data Engineering Lead](https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Health-Data-Engineering-Lead_45270) | Washington, DC | Remote | Dec&nbsp;29 |
+| **Kiewit** | [Eng System Developer](https://kiewitcareers.kiewit.com/job/Remote-Eng-System-Developer/1461642400/) | United States | Remote | Dec&nbsp;29 |
+| **M&S Consulting** | [Senior Azure API Developer / Technical Lead](https://www.linkedin.com/jobs/view/4506861702/) | NAMER +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [Azure API Senior Developer](https://mandsc.applytojob.com/apply/cO5UeJjlpK/Azure-API-Senior-Developer) | United States +1 more | Remote | Dec&nbsp;29 |
+| **SwankTek** | [Cybersecurity Application Migration Architect](https://www.linkedin.com/jobs/view/4505071826/) | Washington, DC | Remote | Dec&nbsp;29 |
+| **State Compensation Insurance Fund** | [INFORMATION TECHNOLOGY ASSOCIATE](https://www.calcareers.ca.gov/CalHrPublic/Jobs/JobPosting.aspx?JobControlId=544330) | Solana, FL | Remote | Dec&nbsp;29 |
+| **Spectrum San Diego** | [Spatial ETL and Database Developer](https://eihu.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/jobs/preview/2620306) | Tennessee | Remote | Dec&nbsp;29 |
+| **IntVerse.io** | [AI Full-Stack Architect (React, Node.js)](https://www.linkedin.com/jobs/view/4506656976/) | Charlotte, NC | Remote | Dec&nbsp;29 |
+| **Diné Development** | [IBM z/OS Systems Programmer](https://ddcdine.wd501.myworkdayjobs.com/DDC_Careers/job/IBM-z-OS-Systems-Programmer_JR100540) | Virtual / Travel | Remote | Dec&nbsp;29 |
+| **Syneos Health** | [Principal Statistical Programmer](https://www.linkedin.com/jobs/view/4507003804/) | Marion, IN | Remote | Dec&nbsp;29 |
+| **Huron** | [Senior Developer](https://huron.wd1.myworkdayjobs.com/huroncareers/job/Chicago---550-Van-Buren/Senior-Developer_JR-0017589) | Chicago, IL | Remote | Dec&nbsp;29 |
+| **HealthHelp** | [Lead Developer - IT](https://www.linkedin.com/jobs/view/4506873669/) | Houston, TX | Remote | Dec&nbsp;29 |
+| **MD Anderson Center** | [Associate Cybersecurity Analyst](https://mdanderson.referrals.selectminds.com/jobs/associate-cybersecurity-analyst-79424) | Houston, TX | Remote | Dec&nbsp;29 |
+| **SystemDomain** | [Cloud Solutions Architect](https://www.linkedin.com/jobs/view/4505307376/) | Providence, RI | Remote | Dec&nbsp;29 |
+| **WNS** | [Lead Developer - IT](https://jobs.smartrecruiters.com/WNSGlobalServices144/744000169181809-lead-developer-it) | Houston, TX | Remote | Dec&nbsp;29 |
+| **Sira Consulting** | [Oracle Cloud Data Developer](https://www.linkedin.com/jobs/view/4507056226/) | Indianapolis, IN | Remote | Dec&nbsp;29 |
+| **Ahura** | [SSIS Developer](https://www.linkedin.com/jobs/view/4506203801/) | United States | Remote | Dec&nbsp;29 |
+| **Gainwell Technologies** | [Senior .NET Full Stack Developer (C#, ASP.NET, SQL)](https://www.linkedin.com/jobs/view/4503853660/) | Oklahoma City, OK +1 more | Remote | Dec&nbsp;29 |
+| ↳ | [C# .Net Application Developer](https://www.linkedin.com/jobs/view/4505046171/) | Texas, TX +1 more | Remote | Dec&nbsp;29 |
+| **EPAM** | [Senior Web Analyst](https://careers.epam.com/en/vacancy/senior-web-analyst-blth6l89iuvuo8hrqar_en) | Virtual / Travel, GA | Remote | Dec&nbsp;29 |
+| **Interon IT Solutions** | [Cybersecurity Crisis Management Analyst](https://www.linkedin.com/jobs/view/4505565408/) | Chantilly, VA | Remote | Dec&nbsp;29 |
+| **Highstreet** | [Oracle Cloud Procure-to-Pay Consultant (1670)](https://jobs.lever.co/highstreetit/ea2c08ca-969c-436f-8636-d03ff2ee857b) | United States | Remote | Dec&nbsp;29 |
+| **InstantServe** | [Cloud Architect](https://www.linkedin.com/jobs/view/4506208806/) | Rhode Island, RI | Remote | Dec&nbsp;29 |
+| **Estrada Consulting** | [SQL Server Database Developer, ETL and Data Warehouse (Ref #: 1153521)](https://www.linkedin.com/jobs/view/4506848950/) | Olympia, WA | Remote | Dec&nbsp;29 |
+| **Emmes** | [Principal Statistical Programmer](https://www.linkedin.com/jobs/view/4506226520/) | United States | Remote | Dec&nbsp;29 |
+| **Fortune Brands Innovations** | [Information Security Governance Analyst](https://www.linkedin.com/jobs/view/4505590614/) | North Olmsted, OH | Remote | Dec&nbsp;29 |
+| **DLH** | [Navy Training System Plan (NTSP) / Curriculum Developer (Job 1568)](https://job-boards.greenhouse.io/dlhcorporation/jobs/5339726007?gh_src=xpx7vzmc7us) | San Diego, CA | Remote | Dec&nbsp;29 |
+| **Salesforce** | [Staff Security Software Engineer, SecOps - Slack](https://www.linkedin.com/jobs/view/4491584453/) | San Francisco, CA | Remote | Dec&nbsp;28 |
+| ↳ | [Staff iOS Developer Experience Engineer - Slack](https://www.linkedin.com/jobs/view/4506848979/) | Jackson, MS | Remote | Dec&nbsp;28 |
+| **Capital One** | [Staff AI Engineer (Remote Eligible)](https://www.linkedin.com/jobs/view/4474750943/) | McLean, VA +1 more | Remote | Dec&nbsp;28 |
+| **Lockheed Martin** | [Software Engineer Sr - Level 3](https://www.linkedin.com/jobs/view/4504750809/) | Fairfax, VA | Remote | Dec&nbsp;28 |
+| ↳ | [Staff Full Stack Engineer (Infrastructure) - FT telework - EADGE-T](https://www.linkedin.com/jobs/view/4504758844/) | Colorado Springs, CO | Remote | Dec&nbsp;28 |
+| ↳ | [Software Engineer Sr - E3](https://www.linkedin.com/jobs/view/4504764547/) | Boston, MA +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Software Engineer - E2](https://www.linkedin.com/jobs/view/4504758638/) | Four Corners, TX | Remote | Dec&nbsp;28 |
+| ↳ | [AI Site Reliability Engineer Sr](https://www.linkedin.com/jobs/view/4504750898/) | Fairfield, OH +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Cyber Software Eng Sr](https://www.linkedin.com/jobs/view/4504763586/) | Trenton, NJ +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Software Engineer Sr - E3 - SAP Development](https://www.linkedin.com/jobs/view/4504752986/) | Bethesda, MD +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [A/AI Machine Learning Engineering -Full Time Telework](https://www.linkedin.com/jobs/view/4504765402/) | Montgomery, AL +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Ontology Agentic Software Engineer](https://www.linkedin.com/jobs/view/4504751897/) | Montgomery, AL +5 more | Remote | Dec&nbsp;28 |
+| ↳ | [SAP Software Engineer Sr - E3](https://www.linkedin.com/jobs/view/4504756665/) | Chicago, IL +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Systems Engineer Sr - E3](https://www.linkedin.com/jobs/view/4504760883/) | Three Lakes, FL +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [A/AI Software & Systems Engineer Sr Stf](https://www.linkedin.com/jobs/view/4504763579/) | Montgomery, AL +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [SAP Software Engineer - E2](https://www.linkedin.com/jobs/view/4504768403/) | Brandon, FL +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Cyber Software Eng - E2](https://www.linkedin.com/jobs/view/4504764758/) | Two Bridges, NJ +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Data Engineer Sr](https://www.linkedin.com/jobs/view/4504779187/) | Arvada, CO +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Full Stack Engineer Stf](https://www.linkedin.com/jobs/view/4504768565/) | Lansing, MI +1 more | Remote | Dec&nbsp;28 |
+| ↳ | [Agentic Ontology Software Engineer](https://www.linkedin.com/jobs/view/4504781001/) | Four Point, AL +10 more | Remote | Dec&nbsp;28 |
+| ↳ | [AI Machine Learning Engineering Sr -](https://www.linkedin.com/jobs/view/4504756674/) | Brandon, FL +8 more | Remote | Dec&nbsp;28 |
+| ↳ | [A/AI Machine Learning Engineering Senior](https://www.linkedin.com/jobs/view/4504751996/) | Moorestown-Lenola, NJ +6 more | Remote | Dec&nbsp;28 |
+| ↳ | [AI Machine Learning Engineering Senior](https://www.linkedin.com/jobs/view/4504766800/) | Hartford, CT +4 more | Remote | Dec&nbsp;28 |
+| **Honeywell** | [Advanced Application Engineer](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/159885) | Houston, TX | Remote | Dec&nbsp;28 |
+| ↳ | [Director Software Engineering](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs/preview/163424) | Mays Landing, NJ | Remote | Dec&nbsp;28 |
+| **Hilton** | [Software Test Engineer (contract)](https://hilton.talentnet.community/jobs/71ff074d-3610-4ed8-811f-a3da240698a9) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Recruitment Technology Analyst (contract)](https://www.linkedin.com/jobs/view/4506868263/) | McLean, VA +1 more | Remote | Dec&nbsp;28 |
+| **Ross Stores** | [Security Engineer II (Threat Hunter)](https://careers.rossstores.com/job/GREAT-FALLS-Security-Engineer-II-%28Threat-Hunter%29-MT-59405/1429354300/) | Great Falls, MT | Remote | Dec&nbsp;28 |
+| **Cohere** | [Client Support QA Engineer](https://www.linkedin.com/jobs/view/4490790517/) | United States | Remote | Dec&nbsp;28 |
+| **NVIDIA** | [Developer Relations Manager, Federal Cybersecurity](https://www.linkedin.com/jobs/view/4490202444/) | Washington, DC | Remote | Dec&nbsp;28 |
+| **CVS Health** | [Security Engineer - Insider Risk](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Security-Engineer---Insider-Risk_R1134169-1) | Rhode Island | Remote | Dec&nbsp;28 |
+| **Google** | [Offensive Security Consultant, Google Cloud, Mandiant Consulting (Japanese)](https://careers.google.com/jobs/results/72390305076126406-offensive-security-consultant/) | United States | Remote | Dec&nbsp;28 |
+| **Nuro** | [Senior Machine Learning Engineer (Unusual Scenes)](https://nuro.ai/careersitem?gh_jid=8357717) | Mountain View, CA | Remote | Dec&nbsp;28 |
+| **General Dynamics** | [Integration Developer - Senior](https://www.gdit.com/careers/job/e5f98400b/integration-developer-senior/) | United States | Remote | Dec&nbsp;28 |
+| **Accenture** | [Microsoft Power Platform App Maker (Developer/Engineer)](https://www.linkedin.com/jobs/view/4506822784/) | Washington, DC +1 more | Remote | Dec&nbsp;28 |
+| **Microsoft** | [Principal Software Engineer - Compute Graph Compiler](https://www.linkedin.com/jobs/view/4491073976/) | Redmond, WA | Remote | Dec&nbsp;28 |
+| **Maania Consultancy Services** | [Software Automation & Platform Engineer - Remote](https://maania.applytojob.com/apply/mo8eWSApK7/Software-Automation-Platform-Engineer-Remote) | United States | Remote | Dec&nbsp;28 |
+| **HonorVet Technologies** | [Senior Programmer - Remote](https://www.linkedin.com/jobs/view/4506826706/) | Downey, CA | Remote | Dec&nbsp;28 |
+| ↳ | [Remote Oracle ERP Database and PostgreSQL Systems Administrator on Premise and Cloud](https://www.linkedin.com/jobs/view/4506841172/) | Downey, CA | Remote | Dec&nbsp;28 |
+| **TestingXperts** | [Remote Zuora Billing Platform Engineer \| SaaS Billing \| JavaScript \| Oracle PL/SQL \| SQL \| REST APIs \| US & Canada](https://www.linkedin.com/jobs/view/4505024625/) | United States | Remote | Dec&nbsp;28 |
+| **Tachyon Technologies** | [Data Engineer.. Remote... (Only W2 Role)... Only USC and GC.](https://www.linkedin.com/jobs/view/4505023884/) | Plano, TX | Remote | Dec&nbsp;28 |
+| **True Talent Solutions Partners** | [Software Engineer, Distributed Systems (Core)](https://jobs.ashbyhq.com/true-talent-solutions-partners/6868062e-2dd2-4872-a6bc-7d4ef46024b2) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Staff Software Engineering Manager](https://jobs.ashbyhq.com/true-talent-solutions-partners/da4ff758-eec9-4ee6-97c9-b8609cde56ad) | United States | Remote | Dec&nbsp;28 |
+| **Scopic** | [Remote Meteorology Software QA](https://www.linkedin.com/jobs/view/4505565931/) | Pennsylvania, PA | Remote | Dec&nbsp;28 |
+| **Simpson Strong-Tie** | [Director, Software Engineering – Residential](https://www.linkedin.com/jobs/view/4479558735/) | Plano, TX | Remote | Dec&nbsp;28 |
+| **Advantage Technical** | [Software Engineer](https://www.linkedin.com/jobs/view/4506846809/) | Valle Vista, CA | Remote | Dec&nbsp;28 |
+| **Zorba** | [Lead Software Engineer, AI-Native Development](https://www.workatastartup.com/jobs/133171) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Full-Stack Engineer, AI-Native](https://www.workatastartup.com/jobs/133174) | United States | Remote | Dec&nbsp;28 |
+| **Redolent** | [Senior iOS Developer – Remote, Full-Time (W2 Only)](https://www.linkedin.com/jobs/view/4504747762/) | United States | Remote | Dec&nbsp;28 |
+| **Samsara** | [Senior Manager, Software Engineering - AI Developer Productivity (Dev Agents and SRE AI)](https://www.linkedin.com/jobs/view/4491083802/) | Washington, DC | Remote | Dec&nbsp;28 |
+| **Lynx** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506809115/) | Houston, TX | Remote | Dec&nbsp;28 |
+| **neuroscale** | [Founding Software Engineer](https://jobs.ashbyhq.com/neuroscale/3429ea22-6e60-4e7d-8e78-f7d6f708c995) | United States | Remote | Dec&nbsp;28 |
+| **Extend** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4506847831/) | New York City, NY | Remote | Dec&nbsp;28 |
+| **Videoselz** | [Senior Full-Stack Engineer](https://videoselz.com/apply/?role=Senior+Full-Stack+Engineer) | San Mateo, CA | Remote | Dec&nbsp;28 |
+| **SoTalent** | [Software Engineer III](https://www.linkedin.com/jobs/view/4504784340/) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Cloud Network Engineer](https://www.linkedin.com/jobs/view/4504792031/) | United States | Remote | Dec&nbsp;28 |
+| **Talent Groups** | [Cloud Site Reliability Engineer](https://www.linkedin.com/jobs/view/4506858434/) | Rhode Island, RI | Remote | Dec&nbsp;28 |
+| ↳ | [Senior Cloud Solution Architect](https://www.linkedin.com/jobs/view/4506869000/) | Rhode Island, RI | Remote | Dec&nbsp;28 |
+| **HUMAN** | [Senior Backend Engineer (EST)](https://www.linkedin.com/jobs/view/4505028277/) | New York City, NY | Remote | Dec&nbsp;28 |
+| **Skyeton** | [Field Network Engineer](https://ats.rippling.com/skyeton-inc/jobs/deebbada-0f5c-4359-904b-83be6488e197) | North Las Vegas, NV | Remote | Dec&nbsp;28 |
+| **Sourcewell** | [Principal Software Engineer](https://sourcewell.wd1.myworkdayjobs.com/en-US/SWCareers/job/Staples-MN/Principal-Software-Engineer_R-1854) | Staples, MN | Remote | Dec&nbsp;28 |
+| **HUMAN Security** | [Senior Backend Engineer (EST)](https://jobs.ashbyhq.com/HUMAN/5ce4fb2a-88a9-48a9-bd02-465620499d4c) | New York City, NY | Remote | Dec&nbsp;28 |
+| **Knexus** | [A.I Software Engineer](https://knexus.applicantpool.com/jobs/1348037-343204.html) | United States | Remote | Dec&nbsp;28 |
+| **Arc.dev** | [Platform Engineer (SRE / Cloud Security)](https://www.linkedin.com/jobs/view/4506807153/) | United States | Remote | Dec&nbsp;28 |
+| **CommandLink** | [Principal Software Engineer](https://ats.rippling.com/commandlink/jobs/a4d812e8-5fb4-48a0-9a46-c9020b9c651e?jobSite=Indeed) | United States | Remote | Dec&nbsp;28 |
+| **The Planet Group** | [Senior Backend Engineer (Python/Django)](https://www.linkedin.com/jobs/view/4504067337/) | United States | Remote | Dec&nbsp;28 |
+| **Nextcloud** | [Developer Relations Engineer](https://www.linkedin.com/jobs/view/4504716712/) | United States | Remote | Dec&nbsp;28 |
+| **Alpaca** | [Senior Software Engineer – Agent Developer Platform](https://www.linkedin.com/jobs/view/4506657654/) | New York City, NY | Remote | Dec&nbsp;28 |
+| **Kyndryl** | [Sr. Security Engineer – Palo Alto Strata Firewalls & Migration Specialist](https://kyndryl.avature.net/careersmarketplace/JobDetail?jobId=17070&source=Indeed) | Atlanta, GA | Remote | Dec&nbsp;28 |
+| **US Tech Solutions** | [Senior Programmer #26-32165](https://www.linkedin.com/jobs/view/4505818079/) | Downey, CA | Remote | Dec&nbsp;28 |
+| ↳ | [Senior Proofpoint Email Security Engineer # 26-32174](https://www.linkedin.com/jobs/view/4505829120/) | Columbia, SC | Remote | Dec&nbsp;28 |
+| **Georgia IT** | [RPA Developer](https://www.linkedin.com/jobs/view/4504291730/) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Dotnet Developer](https://www.linkedin.com/jobs/view/4504299425/) | United States | Remote | Dec&nbsp;28 |
+| **York Solutions** | [Senior Software Engineer – Elastic & IoT Observability](https://www.linkedin.com/jobs/view/4505597248/) | United States | Remote | Dec&nbsp;28 |
+| **Naviteq** | [Senior Application Security Engineer](https://www.linkedin.com/jobs/view/4506646330/) | United States | Remote | Dec&nbsp;28 |
+| **Aspect Software** | [Senior DevOps Engineer](https://www.linkedin.com/jobs/view/4505591886/) | Texas, TX | Remote | Dec&nbsp;28 |
+| **Miratech** | [Senior Full Stack Java Engineer](https://jobs.smartrecruiters.com/Miratech1/744000169106119-senior-full-stack-java-engineer) | United States | Remote | Dec&nbsp;28 |
+| **LeadStack** | [Sr. Web Automation Quality Engineer\_](https://www.linkedin.com/jobs/view/4506836002/) | Blue Ash, OH | Remote | Dec&nbsp;28 |
+| **Ascend Technologies** | [Senior Network Engineer](https://www.linkedin.com/jobs/view/4506836100/) | Little Rock, AR | Remote | Dec&nbsp;28 |
+| **Unified Tech Group** | [Oracle Warehouse Management Cloud Techno-Functional Consultant (Remote)](https://utg.bamboohr.com/careers/62) | Bloomfield Hills, MI | Remote | Dec&nbsp;28 |
+| ↳ | [Oracle Fusion Cloud Subscription Management Techno-Functional Consultant (Remote)](https://utg.bamboohr.com/careers/61) | Bloomfield Hills, MI | Remote | Dec&nbsp;28 |
+| **Bridgeway Benefit Technologies** | [AI Engineer](https://job-boards.greenhouse.io/embed/job_app?for=bridgeway&validityToken=LAo51b78LFDkeoPR8T2XzDsvxAXxMjwW6btBMiZoFrx31K5z9ncyRnc_JXYfKijonxd9Qwv9Xr0b8ZQ0qJWKp-S3Y4KajQF8U_HrNIgod9SdvPLmXxGQbjeSSWSD1RNm11NcUVHNmnghxnDa2XbqU2L_ONZyRLEXkZJOG_0jdg2fbVp1qJ6SgHHTEBL0apfmgBk7D2inavRyIluyGYSTdZsPAQvn21fIP7G25tYxlhASFG3EdGQGPf0wUfayRdWJrkk9o3MMOB00SjO70oVk_aBHNG6CbyTw0bH4jW_qP2i_ZKeLxTo482ZcZ88Jb4BZc3HFh-nb-kU0tJlcCsEzRQ%3D%3D&token=8995162002) | Tampa, FL | Remote | Dec&nbsp;28 |
+| ↳ | [AI Engineer (Security)](https://job-boards.greenhouse.io/embed/job_app?for=bridgeway&validityToken=AsyqbynxSqmb0mQybdHfHnuROTMZIqzswS6P-mrvMWgu4-Rt5lFJCGQdtMpSPY1PFJncfA3KjkXMr43KhsRoBpsb5jyY_lkTmcvjCk_OJ6bp7QeXrt5-i1-Dh4fwmZaN-YYrd0tmJwfxpWn8vVZrllLN2XzXpa0KIazFy4Sh77d5Xvrz3yzvuD2rIitYFPwlsx_I1GYcXjkYHizCOMOMoCG2KzamCmiECX4IR_x44MtY3r7uIeK8ToI8eXkAze3NsrYFuoWFhb-NB25F_9Y7zaXhYN7OL3kde2-QBqxlTk36mOtIH1FGj6kqLikgef95v1gZG25nnouaAQJOb6_yMQ%3D%3D&token=8995175002) | Tampa, FL | Remote | Dec&nbsp;28 |
+| **CLOUDSUFI** | [AI-SRE Operations Engineer – VNOC](https://www.linkedin.com/jobs/view/4505012740/) | United States | Remote | Dec&nbsp;28 |
+| **micro1** | [AI/ML Engineer, Internal Platforms](https://www.linkedin.com/jobs/view/4506815333/) | NAMER | Remote | Dec&nbsp;28 |
+| **JRD Systems** | [Senior Programmer](https://www.linkedin.com/jobs/view/4506842219/) | Downey, CA | Remote | Dec&nbsp;28 |
+| **NextGen IT Services** | [AI Engineer](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4757484/Nextgen-IT-Services-1099/AI-Engineer?source=Indeed_Feed) | United States | Remote | Dec&nbsp;28 |
+| **Zillow** | [Senior Manager, Software Development Engineering](https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Remote-USA/Senior-Manager--Software-Development-Engineering_P751672) | United States | Remote | Dec&nbsp;28 |
+| **Strategic Operational Solutions** | [Cloud Security Engineer](https://stopso.isolvedhire.com/jobs/1927975-332579.html) | Washington, DC | Remote | Dec&nbsp;28 |
+| ↳ | [Cloud Platform Engineer](https://stopso.isolvedhire.com/jobs/1927968-332579.html) | Washington, DC | Remote | Dec&nbsp;28 |
+| ↳ | [Databricks Platform Engineer](https://stopso.isolvedhire.com/jobs/1927980-332579.html) | Washington, DC | Remote | Dec&nbsp;28 |
+| **Trundl** | [DevOps Engineer](https://www.linkedin.com/jobs/view/4505560507/) | United States | Remote | Dec&nbsp;28 |
+| **SynergieGlobal** | [Full Stack Engineer (Mid-Senior) - US Based Only](https://www.linkedin.com/jobs/view/4505547257/) | United States +1 more | Remote | Dec&nbsp;28 |
+| **Triwave Solutions** | [Senior QA Automation Engineer – Playwright](https://triwavesolutions.com/careers/senior-qa-automation-engineer-playwright/) | United States | Remote | Dec&nbsp;28 |
+| **Rainkernel Technologies** | [Senior GenAI / Agentic AI Engineer (US, contract, client placements)](https://www.naukri.com/job-listings-281226020098) | United States | Remote | Dec&nbsp;28 |
+| **Ummc Umccareers** | [Network Engineer-Senior \| Division of Information Systems](https://ummc.wd5.myworkdayjobs.com/UMCCareers/job/Jackson-MS/Network-Engineer-Senior---Division-of-Information-Systems_R00056002) | Jackson, MS | Remote | Dec&nbsp;28 |
+| **University of Mississippi Medical Center** | [Network Engineer-Senior \| Division of Information Systems](https://www.linkedin.com/jobs/view/4504781228/) | Jackson, MS | Remote | Dec&nbsp;28 |
+| **Pyramid Technology Solutions** | [Security Engineer](https://www.linkedin.com/jobs/view/4505825290/) | Downey, CA | Remote | Dec&nbsp;28 |
+| **Pavago** | [DevOps Engineer](https://apply.workable.com/j/291D328EE0) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Mobile App Developer - (iOS/Android)](https://apply.workable.com/j/892A338621) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Ruby on Rails Developer](https://apply.workable.com/j/E9EF738AFF) | United States | Remote | Dec&nbsp;28 |
+| **Technogen** | [Network and cloud Security Engineer](https://www.linkedin.com/jobs/view/4505813356/) | Crownsville, MD | Remote | Dec&nbsp;28 |
+| **IDR** | [Sr Java Developer](https://www.linkedin.com/jobs/view/4506819298/) | New Castle, DE | Remote | Dec&nbsp;28 |
+| **TMS** | [AI FullStack Engineer- .NET](https://jobs.smartrecruiters.com/TMSLLC/744000169131529-ai-fullstack-engineer-net) | Somerville, NJ | Remote | Dec&nbsp;28 |
+| **Archwell** | [IT - Manager, Application Development (Data Engineering)](https://jobs.dayforcehcm.com/en-US/archwellhealth/CANDIDATEPORTAL/jobs/30326) | United States | Remote | Dec&nbsp;28 |
+| **Fuze Health** | [Senior Data Engineer](https://www.linkedin.com/jobs/view/4497527809/) | Texas, TX | Remote | Dec&nbsp;28 |
+| **JPMC** | [AI/ML Engineer - Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819573) | Jersey City, NJ | Remote | Dec&nbsp;28 |
+| ↳ | [Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819601) | Jersey City, NJ | Remote | Dec&nbsp;28 |
+| **Caylent** | [Senior QA Engineer](https://www.linkedin.com/jobs/view/4505597583/) | United States | Remote | Dec&nbsp;28 |
+| **Devengine** | [Senior JAVA Engineer](https://devengine.ca/jobs/527652) | United States | Remote | Dec&nbsp;28 |
+| **OhioHealth** | [Associate Data and AI Engineer](https://www.linkedin.com/jobs/view/4505010987/) | Columbus, OH | Remote | Dec&nbsp;28 |
+| **J-Mack Technologies** | [DevOps Engineer - Mid-Level](https://jobs.workable.com/view/fRAp98CUByRayXWpRdbPA3) | United States | Remote | Dec&nbsp;28 |
+| **SoFi Tech Solutions** | [Staff Data Engineer](https://www.linkedin.com/jobs/view/4506829067/) | Sandy, UT | Remote | Dec&nbsp;28 |
+| **Indotronix** | [Senior ServiceNow Software Developer](https://www.linkedin.com/jobs/view/4505812217/) | Washington, DC | Remote | Dec&nbsp;28 |
+| **D-Wave Quantum** | [Senior DevOps Developer (679)](https://ats.rippling.com/d-wave-quantum/jobs/81ecd4d9-9a6d-4309-a993-20583598926e) | United States | Remote | Dec&nbsp;28 |
+| **Rapsys Tech Solutions** | [SAP Fiori Developer / Technical Consultant](https://www.linkedin.com/jobs/view/4505598510/) | New York City, NY | Remote | Dec&nbsp;28 |
+| **BruntWork** | [Senior Full Stack Developer (Python & Rust)](https://www.linkedin.com/jobs/view/4505002367/) | United States | Remote | Dec&nbsp;28 |
+| **ProIntegrate** | [Cybersecurity Research Expert - Offensive Security & Vulnerability Research](https://jobs.workable.com/view/aA8uX13aUVLyegh61HSUDJ) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Embedded System/Kernel Engineer](https://jobs.workable.com/view/c5CUKZvbpqZmtpZDzsNoQD) | United States | Remote | Dec&nbsp;28 |
+| **VSolvit** | [CLOUD ENGINEER](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=267cfc8f-e6d3-499b-8a38-c6abe8ee3d82&jobId=567348&selectedMenuKey=CurrentOpenings) | Norco, CA | Remote | Dec&nbsp;28 |
+| **Medisolv** | [Vice President, Data Engineering](https://www.linkedin.com/jobs/view/4500486494/) | Clarksville, TN | Remote | Dec&nbsp;28 |
+| **Genpact** | [Backend Tech Lead 4C](https://genpact.wd108.myworkdayjobs.com/External_Careers/job/3409-Genpact-LLC-Texas-WFH---Virtual-US/Backend-Tech-Lead-4C_JR10043116) | 3409-Genpact LLC: Texas WFH - Virtual, TX | Remote | Dec&nbsp;28 |
+| **Blu Omega** | [Senior MUMPS Developers (VistA Accounts Receivable / Integrated Billing)](https://bluomega.com/wp-content/plugins/bullhorn-oscp/#/jobs/2594) | Ashburn, VA | Remote | Dec&nbsp;28 |
+| **V Group** | [Senior Windows Server Security Engineer](https://www.linkedin.com/jobs/view/4506864253/) | Columbia, SC | Remote | Dec&nbsp;28 |
+| **Southland Industries** | [Senior Technology Analyst - Business Lifecycle Solutions](https://www.linkedin.com/jobs/view/4505586508/) | United States | Remote | Dec&nbsp;28 |
+| **Rang Technologies** | [Senior Programmer (DevOps)](https://www.linkedin.com/jobs/view/4506878321/) | Downey, CA | Remote | Dec&nbsp;28 |
+| **Modern Family Law** | [Senior Frontend React Engineer](https://www.linkedin.com/jobs/view/4499213425/) | Seattle, WA +1 more | Remote | Dec&nbsp;28 |
+| **Teleperson** | [Staff AI Engineer, Consumer Agents](https://www.teleperson.com/careers/staff-ai-engineer-consumer-agents) | United States | Remote | Dec&nbsp;28 |
+| **Cyber 429** | [Senior Microsoft Security Engineer](https://apply.workable.com/j/2B0DEAAD4C) | Kansas City, MO | Remote | Dec&nbsp;28 |
+| **Datavail** | [Senior Data Engineer](https://eifn.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/jobs/preview/2058) | Boulder, CO | Remote | Dec&nbsp;28 |
+| **SMART TECH SKILLS** | [Data Engineer](https://smart-tech-skills.careerplug.com/j/038u5b7) | Tallahassee, FL +4 more | Remote | Dec&nbsp;28 |
+| **SRS Consulting** | [Staff / Java Tech Lead – Data Migration Platform (Direct Client)](https://www.linkedin.com/jobs/view/4506851311/) | Texas, TX | Remote | Dec&nbsp;28 |
+| **City of Sacramento** | [Senior Applications Developer (eGov)](https://www.linkedin.com/jobs/view/4504795348/) | Sacramento, CA | Remote | Dec&nbsp;28 |
+| **Trility Consulting** | [.NET Application Development Consultant](https://jobs.lever.co/trility/ef4d8425-7fb7-4046-9b2e-afec54ba369d) | United States | Remote | Dec&nbsp;28 |
+| **Glynac** | [Quantitative Developer, Statistics and Research](https://www.naukri.com/job-listings-281226020275) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Quantitative Developer - Procing and Scoring](https://www.naukri.com/job-listings-281226020368) | United States | Remote | Dec&nbsp;28 |
+| **Next Gen IT** | [Ui Architect](https://www.linkedin.com/jobs/view/4506847506/) | Bolingbrook, IL | Remote | Dec&nbsp;28 |
+| **Artech** | [Job opportunity for a Oracle ERP Database and PostgreSQL Systems Administrator on Premise and Cloud via Artech](https://www.linkedin.com/jobs/view/4506859502/) | Downey, CA | Remote | Dec&nbsp;28 |
+| ↳ | [SAC Developer](https://www.linkedin.com/jobs/view/4505422178/) | Allentown, PA | Remote | Dec&nbsp;28 |
+| **Any Lab Test Now** | [Vice President of Information Technology](https://www.linkedin.com/jobs/view/4504790938/) | Atlanta, GA | Remote | Dec&nbsp;28 |
+| **Clevanoo** | [Oracle Developer](https://www.linkedin.com/jobs/view/4505573993/) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Senior Business Intelligence Developer](https://www.linkedin.com/jobs/view/4505599816/) | United States | Remote | Dec&nbsp;28 |
+| **BMC Helix** | [Network DevOps (NetDevOps) Manager](https://www.linkedin.com/jobs/view/4505018978/) | Houston, TX | Remote | Dec&nbsp;28 |
+| **KGS Technology Group** | [Junior Dotnet Developer](https://www.linkedin.com/jobs/view/4505809297/) | Dallas, TX | Remote | Dec&nbsp;28 |
+| **Aspire Global Tech** | [Senior Azure Integration Developer (Python and SQL)](https://aspire-global-tech.careerplug.com/j/038st8q) | United States | Remote | Dec&nbsp;28 |
+| **Xcelerate** | [Junior Software Developer (Data Integration)](https://www2.jobdiva.com/candidates/myjobs/openjob_outside.jsp?SearchString=&StatesString=&a=08jdnwa7erm8w1uoan1xyrzhxbdg2t0242909pv1hlvora5i7tdqhuh7up224hjj&compid=1%2C&id=15993573&source=indeed.com) | United States | Remote | Dec&nbsp;28 |
+| **Tetra Tech** | [Cloud DevSecOps Tech Support ​ - Linux/Unix](https://tetratech.referrals.selectminds.com/jobs/cloud%C2%A0devsecops%C2%A0tech%C2%A0support%C2%A0%E2%80%8B-linux-unix-58775) | United States | Remote | Dec&nbsp;28 |
+| **Everforth** | [Angular Developer](https://lifeinpittsburgh.com/412jobs/jobs/1781137) | Pittsburgh, PA | Remote | Dec&nbsp;28 |
+| **Cyclotron** | [Sr. Incident Response Consultant, Cloud & Identity-Microsoft Services Consulting](https://www.linkedin.com/jobs/view/4505814472/) | Chicago, IL | Remote | Dec&nbsp;28 |
+| **Commonwealth of Pennsylvania** | [Western Region District Manager (Information Technology Generalist Administrator 1)](https://www.linkedin.com/jobs/view/4506686348/) | Westmoreland County, PA | Remote | Dec&nbsp;28 |
+| **SAIC** | [Spatial ETL and Database Developer](https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261228T220419Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306) | Tennessee, TN | Remote | Dec&nbsp;28 |
+| **Rapid Eagle** | [Workato Developer](https://rapid-eagle-inc-1.careerplug.com/j/038svzh) | Sunnyvale, CA | Remote | Dec&nbsp;28 |
+| ↳ | [Workday Developer](https://www.linkedin.com/jobs/view/4504795801/) | Addison, TX +1 more | Remote | Dec&nbsp;28 |
+| **Golden 1 Credit Union** | [IT - Service Delivery - Sr ServiceNow Developer](https://www.linkedin.com/jobs/view/4491035989/) | Sacramento, CA | Remote | Dec&nbsp;28 |
+| **MD Anderson Cancer Center** | [Associate Cybersecurity Analyst](https://jobs.mdanderson.org/search/jobdetails/associate-cybersecurity-analyst/13079586-ee44-4824-a425-ac7899e6166c) | Houston, TX | Remote | Dec&nbsp;28 |
+| **Fortified Health Security** | [Virtual Chief Information Security Officer](https://www.linkedin.com/jobs/view/4505592445/) | United States | Remote | Dec&nbsp;28 |
+| **3DR Labs** | [Artificial Intelligence/Machine Learning Developer](https://www.linkedin.com/jobs/view/4504485890/) | United States | Remote | Dec&nbsp;28 |
+| **Sarah Bush Lincoln Health Center** | [Data Analytics Developer](https://sarahbush.wd1.myworkdayjobs.com/SarahBush/job/Remote-Office---IL/Data-Analytics-Developer_JR105756) | Illinois | Remote | Dec&nbsp;28 |
+| **RPL International** | [Business Intelligence Developer](https://www.linkedin.com/jobs/view/4505015286/) | Miami, FL | Remote | Dec&nbsp;28 |
+| **Weill Cornell Medicine** | [Business Intelligence Developer II - PR - (Multiple Openings)](https://www.linkedin.com/jobs/view/4505038138/) | New York City, NY | Remote | Dec&nbsp;28 |
+| **Applause** | [Director, DevOps & Infrastructure](https://jobs.ashbyhq.com/applausejobs/463d3a2e-9f13-412c-aa11-c11efe7542c4) | Framingham, MA | Remote | Dec&nbsp;28 |
+| **Newhouse Project Consulting** | [SAP Certified Cloud Solution Consultant](https://newhouse-project-consulting.breezy.hr/p/81545d40cdc3-sap-certified-cloud-solution-consultant) | Chicago, IL | Remote | Dec&nbsp;28 |
+| **Raas Infotek** | [Package Specialist - Oracle ERP Financials Cloud](https://www.linkedin.com/jobs/view/4506806854/) | United States | Remote | Dec&nbsp;28 |
+| ↳ | [Oracle ERP Financials Cloud](https://www.linkedin.com/jobs/view/4506815706/) | United States | Remote | Dec&nbsp;28 |
+| **Albireo Energy** | [Director of Information Security](https://apply.workable.com/j/F0E197EA8A) | United States | Remote | Dec&nbsp;28 |
+| **ABCCoders** | [Python & AI Mentorship Lead](https://abccoders.com/hiring-tutors.html) | United States | Remote | Dec&nbsp;28 |
+| **System Soft Technologies** | [ServiceNow developer](https://www.linkedin.com/jobs/view/4505586306/) | New York City, NY | Remote | Dec&nbsp;28 |
+| **Fortune Brands Innovations** | [Cyber Security Manager (Governance, Risk and Compliance)](https://www.linkedin.com/jobs/view/4505804218/) | Chicago, IL | Remote | Dec&nbsp;28 |
+| **Moritz** | [Cybersecurity Counsel (US)](https://www.workatastartup.com/jobs/133243) | US / Remote (US) | Remote | Dec&nbsp;28 |
+| **McKesson** | [Sr. Specialist, Software Development & Engineering](https://mckesson.wd3.myworkdayjobs.com/en-US/External_Careers/job/USA-OH-Columbus/Sr-Specialist--Software-Development---Engineering_JR0153022-1) | United States | Remote | Dec&nbsp;27 |
+| **NVIDIA** | [Senior Staff Software Engineer](https://www.linkedin.com/jobs/view/4490202442/) | California City, CA | Remote | Dec&nbsp;27 |
+| ↳ | [Senior Software Engineer, Nix Packaging and Release Automation](https://www.linkedin.com/jobs/view/4490203282/) | California City, CA | Remote | Dec&nbsp;27 |
+| **Uber** | [Sr Software Engineer - ML Infrastructure](https://www.linkedin.com/jobs/view/4490565594/) | San Francisco, CA | Remote | Dec&nbsp;27 |
+| **Leidos** | [Sr Power Platform Developer](https://us.edajobs.com/job/us_2026122443998) | Remote in Maryland | Remote | Dec&nbsp;27 |
+| **Archer** | [REMOTE - Principal Platform Software Engineer- Oracle Health](https://www.linkedin.com/jobs/view/4505507628/) | United States | Remote | Dec&nbsp;27 |
+| **Act** | [Software Engineer, AI Automation](https://jobs.ashbyhq.com/actcareers/40514b9d-01c4-4a7c-9ab4-5f465866536b) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Software Engineer, Internal AI Tools](https://jobs.ashbyhq.com/actcareers/4a178e8f-24fb-4fed-96a9-e56f155255dc) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [iOS Software Engineer](https://jobs.ashbyhq.com/actcareers/b22150b6-5fa7-4842-b501-e5322f2f75b3) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Android Software Engineer](https://jobs.ashbyhq.com/actcareers/c4272eb4-56fc-4f3e-8d5a-cc14c7e7c4ef) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Frontend Engineer, Web](https://jobs.ashbyhq.com/actcareers/943e7184-c8fb-4aab-8f9e-9826ff5456f3) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Full Stack Engineer, AI systems](https://jobs.ashbyhq.com/actcareers/462582df-b0c6-4371-8edb-8a7b492b3eb5) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Staff Machine Learning Engineer](https://jobs.ashbyhq.com/actcareers/1729327d-d283-4c7d-824d-57649f48e220) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [AI Phone - Senior Android System Engineer](https://jobs.ashbyhq.com/actcareers/e60c7813-8975-4ef0-a3f7-c4ca88b1bae2) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [AI Phone - Android / AOSP Engineer](https://jobs.ashbyhq.com/actcareers/a9735756-e71b-4352-8b3a-c20fdc0cabca) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [AI Phone - On-device AI / ML Systems Engineer](https://jobs.ashbyhq.com/actcareers/35c196ae-294a-4f85-b2bf-094f8a065c0b) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Applied AI Engineer](https://jobs.ashbyhq.com/actcareers/2410bf26-de9e-471b-9a2c-5bfa2cad4d00) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Backend Engineer, AI Systems](https://jobs.ashbyhq.com/actcareers/800c8f3d-fed6-42ee-9ddd-3ee2c026bd30) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Machine Learning Engineer, Ranking & Retrieval](https://jobs.ashbyhq.com/actcareers/bdc9f0e0-5fff-4689-b047-fb7c43fa0510) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [AI Phone - Android Device Integration Engineer](https://jobs.ashbyhq.com/actcareers/12b1eb0f-f597-462a-948d-f36c06d16314) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [AI Phone - Head of Android / AOSP](https://jobs.ashbyhq.com/actcareers/31bafe77-8106-4641-96f9-b80de1cd5b67) | United States | Remote | Dec&nbsp;27 |
+| **NinjaOne** | [Staff Software Engineer - Java Architect](https://www.linkedin.com/jobs/view/4498820138/) | Seattle, WA +1 more | Remote | Dec&nbsp;27 |
+| **Ojai Oil** | [entry level junior software engineer](https://workforce.intuit.com/recruiting/ojai-oil-company-decf2185ad625141/92bae740-4bd0-419e-914f-31fcd5117a11?source=Indeed) | Camarillo, CA | Remote | Dec&nbsp;27 |
+| **Tebra** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4497093421/) | Corona del Mar, CA | Remote | Dec&nbsp;27 |
+| **CACI** | [Software Engineer](https://de.jobsyn.org/cfdd97925acb4371b8bf96f1725520745087) | Reston, VA | Remote | Dec&nbsp;27 |
+| **Bluebeam** | [Staff Software Engineer](https://www.linkedin.com/jobs/view/4489845841/) | Dallas, TX | Remote | Dec&nbsp;27 |
+| **Aquent** | [Senior Software Development Engineer / AI (AQ-32615)](https://www.linkedin.com/jobs/view/4504705267/) | Austin, TX | Remote | Dec&nbsp;27 |
+| **True Talent Solutions Partners** | [Software Engineer, AI Agents](https://jobs.ashbyhq.com/true-talent-solutions-partners/a46526a8-37c3-4a76-acab-f24dfbcd6d6d) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Software Engineer, Security](https://jobs.ashbyhq.com/true-talent-solutions-partners/94b32c70-f184-4267-a07d-80f67f4b942b) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Senior Software Engineer, Customer Studio Backend](https://jobs.ashbyhq.com/true-talent-solutions-partners/03dc544b-11c6-41da-b2d1-d89e53b98c47) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Full-Stack Product Engineer](https://jobs.ashbyhq.com/true-talent-solutions-partners/2085409a-801a-4b28-911b-5b0a943af842) | United States | Remote | Dec&nbsp;27 |
+| **The Voleon Group** | [IT Systems Engineer - Voleon Securities](https://www.linkedin.com/jobs/view/4491005059/) | Berkeley, CA +1 more | Remote | Dec&nbsp;27 |
+| **Clever Real Estate** | [Staff Full Stack Software Engineer](https://www.linkedin.com/jobs/view/4484574598/) | United States | Remote | Dec&nbsp;27 |
+| **The University of Texas at Austin** | [C++/Cloud Engineering Scientist Associate](https://www.linkedin.com/jobs/view/4506600311/) | Austin, TX | Remote | Dec&nbsp;27 |
+| **Metropolitan Transportation Authority** | [Advanced Software Engineer - Product Architect (Legal, Safety, and Risk)](https://www.linkedin.com/jobs/view/4489518194/) | New York City, NY | Remote | Dec&nbsp;27 |
+| **Healthcare Shares** | [Back End Developer](https://www.linkedin.com/jobs/view/4505297780/) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Frontend Developer](https://www.linkedin.com/jobs/view/4505513145/) | United States | Remote | Dec&nbsp;27 |
+| ↳ | [Full Stack Engineer](https://www.linkedin.com/jobs/view/4505511239/) | United States | Remote | Dec&nbsp;27 |
+| **The Trade Desk** | [Senior Front-End Engineer - Front-End Fundamentals](https://www.linkedin.com/jobs/view/4489504090/) | Boulder, CO +3 more | Remote | Dec&nbsp;27 |
+| **SAIC** | [Systems Engineer/Data Manager](https://www.linkedin.com/jobs/view/4490325157/) | Chantilly, VA | Remote | Dec&nbsp;27 |
+| ↳ | [Senior Systems Engineer](https://www.linkedin.com/jobs/view/4481548565/) | Fort Belvoir, VA +2 more | Remote | Dec&nbsp;27 |
+| **Alpaca** | [Senior Full Stack Engineer](https://www.linkedin.com/jobs/view/4506647386/) | United States | Remote | Dec&nbsp;27 |
+| **SewerAI** | [Senior Site Reliability Engineer, Agentic Automation](https://www.linkedin.com/jobs/view/4490552174/) | United States | Remote | Dec&nbsp;27 |
+| **Pipe** | [Lead Security Engineer](https://www.linkedin.com/jobs/view/4498806493/) | United States | Remote | Dec&nbsp;27 |
+| **Iterable** | [Senior Cloud Security Engineer](https://www.linkedin.com/jobs/view/4483175043/) | United States | Remote | Dec&nbsp;27 |
+| **Ethos** | [AI Engineer ($200/hr)](https://www.linkedin.com/jobs/view/4497719722/) | Houston, TX +1 more | Remote | Dec&nbsp;27 |
+| **Haystack** | [Back End Developer](https://www.linkedin.com/jobs/view/4505522875/) | United States | Remote | Dec&nbsp;27 |
+| **Ensono** | [Senior Java Consultant](https://de.jobsyn.org/6688ce6a518c42309425dc7a307840005087) | Saint Paul, MN +39 more | Remote | Dec&nbsp;27 |
+| **Twine** | [Game Developer – Open World](https://www.linkedin.com/jobs/view/4504278852/) | United States | Remote | Dec&nbsp;27 |
+| **Universal Music Group** | [Cloud Operations Engineer](https://www.linkedin.com/jobs/view/4492933873/) | Nashville, TN | Remote | Dec&nbsp;27 |
+| **Gainwell Technologies** | [Senior Test Engineer - SQL / Python](https://jobs.gainwelltechnologies.com/job/Any-city-Senior-Test-Engineer-SQL-Python-CA-99999/1457822900/) | California | Remote | Dec&nbsp;27 |
+| **WhiteTech** | [QA Engineer](https://job-boards.eu.greenhouse.io/whitetech/jobs/4344905101) | United States | Remote | Dec&nbsp;27 |
+| **Southland Industries** | [Senior Technology Analyst - Stratus](https://www.linkedin.com/jobs/view/4505297755/) | United States | Remote | Dec&nbsp;27 |
+| **Southlandind** | [Senior Technology Analyst - Stratus](https://southland.wd504.myworkdayjobs.com/External/job/Remote/Senior-Technology-Analyst---Stratus_R-2000513) | United States | Remote | Dec&nbsp;27 |
+| **ClickHouse** | [Senior Cloud Platform Engineer - Control Plane](https://www.linkedin.com/jobs/view/4505529725/) | San Francisco, CA +1 more | Remote | Dec&nbsp;27 |
+| **Deloitte** | [Cybersecurity Threat Modeller Contractor](https://www.linkedin.com/jobs/view/4490762132/) | New York City, NY +1 more | Remote | Dec&nbsp;27 |
+| **ERCOT** | [Senior MMS Application Developer - Markets & UI](https://www.linkedin.com/jobs/view/4490368754/) | Austin, TX | Remote | Dec&nbsp;27 |
+| **Great Wolf Lodge** | [Contact Center Technology Analyst](https://www.linkedin.com/jobs/view/4490765307/) | Chicago, IL | Remote | Dec&nbsp;27 |
+| **TekPillar** | [GPU Software Engineer (CUDA/C++)](https://www.linkedin.com/jobs/view/4504703983/) | United States | Remote | Dec&nbsp;27 |
+| **American Psychological Association** | [Senior Web Developer](https://www.linkedin.com/jobs/view/4505527765/) | Washington, DC | Remote | Dec&nbsp;27 |
+| **Wand AI** | [Staff Machine Learning Engineer, Agent Memory & Reasoning (University)](https://www.linkedin.com/jobs/view/4506650069/) | United States | Remote | Dec&nbsp;27 |
+| **Apolis** | [Cybersecurity Technical Lead](https://www.linkedin.com/jobs/view/4505529619/) | New York City, NY | Remote | Dec&nbsp;27 |
+| **Capital One** | [Staff Full-stack Engineer (Remote-Eligible) - Global Payment Network](https://www.linkedin.com/jobs/view/4474762484/) | McLean, VA | Remote | Dec&nbsp;26 |
+| ↳ | [Senior Staff Full-stack Engineer (Remote-Eligible) - Global Payment Network](https://www.linkedin.com/jobs/view/4474754715/) | Richmond, VA | Remote | Dec&nbsp;26 |
+| **RTX** | [Principal Specialist Data Engineer (Remote)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-ny-remote/principal-specialist-data-engineer--remote-_01890585) | United States | Remote | Dec&nbsp;26 |
+| **UnitedHealth** | [Director, AI/ML Engineering - Remote](https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2405163&lang=en) | Virtual / Travel, MN | Remote | Dec&nbsp;26 |
+| **Instacart** | [Staff Software Engineer, Ads Data Platform](https://www.linkedin.com/jobs/view/4488623926/) | United States | Remote | Dec&nbsp;26 |
+| **General Dynamics** | [Data Managment Software Engineer](https://de.jobsyn.org/63a70c5ebedd4d538cc2056ff1b0c3885087) | Fairfax, VA +2 more | Remote | Dec&nbsp;26 |
+| **Leidos** | [Cloud Security Engineer (Senior)](https://careers.leidos.com/job/-/-/46819/105023727840?APPLICANT_SOURCE-3-10470=) | Richmond, VA +1 more | Remote | Dec&nbsp;26 |
+| ↳ | [Senior AI/ML Engineer - IT Operations & Data Science](https://de.jobsyn.org/b4b4b144e2a94a7f8ab157488703b5705087) | Odenton, MD +2 more | Remote | Dec&nbsp;26 |
+| **Cognizant** | [Sr AWS Data Engineer](https://de.jobsyn.org/3945e205dbf64b8dbfefcbaac5f588bd5087) | Des Moines, IA +15 more | Remote | Dec&nbsp;26 |
+| **ServiceNow** | [Staff Machine Learning Engineer](https://www.linkedin.com/jobs/view/4498176567/) | Santa Clara, CA | Remote | Dec&nbsp;26 |
+| **YO IT Consulting** | [Software Engineer (Staff) Financial Platform & Infra - Remote](https://www.linkedin.com/jobs/view/4504463927/) | United States | Remote | Dec&nbsp;26 |
+| **Gini Talent** | [Junior Software Engineer](https://www.linkedin.com/jobs/view/4506619511/) | New York City, NY | Remote | Dec&nbsp;26 |
+| **Zachary Piper Solutions** | [CLEARED - REMOTE - Senior AI/ML Software Engineer](https://www.linkedin.com/jobs/view/4504947853/) | McLean, VA | Remote | Dec&nbsp;26 |
+| ↳ | [AWS Cloud Engineer](https://www.linkedin.com/jobs/view/4504963301/) | Fort Belvoir, VA +1 more | Remote | Dec&nbsp;26 |
+| **Crossing Hurdles** | [Systems Engineer \| Remote](https://www.linkedin.com/jobs/view/4496917097/) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [GPU Programmer \| Remote](https://www.linkedin.com/jobs/view/4505295654/) | United States | Remote | Dec&nbsp;26 |
+| **Grafana Labs** | [Staff Mobile Engineer - Session Replay \| US \| Remote](https://www.linkedin.com/jobs/view/4490530192/) | United States | Remote | Dec&nbsp;26 |
+| **CALNET** | [Senior DevOps/OpenShift Engineer- Remote position for a U.S Citizen with Public Trust](https://jobs.jobvite.com/calnet/job/oLhgBfwD?nl=1) | Virtual / Travel, VA +4 more | Remote | Dec&nbsp;26 |
+| **BioSpace** | [Senior Data Engineer - Remote](https://www.linkedin.com/jobs/view/4506134782/) | Sacramento, CA | Remote | Dec&nbsp;26 |
+| **CrowdStrike Holdings** | [Sr. Software Engineer - Mac Sensor (Remote)](https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Sr-Mac-Sensor-Engineer--Hybrid-_R30143) | Virtual / Travel, CA | Remote | Dec&nbsp;26 |
+| **Koniag Government Services** | [QA Automation Engineer (Remote)](https://www.linkedin.com/jobs/view/4496979046/) | Maryland, MD | Remote | Dec&nbsp;26 |
+| **elevait** | [Software Engineer](https://www.linkedin.com/jobs/view/4503851697/) | United States | Remote | Dec&nbsp;26 |
+| **Lumen** | [SOFTWARE ENGINEER II - AI-Native Development & Rapid Prototyping](https://careers.lumen.com/careers/job/1133917583857?domain=lumen.com) | Jefferson City, MO +41 more | Remote | Dec&nbsp;26 |
+| **PUMA** | [Senior Software Engineer (Backend) - Consumer Intelligence & Engagement](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Local-Office-Pune-Global-Function/Senior-Software-Engineer--Backend----Consumer-Intelligence---Engagement_R44978) | Local | Remote | Dec&nbsp;26 |
+| ↳ | [Software Engineer II (Backend) - Consumer Intelligence & Engagement](https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Local-Office-Pune-Global-Function/Software-Engineer-II--Backend----Consumer-Intelligence---Engagement_R44980) | Local | Remote | Dec&nbsp;26 |
+| **Integrated Resources** | [System Engineer](https://www.linkedin.com/jobs/view/4506198516/) | United States | Remote | Dec&nbsp;26 |
+| **Evolent** | [Manager, Software Engineering](https://de.jobsyn.org/46623aaa70314af2bc9d0d1b4699e27b5087) | Madison, WI +51 more | Remote | Dec&nbsp;26 |
+| **CBTS** | [Enterprise Security Network Engineer (Firewall & Secure Access SME)](https://www.linkedin.com/jobs/view/4505205734/) | United States | Remote | Dec&nbsp;26 |
+| **ON.energy** | [Senior Cybersecurity Engineer - OT/SCADA](https://www.linkedin.com/jobs/view/4504694378/) | Houston, TX | Remote | Dec&nbsp;26 |
+| **Visionary Innovative Technology Solutions** | [Java Software Engineer with React Exp (GA Locals only)](https://www.linkedin.com/jobs/view/4504289648/) | Atlanta, GA | Remote | Dec&nbsp;26 |
+| **Empire State Realty Trust** | [Applied AI Engineer](https://www.linkedin.com/jobs/view/4489855131/) | New York City, NY | Remote | Dec&nbsp;26 |
+| **State of CT Judicial Branch** | [Information Technology Enterprise Specialist](https://b.recruitology.com/beacon/click/uqiydyy4jlqw5cwq41qk5i7a1u33gx/) | East Hartford, CT | Remote | Dec&nbsp;26 |
+| **Stefanini** | [Automation Engineer](https://www.linkedin.com/jobs/view/4506190987/) | Miami, FL +1 more | Remote | Dec&nbsp;26 |
+| **Alkami Technology** | [Staff Security Engineer](https://www.linkedin.com/jobs/view/4488074324/) | United States | Remote | Dec&nbsp;26 |
+| **Honor** | [Staff Platform Engineer - Infra + DevOps](https://www.linkedin.com/jobs/view/4488642155/) | United States | Remote | Dec&nbsp;26 |
+| **Korn Ferry** | [Lead Java Software Engineer](https://www.linkedin.com/jobs/view/4506603669/) | Columbus, OH | Remote | Dec&nbsp;26 |
+| **Dragos** | [Senior Systems Engineer](https://diversityjobs.com/career/17832255) | Hanover, MD | Remote | Dec&nbsp;26 |
+| **Archer** | [Senior Site Reliability Engineer - Oracle Heath (Cloud Engineering)](https://www.linkedin.com/jobs/view/4505290071/) | United States | Remote | Dec&nbsp;26 |
+| **Ethos** | [AI-Native Software Engineer, Paid Expert Panel ($200/hr)](https://www.linkedin.com/jobs/view/4497725371/) | Los Angeles, CA | Remote | Dec&nbsp;26 |
+| ↳ | [Full Stack Engineer ($200/hr)](https://www.linkedin.com/jobs/view/4497732119/) | Los Angeles, CA | Remote | Dec&nbsp;26 |
+| ↳ | [Open Source Developer ($200/hr)](https://www.linkedin.com/jobs/view/4497713817/) | Los Angeles, CA | Remote | Dec&nbsp;26 |
+| **KPG99** | [Microsoft 365 Application Developer – Google Workspace Migration :: Remote](https://www.linkedin.com/jobs/view/4506174950/) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [Microsoft 365 Developer /w Google Workspace](https://www.linkedin.com/jobs/view/4506308019/) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [Microsoft 365 Application Developer](https://www.linkedin.com/jobs/view/4506182544/) | United States | Remote | Dec&nbsp;26 |
+| **STI** | [FIX developer - REMOTE](https://www.linkedin.com/jobs/view/4506365563/) | United States | Remote | Dec&nbsp;26 |
+| **Syneos Health/ inVentiv Health Commercial** | [Sr RW Programmer/Sr Data Scientist/Analyst - Real World Data(US and UK Only)](https://syneoshealth.wd12.myworkdayjobs.com/en-US/Syneos_Health_External_Site/job/USA-NC-Remote/Sr-RW-Programmer-Sr-Data-Scientist-Analyst----Real-World-Data-US-and-UK-Only-_25108521) | Massachusetts, MA | Remote | Dec&nbsp;26 |
+| **GeorgiaTEK Systems** | [Automation Anywhere Developer](https://www.linkedin.com/jobs/view/4504287870/) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [Cloud Engineer](https://www.linkedin.com/jobs/view/4504285903/) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [Snowflake Data Engineer](https://www.linkedin.com/jobs/view/4504292669/) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [Java Developer](https://www.linkedin.com/jobs/view/4504290782/) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [Cyber Security Consultant](https://www.linkedin.com/jobs/view/4504708001/) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [Frontend Developer](https://www.linkedin.com/jobs/view/4504295512/) | United States | Remote | Dec&nbsp;26 |
+| **Invoca** | [Site Reliability Engineer I/II](https://careers.kula.ai/invoca/70687-site-reliability-engineer-i-ii?source=linkedin) | United States | Remote | Dec&nbsp;26 |
+| **Spectraforce Technologies** | [Senior PKI Security Engineer](https://spectraforce.com/Careers/JobDetails.html?OrgId=1&UserId=47&jobid=0ff2b757-c13c-478d-81ec-defe1a8c575c&refr=99&source=localJobNetwork) | McLean, VA | Remote | Dec&nbsp;26 |
+| **Sargent & Lundy** | [Lead Cyber Security Engineer 1 - Nuclear](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Remote/Lead-Cyber-Security-Engineer-1---Nuclear_JR-2026-29254) | United States | Remote | Dec&nbsp;26 |
+| ↳ | [Automation & Control Systems Engineering Consultant 2 - Mission Critical](https://sargentlundy.wd503.myworkdayjobs.com/SargentLundyCareers/job/Remote/Automation---Control-Systems-Engineering-Consultant-2---Mission-Critical_JR-2026-28715) | United States | Remote | Dec&nbsp;26 |
+| **NeerInfo Solutions** | [Genesys Developer](https://www.linkedin.com/jobs/view/4506178925/) | United States | Remote | Dec&nbsp;26 |
+| **CALIBRE** | [Lead Security Engineer](https://jobs.silkroad.com/CalibreSys/httpscalibresyscareerssilkroadcom/jobs/5604) | Virtual / Travel | Remote | Dec&nbsp;26 |
+| **Diné Development** | [Independent Test/Automation Engineer IIIMDS](https://ddcdine.wd501.myworkdayjobs.com/ddc_careers/job/remote/independent-test-automation-engineer-ii--imds_jr100534-1) | United States | Remote | Dec&nbsp;26 |
+| **Peraton** | [Senior Cloud / OSCAL Developer](https://www.linkedin.com/jobs/view/4489548316/) | Washington, DC | Remote | Dec&nbsp;26 |
+| **Qualis1** | [PTC Windchill Developer](https://www.linkedin.com/jobs/view/4505211005/) | United States | Remote | Dec&nbsp;26 |
+| **IMCS Group** | [Principal Security Engineer – Imperva Application Security](https://www.linkedin.com/jobs/view/4505212590/) | United States | Remote | Dec&nbsp;26 |
+| **Haystack** | [Application Developer](https://www.linkedin.com/jobs/view/4505250178/) | United States | Remote | Dec&nbsp;26 |
+| **Pro Integrate** | [GPU Programming Software Engineer](https://www.linkedin.com/jobs/view/4506194415/) | United States | Remote | Dec&nbsp;26 |
+| **Amerihealth Caritas Health Plan** | [Developer Programmer Senior](https://de.jobsyn.org/cf6b1013b452494da162fb92bc54b9a95087) | Newtown Square, PA | Remote | Dec&nbsp;26 |
+| **Xtalks** | [Senior Quality Systems Engineer](https://www.linkedin.com/jobs/view/4505282507/) | Miami, FL | Remote | Dec&nbsp;26 |
+| **Cognizant** | [AI Engineer - Remote](https://de.jobsyn.org/ca66a5bd4de049d2a07bffe43ea361ce5087) | Des Moines, IA +10 more | Remote | Dec&nbsp;25 |
+| ↳ | [Senior Platform Developer](https://de.jobsyn.org/755de11a4c2f4acdacaf3a7cc3507e5d5087) | Santa Fe, NM +9 more | Remote | Dec&nbsp;25 |
+| **Capital One** | [Senior Staff Full-stack Engineer – Customer Resiliency (Senior Director, IC) (Remote-Eligible)](https://www.linkedin.com/jobs/view/4482075043/) | McLean, VA | Remote | Dec&nbsp;25 |
+| **IBM** | [Confluent - Staff Software Engineer - Stream Processing & Analytics](https://www.linkedin.com/jobs/view/4502567658/) | Lowell, MA | Remote | Dec&nbsp;25 |
+| ↳ | [Confluent Senior Software Engineer II, Secure Compute](https://www.linkedin.com/jobs/view/4503874007/) | Armonk, NY +1 more | Remote | Dec&nbsp;25 |
+| ↳ | [Confluent - Staff Software Developer](https://www.linkedin.com/jobs/view/4503867106/) | Boston, MA +3 more | Remote | Dec&nbsp;25 |
+| **Whatnot** | [Staff Software Engineer, CX](https://www.linkedin.com/jobs/view/4487966290/) | San Francisco, CA | Remote | Dec&nbsp;25 |
+| **Block** | [Senior Software Engineer - Data Enablement](https://www.linkedin.com/jobs/view/4489678285/) | San Francisco, CA | Remote | Dec&nbsp;25 |
+| ↳ | [Staff Software Engineer, Cards](https://www.linkedin.com/jobs/view/4494872987/) | San Francisco, CA +2 more | Remote | Dec&nbsp;25 |
+| **Leidos** | [Network Engineer (Senior)](https://careers.leidos.com/job/-/-/46819/105019050208?APPLICANT_SOURCE-3-10470=) | Richmond, VA | Remote | Dec&nbsp;25 |
+| ↳ | [Systems Engineer (Senior)](https://careers.leidos.com/job/-/-/46819/105011200576?APPLICANT_SOURCE-3-10470=) | Richmond, VA +1 more | Remote | Dec&nbsp;25 |
+| ↳ | [Network Engineer](https://careers.leidos.com/job/-/-/46819/105019050128?APPLICANT_SOURCE-3-10464=) | Richmond, VA +1 more | Remote | Dec&nbsp;25 |
+| ↳ | [Cloud Network Engineer](https://careers.leidos.com/job/-/-/46819/105019050160?APPLICANT_SOURCE-3-10470=) | Richmond, VA +2 more | Remote | Dec&nbsp;25 |
+| ↳ | [Cloud Engineer (Senior)](https://careers.leidos.com/job/-/-/46819/105019050240?APPLICANT_SOURCE-3-10464=) | Richmond, VA | Remote | Dec&nbsp;25 |
+| ↳ | [Cloud Solutions Subject Matter Expert (Senior)](https://careers.leidos.com/job/-/-/46819/105019050016?APPLICANT_SOURCE-3-10464=) | Richmond, VA | Remote | Dec&nbsp;25 |
+| ↳ | [ServiceNow Developer (Senior)](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/ServiceNow-Developer--Senior-_R-00199914) | 6314 Remote/Teleworker US +1 more | Remote | Dec&nbsp;25 |
+| ↳ | [Cloud Database Specialist / Data Architect](https://careers.leidos.com/job/-/-/46819/105019050176?APPLICANT_SOURCE-3-10464=) | Richmond, VA +1 more | Remote | Dec&nbsp;25 |
+| **Twilio** | [Senior Platform Engineer (Agentic Engineering)](https://job-boards.greenhouse.io/twilio/jobs/8400397) | United States | Remote | Dec&nbsp;25 |
+| **Tailscale** | [Software Engineer, Infrastructure & Tooling](https://job-boards.greenhouse.io/tailscale/jobs/4766957005) | United States | Remote | Dec&nbsp;25 |
+| **Starbucks** | [senior full stack engineer, Data & AI Experience Engineering (Seattle, WA)](https://starbucks.eightfold.ai/careers/job/481082651178) | 2401 Utah Ave S #800, WA | Remote | Dec&nbsp;25 |
+| **Humana** | [Senior Full Stack Engineer](https://careers.humana.com/us/en/job/HUMHUMUSR441362EXTERNALENUS) | Louisville, KY | Remote | Dec&nbsp;25 |
+| ↳ | [Lead AI Automation Engineer](https://careers.humana.com/us/en/job/HUMHUMUSR441356EXTERNALENUS) | Louisville, KY | Remote | Dec&nbsp;25 |
+| **Oracle** | [Software Developer 3](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/355417) | Nashville, TN | Remote | Dec&nbsp;25 |
+| ↳ | [Software Developer](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/355417) | Nashville, TN +2 more | Remote | Dec&nbsp;25 |
+| **Allstate** | [Senior Counsel, Incident Management and Cybersecurity (Remote)](https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/Remote---Remote/Senior-Counsel--Incident-Management-and-Cybersecurity--Remote-_R37010-1) | United States | Remote | Dec&nbsp;25 |
+| **Zimmer Biomet** | [Senior Software Developer - C++/Qt/MiTK/VTK](https://www.linkedin.com/jobs/view/4504609675/) | Fremont, CA | Remote | Dec&nbsp;25 |
+| **Labcorp** | [Test Automation Engineer I](https://de.jobsyn.org/0d389fa217e347d4993bf2a348126f735087) | Boston, MA +42 more | Remote | Dec&nbsp;25 |
+| **General Dynamics** | [Systems Engineer Senior](https://gdit.wd5.myworkdayjobs.com/GDIT_Empl_Ref/job/USA-MD-Rockville/Systems-Engineer-Senior_RQ226288-2) | USA MD Rockville, MD | Remote | Dec&nbsp;25 |
+| **Stripe** | [Cloud Security Engineer](https://www.linkedin.com/jobs/view/4506104243/) | United States | Remote | Dec&nbsp;25 |
+| **Onyx Point** | [Software Engineer 0-KR-5740](https://www.linkedin.com/jobs/view/4506103196/) | Annapolis Junction, MD +1 more | Remote | Dec&nbsp;25 |
+| ↳ | [Software Engineer 1-KR-4759](https://onyxpointinc.catsone.com/careers/46015/jobs/16884189-Software-Engineer-1-KR-4759) | Annapolis Junction, MD | Remote | Dec&nbsp;25 |
+| ↳ | [Software Engineer 3-KR-5641](https://onyxpointinc.catsone.com/careers/46015/jobs/16884148-Software-Engineer-3-KR-5641) | Annapolis Junction, MD | Remote | Dec&nbsp;25 |
+| ↳ | [System Engineer 1-KR-6090](https://www.linkedin.com/jobs/view/4505994514/) | Annapolis Junction, MD | Remote | Dec&nbsp;25 |
+| **TekPillar** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4504243998/) | United States | Remote | Dec&nbsp;25 |
+| **CareFirst** | [Senior Software Engineer - ERP Financial Systems (Remote)](https://www.linkedin.com/jobs/view/4489990586/) | Baltimore, MD | Remote | Dec&nbsp;25 |
+| **OnHires** | [Information Technology Project Engineer](https://www.linkedin.com/jobs/view/4505448966/) | United States | Remote | Dec&nbsp;25 |
+| **Coupa** | [Sr Software Engineer (Ruby on Rails or Java 5+yrs exp)](https://jobs.lever.co/coupa/fcc01381-def4-4d4c-9bcc-b4091f73e547/apply?lever-origin=applied&lever-source%5B%5D=BuiltInNationwide) | Fremont, CA +1 more | Remote | Dec&nbsp;25 |
+| **Chatterboxes** | [Remote GTM & AI Systems Engineer (Part-Time to Full-Time)](https://www.linkedin.com/jobs/view/4505483320/) | United States | Remote | Dec&nbsp;25 |
+| **Compass** | [FIELD SYSTEMS ENGINEER-REMOTE](https://jobs.compassgroupcareers.com/United_States/job/CHICAGO-FIELD-SYSTEMS-ENGINEER-REMOTE-IL-REMOTE/1460681900/) | Virtual / Travel, IL | Remote | Dec&nbsp;25 |
+| **TSR Consulting Services** | [Lead Software Engineer](https://www.linkedin.com/jobs/view/4504901326/) | United States | Remote | Dec&nbsp;25 |
+| **ZapCom Group** | [Senior AI Engineer (Remote)](https://www.linkedin.com/jobs/view/4504461776/) | United States | Remote | Dec&nbsp;25 |
+| **Freenome** | [Staff Software Engineer](https://www.linkedin.com/jobs/view/4497854974/) | United States | Remote | Dec&nbsp;25 |
+| **Digital Links** | [Python full stack developer - 100% Remote](https://www.linkedin.com/jobs/view/4506375253/) | Detroit, MI | Remote | Dec&nbsp;25 |
+| **BeyondTrust** | [Cyber Defense Engineer- Remote](https://job-boards.greenhouse.io/beyondtrust/jobs/8509698) | United States | Remote | Dec&nbsp;25 |
+| **Genesys Cloud Services** | [Sr. Software Security Engineer](https://genesys.wd1.myworkdayjobs.com/en-US/Genesys/job/Utah-USA/Sr-Software-Security-Engineer_JR113361-1) | Salt Lake City, UT | Remote | Dec&nbsp;25 |
+| **Zilliz** | [Senior Software Engineer, Cloud Reliability](https://jobs.ashbyhq.com/zilliz/56f8831b-cf18-4260-8716-ab9a632ad335) | Virtual / Travel | Remote | Dec&nbsp;25 |
+| **eTeam** | [Software Engineer](https://www.linkedin.com/jobs/view/4505956817/) | Mountain View, CA | Remote | Dec&nbsp;25 |
+| **AmeriSave Mortgage** | [Senior Software Engineer](https://www.linkedin.com/jobs/view/4503532483/) | United States | Remote | Dec&nbsp;25 |
+| ↳ | [VP of Software Engineering](https://www.linkedin.com/jobs/view/4503523873/) | United States | Remote | Dec&nbsp;25 |
+| ↳ | [Cloud Network Engineer](https://www.linkedin.com/jobs/view/4503525782/) | United States | Remote | Dec&nbsp;25 |
+| ↳ | [SVP of Software Development](https://www.linkedin.com/jobs/view/4503536229/) | United States | Remote | Dec&nbsp;25 |
+| ↳ | [Software Development Manager](https://www.linkedin.com/jobs/view/4503523851/) | United States | Remote | Dec&nbsp;25 |
+| **KAnand** | [Contractual role for Commvault Cloud Backup Engineer- Remote - W2 Only](https://www.linkedin.com/jobs/view/4504608449/) | United States | Remote | Dec&nbsp;25 |
+| **Netrolynx AI** | [Software Engineer -Python](https://www.linkedin.com/jobs/view/4504217885/) | United States | Remote | Dec&nbsp;25 |
+| ↳ | [ML Engineer](https://www.linkedin.com/jobs/view/4504275415/) | United States | Remote | Dec&nbsp;25 |
+| **Foothill-De Anza Community College District** | [Software Engineer, Runtime (JIT/VM)](https://www.maneki.work/jobs/software-engineer-runtime-jit-vm-103893217) | New York City, NY | Remote | Dec&nbsp;25 |
+| **Strategic Education** | [Senior Software Engineer - SaaS Applications](https://www.linkedin.com/jobs/view/4505441228/) | United States | Remote | Dec&nbsp;25 |
+| **InvestEngine** | [Senior Backend Engineer, Pensions & Transfers (Python)](https://www.linkedin.com/jobs/view/4504201660/) | United States | Remote | Dec&nbsp;25 |
+| **Mitchell Martin** | [Senior Network Engineer](https://www.linkedin.com/jobs/view/4503112706/) | Fort Pierce, FL | Remote | Dec&nbsp;25 |
+| ↳ | [Cloud Engineer](https://www.linkedin.com/jobs/view/4503530212/) | Fort Pierce, FL | Remote | Dec&nbsp;25 |
+| **Paylocity** | [Staff Engineer Software](https://www.linkedin.com/jobs/view/4506152297/) | United States | Remote | Dec&nbsp;25 |
+| **Abbott** | [Sr. Software Engineer](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/United-States---Illinois---Abbott-Park/Sr-Software-Engineer_31165827-1) | United States - Illinois - Abbott Park, IL | Remote | Dec&nbsp;25 |
+| **Codefeast** | [Systems Software Engineer \| $65–120/hour](https://www.linkedin.com/jobs/view/4504975162/) | United States | Remote | Dec&nbsp;25 |
+| ↳ | [Frontend Engineer \| $60–120/hour](https://www.linkedin.com/jobs/view/4504969260/) | United States | Remote | Dec&nbsp;25 |
+| ↳ | [Full Stack Developer \| $65–120/hour](https://www.linkedin.com/jobs/view/4504955967/) | United States | Remote | Dec&nbsp;25 |
+| **SKYGEN USA** | [Software Engineer III](https://fa-eqhn-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/jobs/preview/3409) | Mequon, WI | Remote | Dec&nbsp;25 |
+| **RAPIDFORT** | [Software Engineer – Container Image Curation](https://www.linkedin.com/jobs/view/4505992094/) | United States | Remote | Dec&nbsp;25 |
+| **Yochana** | [Contract role: Jira Developer at Pleasanton, CA (Remote) - Open for W2](https://www.linkedin.com/jobs/view/4505205376/) | Pleasanton, CA | Remote | Dec&nbsp;25 |
+| ↳ | [AEM developer(Remote-W2 only)](https://www.linkedin.com/jobs/view/4505204554/) | United States | Remote | Dec&nbsp;25 |
+| ↳ | [Application Developer-IBM Mainframe zOS(Remote-W2 only)](https://www.linkedin.com/jobs/view/4505204403/) | Sacramento, CA | Remote | Dec&nbsp;25 |
+| **NBCUniversal** | [DreamWorks Technology - Senior AI Software Engineer](https://de.jobsyn.org/02609cf6a39d4fa08a30c4873c6ea35c5087) | Glendale, CA | Remote | Dec&nbsp;25 |
+| ↳ | [Senior Staff AI Engineer - Mural](https://de.jobsyn.org/92015ba3077f4e1f93d64d7b249a6e9b5087) | New York City, NY | Remote | Dec&nbsp;25 |
+| **Kentro** | [Remote QA Test Analyst – ServiceNow Software Asset Management](https://www.linkedin.com/jobs/view/4505997553/) | United States | Remote | Dec&nbsp;25 |
 
 <!-- JOBS_END -->
 
